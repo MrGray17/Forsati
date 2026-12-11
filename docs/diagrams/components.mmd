@@ -1,0 +1,11 @@
+flowchart LR
+ User[Visitor / Candidate] --> React[React frontend]
+ Admin[Administrator] --> FX[JavaFX desktop]
+ React --> Backend[Spring MVC backend]
+ FX --> Backend
+ Backend -->|JDBC / Flyway| DB[(PostgreSQL)]
+ Backend -->|private key / HTTP| ML[Java Weka and NLP service]
+ Backend -->|private key / HTTP| Scraper[Java scraper service]
+ Scraper -->|normalized facts / private key| Backend
+ Scraper --> Outbox[(Persistent file outbox)]
+ Scraper -->|permission-gated HTTPS| Sources[Approved recruitment sources]

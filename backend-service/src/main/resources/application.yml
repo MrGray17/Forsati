@@ -1,0 +1,26 @@
+server:
+  port: 8080
+  shutdown: graceful
+  error:
+    include-message: never
+spring:
+  application:
+    name: forsati-backend
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/forsati}
+    username: ${DATABASE_USER:forsati}
+    password: ${DATABASE_PASSWORD}
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 6MB
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+forsati:
+  internal-key: ${INTERNAL_API_KEY}
+  ml-url: ${ML_URL:http://localhost:8081}
+  scraper-url: ${SCRAPER_URL:http://localhost:8082}
+  worker-enabled: ${WORKER_ENABLED:true}

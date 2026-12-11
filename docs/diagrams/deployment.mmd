@@ -1,0 +1,17 @@
+flowchart TB
+ Browser[Browser localhost:3000] --> Nginx[nginx unprivileged / React static]
+ Desktop[JavaFX localhost] -->|loopback:8080| Backend
+ subgraph edge[Edge network]
+ Nginx -->|/api reverse proxy| Backend[Backend :8080]
+ end
+ subgraph private_services[Private service network]
+ Backend --> ML[ML :8081]
+ Backend --> Scraper[Scraper :8082]
+ Scraper --> Backend
+ end
+ subgraph private_db[Private database network]
+ Backend --> Postgres[(PostgreSQL :5432)]
+ end
+ Scraper -->|collection egress network| Public[Approved public hosts]
+ Postgres --> Volume[(Persistent DB volume)]
+ Scraper --> Spool[(Persistent outbox volume)]

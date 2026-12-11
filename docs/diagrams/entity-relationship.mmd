@@ -1,0 +1,42 @@
+erDiagram
+ sources ||--o{ jobs : supplies
+ sources ||--o{ ingestion_runs : tracks
+ jobs ||--o{ classification_work : revisions
+ accounts ||--o| profiles : owns
+ accounts ||--o{ sessions : authenticates
+ accounts ||--o{ favorites : saves
+ jobs ||--o{ favorites : saved
+ accounts ||--o{ alerts : owns
+ sources { varchar id PK
+ boolean enabled
+ date expires_on
+ text evidence }
+ jobs { uuid id PK
+ varchar source_id FK
+ varchar source_record_id UK
+ jsonb facts
+ integer revision
+ char content_hash
+ jsonb prediction }
+ classification_work { uuid id PK
+ uuid job_id FK
+ integer revision UK
+ text state
+ uuid token
+ timestamptz lease_until
+ integer attempts }
+ accounts { uuid id PK
+ varchar email UK
+ text password_hash
+ text role }
+ profiles { uuid user_id PK,FK
+ integer version
+ jsonb data }
+ sessions { char token_hash PK
+ uuid user_id FK
+ timestamptz expires_at }
+ alerts { uuid id PK
+ uuid user_id FK
+ varchar query
+ varchar city
+ timestamptz last_read_at }

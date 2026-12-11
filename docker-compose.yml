@@ -1,0 +1,78 @@
+name: forsati
+services:
+  postgres:
+    image: postgres:17.7-alpine
+    environment:
+      POSTGRES_DB: forsati
+      POSTGRES_USER: ${DATABASE_USER:-forsati}
+      POSTGRES_PASSWORD: ${DATABASE_PASSWORD:?Generate .env first}
+    volumes: [postgres-data:/var/lib/postgresql/data]
+    networks: [database]
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U $$POSTGRES_USER -d forsati"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  backend:
+    build: {context: ., args: {SERVICE: backend-service}}
+    environment:
+      DATABASE_URL: jdbc:postgresql://postgres:5432/forsati
+      DATABASE_USER: ${DATABASE_USER:-forsati}
+      DATABASE_PASSWORD: ${DATABASE_PASSWORD:?Generate .env first}
+      INTERNAL_API_KEY: ${INTERNAL_API_KEY:?Generate .env first}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      ML_URL: http://ml:8081
+      SCRAPER_URL: http://scraper:8082
+    depends_on:
+      postgres: {condition: service_healthy}
+      ml: {condition: service_healthy}
+    networks: [database, services, edge]
+    ports: [127.0.0.1:8080:8080]
+    healthcheck:
+      test: [CMD, wget, -q, --spider, http://localhost:8080/actuator/health]
+      interval: 10s
+      timeout: 4s
+      retries: 20
+  ml:
+    build: {context: ., args: {SERVICE: ml-service}}
+    environment:
+      INTERNAL_API_KEY: ${INTERNAL_API_KEY:?Generate .env first}
+    networks: [services]
+    healthcheck:
+      test: [CMD, wget, -q, --spider, http://localhost:8081/actuator/health]
+      interval: 10s
+      timeout: 4s
+      retries: 20
+  scraper:
+    build: {context: ., args: {SERVICE: scraper-service}}
+    environment:
+      INTERNAL_API_KEY: ${INTERNAL_API_KEY:?Generate .env first}
+      BACKEND_URL: http://backend:8080
+      SCRAPER_OUTBOX: /app/data/outbox
+    volumes: [scraper-outbox:/app/data/outbox]
+    networks: [services, collection]
+    depends_on: {backend: {condition: service_healthy}}
+    healthcheck:
+      test: [CMD, wget, -q, --spider, http://localhost:8082/actuator/health]
+      interval: 10s
+      timeout: 4s
+      retries: 20
+  frontend:
+    build: frontend
+    ports: [127.0.0.1:3000:8080]
+    depends_on: {backend: {condition: service_healthy}}
+    networks: [edge]
+    healthcheck:
+      test: [CMD, wget, -q, --spider, http://127.0.0.1:8080/]
+      interval: 10s
+      timeout: 4s
+      retries: 10
+networks:
+  database: {internal: true}
+  services: {internal: true}
+  edge: {}
+  collection: {}
+volumes:
+  postgres-data: {}
+  scraper-outbox: {}

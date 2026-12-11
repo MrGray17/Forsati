@@ -1,0 +1,16 @@
+.tools/
+**/target/
+**/node_modules/
+**/dist/
+.env
+datasets/private/
+models/
+*.log
+frontend/test-results/
+frontend/playwright-report/
+tmp/
+data/
+*.tsbuildinfo
+docs/evidence/*.pdf.txt
+backups/
+.vscode/

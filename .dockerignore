@@ -1,0 +1,10 @@
+.git
+.tools
+**/target
+**/node_modules
+**/dist
+.env
+datasets/private
+models
+output
+tmp

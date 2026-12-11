@@ -1,0 +1,18 @@
+sequenceDiagram
+ actor C as Candidate
+ participant UI as React
+ participant A as ApiController
+ participant CV as CvService / PDFBox
+ participant ML as SkillExtractor API
+ participant P as CandidateService
+ C->>UI: Select PDF and explicit consent
+ UI->>A: Authenticated multipart upload
+ A->>CV: Validate size, type, signature, pages
+ CV->>CV: Extract in memory / close PDF
+ CV->>ML: Private local HTTP skill extraction
+ ML-->>CV: Proposed skills
+ CV-->>UI: Proposal; no profile mutation
+ C->>UI: Correct and confirm
+ UI->>A: PUT profile with expected version + confirmed
+ A->>P: Save owned profile if version matches
+ P-->>UI: New version or conflict

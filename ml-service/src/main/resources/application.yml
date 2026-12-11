@@ -1,0 +1,18 @@
+server:
+  port: 8081
+  shutdown: graceful
+  error:
+    include-message: never
+spring:
+  application:
+    name: ml-service
+  threads:
+    virtual:
+      enabled: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+forsati:
+  internal-key: ${INTERNAL_API_KEY}

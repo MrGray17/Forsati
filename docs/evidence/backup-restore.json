@@ -1,0 +1,23 @@
+{
+    "scope":  "Isolated synthetic test database only",
+    "format":  "PostgreSQL custom pg_dump/pg_restore",
+    "database":  "forsati_restore_check_20261211",
+    "sourceCounts":  {
+                         "jobs":  0,
+                         "sources":  11,
+                         "work":  0,
+                         "accounts":  1,
+                         "profiles":  1,
+                         "migrationVersion":  "2"
+                     },
+    "restoredCounts":  {
+                           "jobs":  0,
+                           "sources":  11,
+                           "work":  0,
+                           "accounts":  1,
+                           "profiles":  1,
+                           "migrationVersion":  "2"
+                       },
+    "status":  "VERIFIED_COUNTS_AND_SCHEMA_VERSION",
+    "checkedAt":  "2026-12-11T21:31:14.2187610Z"
+}

@@ -1,0 +1,26 @@
+sequenceDiagram
+ participant S as Scraper
+ participant B as JobRepository
+ participant D as PostgreSQL
+ participant W as ClassificationWorker
+ participant Q as WorkQueue
+ participant M as ML service
+ S->>B: POST normalized JobInput
+ B->>D: BEGIN; source approval; INSERT/lock identity
+ B->>D: Update facts/revision only if content changed
+ B->>D: Enqueue unique job + revision; COMMIT
+ B-->>S: JobView / acknowledgement
+ W->>Q: claim()
+ Q->>D: Atomic claim with SKIP LOCKED / token / expiry
+ Q-->>W: Lease
+ Note over W,M: No database transaction open
+ W->>M: HTTP prediction (20s timeout)
+ alt Valid reply
+ M-->>W: Prediction + skills + modelVersion
+ W->>Q: complete(lease, prediction)
+ Q->>D: BEGIN; lock job; conditional revision/token/expiry update
+ Q->>D: Work DONE or SUPERSEDED; COMMIT
+ else HTTP failure / invalid output
+ W->>Q: fail(lease, safe code)
+ Q->>D: Conditional retry/backoff or FAILED
+ end

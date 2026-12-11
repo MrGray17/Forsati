@@ -1,0 +1,107 @@
+{
+  "measuredAt": "2026-12-11T21:52:32.644298+00:00",
+  "javaSourceFiles": 43,
+  "javaDeclarations": 60,
+  "javaClassCount": 38,
+  "javaRecordCount": 21,
+  "javaInterfaceCount": 1,
+  "javaNonBlankNonCommentLines": 2669,
+  "frontendNonBlankNonCommentLines": 3657,
+  "testSuites": [
+    {
+      "name": "ma.forsati.admindesktop.AdminGuiTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "2.605"
+    },
+    {
+      "name": "ma.forsati.backend.BusinessTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.34"
+    },
+    {
+      "name": "ma.forsati.backend.PostgresIntegrationTest",
+      "tests": "24",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "28.734"
+    },
+    {
+      "name": "ma.forsati.contracts.CanonicalJsonTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.829"
+    },
+    {
+      "name": "ma.forsati.ml.NlpTest",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "27.654"
+    },
+    {
+      "name": "ma.forsati.scraper.BoundedBodyTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.168"
+    },
+    {
+      "name": "ma.forsati.scraper.ScraperTest",
+      "tests": "10",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.628"
+    }
+  ],
+  "coverage": [
+    {
+      "module": "admin-desktop",
+      "linesCovered": 60,
+      "linesMissed": 63,
+      "lineCoveragePercent": 48.78
+    },
+    {
+      "module": "backend-service",
+      "linesCovered": 559,
+      "linesMissed": 116,
+      "lineCoveragePercent": 82.81
+    },
+    {
+      "module": "contracts",
+      "linesCovered": 1,
+      "linesMissed": 2,
+      "lineCoveragePercent": 33.33
+    },
+    {
+      "module": "ml-service",
+      "linesCovered": 265,
+      "linesMissed": 37,
+      "lineCoveragePercent": 87.75
+    },
+    {
+      "module": "scraper-service",
+      "linesCovered": 163,
+      "linesMissed": 278,
+      "lineCoveragePercent": 36.96
+    }
+  ],
+  "retainedBusinessRecords": 0,
+  "genuineCollectedRecords": 0,
+  "genuineUniqueValidRecords": 0,
+  "authorizedWorkingIntegrations": 0,
+  "candidateAdapters": 2,
+  "independentModelEvaluation": null,
+  "totalNonBlankApplicationSourceLines": 6326
+}

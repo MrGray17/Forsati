@@ -1,0 +1,44 @@
+classDiagram
+ class JobScraper {
+ <<interface>>
+ +sourceId() String
+ +collect(http, policy, maxPages) List~JobInput~
+ }
+ class AbstractJobScraper {
+ <<abstract>>
+ #date(value) LocalDate
+ #job(...) JobInput
+ }
+ JobScraper <|.. AbstractJobScraper
+ AbstractJobScraper <|-- CihHtmlScraper
+ AbstractJobScraper <|-- SmartRecruitersScraper
+ ScraperRegistry o-- JobScraper
+ CollectionService --> ScraperRegistry
+ CollectionService --> SafeHttp
+ CollectionService --> SourceAuthorizationPolicy
+ class JobInput {
+ <<record>>
+ +sourceId String
+ +sourceRecordId String
+ +title String
+ }
+ class Page~T~ {
+ <<record>>
+ +items List~T~
+ +total long
+ }
+ JobRepository --> JobInput
+ JobRepository --> JobView
+ JobView --> Prediction
+ ClassificationWorker --> WorkQueue
+ WorkQueue --> Lease
+ class Lease {
+ <<inner record>>
+ +token UUID
+ +revision int
+ }
+ CandidateService --> RecommendationEngine
+ TrainingPipeline --> ModelBundle
+ ModelBundle --> FilteredClassifier
+ IntelligenceController --> SkillExtractor
+ IntelligenceController --> ModelBundle

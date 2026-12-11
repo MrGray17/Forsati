@@ -1,0 +1,14 @@
+flowchart LR
+ V[Visitor] --> Search([Search and filter])
+ V --> Detail([View job and original source])
+ V --> Market([Inspect collected-sample analytics])
+ C[Candidate] --> Search
+ C --> Profile([Manage and confirm profile])
+ C --> CV([Consent / review PDF skill proposal])
+ C --> Recommend([Explain compatibility and gaps])
+ C --> Saved([Manage favorites and in-app alerts])
+ C --> Delete([Delete account and personal data])
+ A[Administrator] --> Approve([Record source authorization evidence])
+ A --> Runs([Inspect sources and runs])
+ A --> Retry([Retry failed classification])
+ Internal[Internal service] --> Ingest([Ingest normalized job / persist run])
