@@ -1,0 +1,89 @@
+{
+  "checkedAt": "2026-12-12T20:12:44.307Z",
+  "networkFixtures": false,
+  "syntheticAccountDeleted": true,
+  "views": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "axeViolations": 0,
+      "axeIncomplete": []
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "axeViolations": 0,
+      "axeIncomplete": []
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "axeViolations": 0,
+      "axeIncomplete": []
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "axeViolations": 0,
+      "axeIncomplete": []
+    }
+  ],
+  "requestStatus": 202,
+  "responseMilliseconds": 325,
+  "started": true,
+  "id": "4cdec003-e0b9-49f4-b2d8-2ece38996b8d",
+  "progressRestoredAfterReload": true,
+  "result": {
+    "id": "4cdec003-e0b9-49f4-b2d8-2ece38996b8d",
+    "state": "FINISHED",
+    "createdAt": "2026-12-12T20:12:46.413784Z",
+    "startedAt": "2026-12-12T20:12:47.405531Z",
+    "finishedAt": "2026-12-12T20:14:08.092778Z",
+    "sources": [
+      "cih",
+      "credit-maroc",
+      "jawb"
+    ],
+    "results": [
+      {
+        "sourceId": "cih",
+        "state": "FINISHED",
+        "valid": 40,
+        "invalid": 0,
+        "outboxPending": 0,
+        "code": null,
+        "finishedAt": "2026-12-12T20:13:59.280311044Z"
+      },
+      {
+        "sourceId": "credit-maroc",
+        "state": "FINISHED",
+        "valid": 20,
+        "invalid": 0,
+        "outboxPending": 0,
+        "code": null,
+        "finishedAt": "2026-12-12T20:14:02.425762962Z"
+      },
+      {
+        "sourceId": "jawb",
+        "state": "FINISHED",
+        "valid": 50,
+        "invalid": 0,
+        "outboxPending": 0,
+        "code": null,
+        "finishedAt": "2026-12-12T20:14:08.074134799Z"
+      }
+    ],
+    "currentSource": null,
+    "availableJobs": 111,
+    "nextAllowedAt": "2026-12-12T20:19:08.092778Z",
+    "failureCode": null
+  },
+  "durationMilliseconds": 84085,
+  "cooldownReusedSameRun": true,
+  "filterPreserved": true,
+  "filteredCountBefore": 56,
+  "filteredCountAfter": 57,
+  "accessibilityCorrection": "Added the missing results heading level before job titles; initial axe heading-order failure retained in progress history.",
+  "visualCheckedAt": "2026-12-12T20:16:52.264Z",
+  "pageErrors": []
+}

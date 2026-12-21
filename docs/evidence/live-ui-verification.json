@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-12-12T13:14:16.933Z",
+  "baseURL": "http://127.0.0.1:3000",
+  "networkFixtures": false,
+  "requestedSources": 23,
+  "registeredSources": 25,
+  "missingSources": [],
+  "syntheticAccountDeleted": true,
+  "privateContentLogged": false,
+  "results": [
+    {
+      "width": 1440,
+      "visibleCards": 12,
+      "total": 110,
+      "cityFilter": true,
+      "compareKeyboard": true,
+      "favoritePersistedAndRemoved": true,
+      "detailOriginalLink": true,
+      "documentOverflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 1024,
+      "visibleCards": 12,
+      "total": 110,
+      "cityFilter": true,
+      "compareKeyboard": true,
+      "favoritePersistedAndRemoved": true,
+      "detailOriginalLink": true,
+      "documentOverflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 768,
+      "visibleCards": 12,
+      "total": 110,
+      "cityFilter": true,
+      "compareKeyboard": true,
+      "favoritePersistedAndRemoved": true,
+      "detailOriginalLink": true,
+      "documentOverflow": false,
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "visibleCards": 12,
+      "total": 110,
+      "cityFilter": true,
+      "compareKeyboard": true,
+      "favoritePersistedAndRemoved": true,
+      "detailOriginalLink": true,
+      "documentOverflow": false,
+      "pageErrors": []
+    }
+  ]
+}

@@ -17,6 +17,10 @@ live_path=root/'docs/evidence/source-live-verification.json'
 live=json.loads(live_path.read_text(encoding='utf-8')) if live_path.exists() else []
 registry=(root/'scraper-service/src/main/java/ma/forsati/scraper/ScraperRegistry.java').read_text(encoding='utf-8')
 adapters=len(re.findall(r'new\s+\w+Scraper\s*\(',registry))
+quality_path=root/'docs/evidence/collected-data-quality.json'
+quality=json.loads(quality_path.read_text(encoding='utf-8')) if quality_path.exists() else {}
+quality_matches=quality.get('total')==retained and quality.get('loaded')==retained and quality.get('requiredFieldFailures')==0
+
 stats = {'measuredAt': datetime.datetime.now(datetime.timezone.utc).isoformat(),
          'javaSourceFiles': len(source_files),
          'javaDeclarations': len(declarations),
@@ -26,7 +30,8 @@ stats = {'measuredAt': datetime.datetime.now(datetime.timezone.utc).isoformat(),
          'javaNonBlankNonCommentLines': sum(sum(bool(l.strip()) and not l.strip().startswith(('//','/*','*')) for l in p.read_text(encoding='utf-8').splitlines()) for p in source_files),
          'frontendNonBlankNonCommentLines': frontend_lines,
          'testSuites': [], 'coverage': [], 'retainedBusinessRecords': retained,
-         'genuineCollectedRecords': 0 if retained==0 else None, 'genuineUniqueValidRecords': 0 if retained==0 else None,
+         'genuineCollectedRecords': retained if quality_matches else (0 if retained==0 else None), 'genuineUniqueValidRecords': quality.get('uniqueValidMoroccanRecords') if quality_matches else (0 if retained==0 else None),
+         'genuineCountryUnknownRecords': quality.get('unknownCountryRecords') if quality_matches else None,
          'authorizedWorkingIntegrations': sum(bool(r.get('authorized') and r.get('validMoroccanRecords',0)>0 and r.get('evidence')) for r in live), 'candidateAdapters': adapters, 'independentModelEvaluation': None}
 stats['totalNonBlankApplicationSourceLines']=stats['javaNonBlankNonCommentLines']+frontend_lines
 for path in root.glob('*/target/surefire-reports/TEST-*.xml'):

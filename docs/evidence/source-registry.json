@@ -1,0 +1,280 @@
+{
+  "checkedAt": "2026-12-12T13:21:56.307Z",
+  "sources": [
+    {
+      "id": "alten",
+      "name": "ALTEN / SmartRecruiters",
+      "url": "https://www.alten.ma/rejoignez-nous/",
+      "enabled": false,
+      "authorization_status": "RESTRICTED",
+      "verified_on": "2026-12-12T00:00:00.000Z",
+      "integration_status": "BLOCKED_POLICY",
+      "integration_notes": "Le portail HTML et l’API ont été examinés. Les mentions légales imposent un accord écrit de réutilisation. Solution : syndication autorisée ou API partenaire avec identifiants fournis par la source.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "anapec",
+      "name": "ANAPEC",
+      "url": "https://www.anapec.org/",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Vérifier le lien carrière exact, les règles et le filtre Maroc avant de développer et activer le connecteur.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "attijariwafa",
+      "name": "Attijariwafa bank",
+      "url": "https://www.attijariwafabank.com/",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Vérifier le lien carrière exact, les règles et le filtre Maroc avant de développer et activer le connecteur.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "cih",
+      "name": "CIH Bank",
+      "url": "https://recrutement.cihbank.ma/front-offres.html",
+      "enabled": true,
+      "authorization_status": "AUTHORIZED",
+      "verified_on": "2026-12-12T00:00:00.000Z",
+      "integration_status": "READY",
+      "integration_notes": "Connecteur testé ; activation soumise à la décision opérateur datée et aux règles de la source.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "capgemini",
+      "name": "Capgemini",
+      "url": "https://www.capgemini.com/ma-en/careers/join-us/",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "BLOCKED_POLICY",
+      "integration_notes": "Reproduction ou réutilisation encadrée. Obtenir un canal autorisé avant activation.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "credit-maroc",
+      "name": "Crédit du Maroc (RSS officiel)",
+      "url": "https://creditdumaroc-career.talent-soft.com/",
+      "enabled": true,
+      "authorization_status": "AUTHORIZED",
+      "verified_on": "2026-12-12T00:00:00.000Z",
+      "integration_status": "READY",
+      "integration_notes": "Connecteur testé ; activation soumise à la décision opérateur datée et aux règles de la source.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "deloitte",
+      "name": "Deloitte",
+      "url": "https://www.deloitte.com/",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Vérifier le lien carrière exact, les règles et le filtre Maroc avant de développer et activer le connecteur.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "dreamjob-stages",
+      "name": "Dreamjob — Stages",
+      "url": "https://www.dreamjob.ma/stage/",
+      "enabled": false,
+      "authorization_status": "RESTRICTED",
+      "verified_on": "2026-12-12T00:00:00.000Z",
+      "integration_status": "BLOCKED_POLICY",
+      "integration_notes": "RSS général et RSS stages répondent en HTTP 200. La politique limite la reproduction à un usage personnel, privé et non commercial avec attribution/date. Valider un accord de syndication pour un service partagé ; ne pas contourner les pages HTML qui refusent l’accès.",
+      "priority": "VERY_HIGH"
+    },
+    {
+      "id": "dreamjob",
+      "name": "Dreamjob.ma",
+      "url": "https://www.dreamjob.ma/",
+      "enabled": false,
+      "authorization_status": "RESTRICTED",
+      "verified_on": "2026-12-12T00:00:00.000Z",
+      "integration_status": "BLOCKED_POLICY",
+      "integration_notes": "RSS général et RSS stages répondent en HTTP 200. La politique limite la reproduction à un usage personnel, privé et non commercial avec attribution/date. Valider un accord de syndication pour un service partagé ; ne pas contourner les pages HTML qui refusent l’accès.",
+      "priority": "VERY_HIGH"
+    },
+    {
+      "id": "emploi-public",
+      "name": "Emploi public",
+      "url": "https://www.emploi-public.ma/fr/",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "TLS_REVIEW",
+      "integration_notes": "URL officielle www corrigée ; chaîne TLS non validée depuis le collecteur. Ne pas désactiver la vérification TLS.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "emploi",
+      "name": "Emploi.ma",
+      "url": "https://www.emploi.ma/",
+      "enabled": false,
+      "authorization_status": "RESTRICTED",
+      "verified_on": "2026-12-11T00:00:00.000Z",
+      "integration_status": "BLOCKED_POLICY",
+      "integration_notes": "Reproduction ou réutilisation encadrée. Obtenir un canal autorisé avant activation.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "jesa",
+      "name": "JESA",
+      "url": "https://www.jesagroup.com/",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Vérifier le lien carrière exact, les règles et le filtre Maroc avant de développer et activer le connecteur.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "jawb",
+      "name": "Jawb.ma (RSS public)",
+      "url": "https://jawb.ma/rss",
+      "enabled": true,
+      "authorization_status": "AUTHORIZED",
+      "verified_on": "2026-12-12T00:00:00.000Z",
+      "integration_status": "READY",
+      "integration_notes": "Connecteur testé ; activation soumise à la décision opérateur datée et aux règles de la source.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "jobzyn",
+      "name": "Jobzyn",
+      "url": "https://www.jobzyn.com/",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Vérifier le lien carrière exact, les règles et le filtre Maroc avant de développer et activer le connecteur.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "les-talents",
+      "name": "LesTalents.ma",
+      "url": "https://lestalents.ma/candidats",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Vérifier le lien carrière exact, les règles et le filtre Maroc avant de développer et activer le connecteur.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "marocannonces",
+      "name": "MarocAnnonces",
+      "url": "https://www.marocannonces.com/",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Vérifier le lien carrière exact, les règles et le filtre Maroc avant de développer et activer le connecteur.",
+      "priority": "MEDIUM"
+    },
+    {
+      "id": "ocp",
+      "name": "OCP",
+      "url": "https://careers.ocpgroup.ma/fr",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Vérifier le lien carrière exact, les règles et le filtre Maroc avant de développer et activer le connecteur.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle",
+      "url": "https://careers.oracle.com/",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Vérifier le lien carrière exact, les règles et le filtre Maroc avant de développer et activer le connecteur.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "orange",
+      "name": "Orange Maroc",
+      "url": "https://orange.jobs/fr/fr/afrique-moyen-orient/maroc",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "BLOCKED_POLICY",
+      "integration_notes": "Reproduction ou réutilisation encadrée. Obtenir un canal autorisé avant activation.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "rekrute",
+      "name": "ReKrute",
+      "url": "https://www.rekrute.com/",
+      "enabled": false,
+      "authorization_status": "RESTRICTED",
+      "verified_on": "2026-12-12T00:00:00.000Z",
+      "integration_status": "BLOCKED_POLICY",
+      "integration_notes": "Extraction des bases et rediffusion limitées par les mentions légales. Solution : accord ou flux de syndication officiel.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "renault",
+      "name": "Renault Group",
+      "url": "https://www.renaultgroup.com/",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Vérifier le lien carrière exact, les règles et le filtre Maroc avant de développer et activer le connecteur.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "safran",
+      "name": "Safran",
+      "url": "https://www.safran-group.com/jobs",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Vérifier le lien carrière exact, les règles et le filtre Maroc avant de développer et activer le connecteur.",
+      "priority": "HIGH"
+    },
+    {
+      "id": "stage",
+      "name": "Stage.ma",
+      "url": "https://stage.ma/offres-stage",
+      "enabled": false,
+      "authorization_status": "RESTRICTED",
+      "verified_on": "2026-12-12T00:00:00.000Z",
+      "integration_status": "BLOCKED_POLICY",
+      "integration_notes": "Extraction automatisée interdite par les CGU. Solution : flux ou accord de syndication fourni par la source.",
+      "priority": "VERY_HIGH"
+    },
+    {
+      "id": "stagiaires",
+      "name": "Stagiaires.ma",
+      "url": "https://www.stagiaires.ma/",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Rendu JavaScript et conditions de réutilisation à vérifier ; rechercher un flux public documenté.",
+      "priority": "VERY_HIGH"
+    },
+    {
+      "id": "stellantis",
+      "name": "Stellantis",
+      "url": "https://careers.stellantis.com/",
+      "enabled": false,
+      "authorization_status": "PENDING_PERMISSION",
+      "verified_on": null,
+      "integration_status": "NOT_IMPLEMENTED",
+      "integration_notes": "Vérifier le lien carrière exact, les règles et le filtre Maroc avant de développer et activer le connecteur.",
+      "priority": "HIGH"
+    }
+  ]
+}

@@ -95,14 +95,23 @@ public class JobRepository {
   }
 
   public Page<JobView> search(String q, String city, String type, int page, int size) {
+    return search(q, city, type, "", "", page, size);
+  }
+
+  public Page<JobView> search(
+      String q, String city, String type, String domain, String contract, int page, int size) {
     if (page < 0 || size < 1 || size > 100)
       throw new IllegalArgumentException("Invalid pagination");
     String where =
         " WHERE status='ACTIVE' AND ((facts->>'deadline') IS NULL OR (facts->>'deadline')::date >="
             + " current_date) AND (?='' OR to_tsvector('simple',title || ' ' ||"
-            + " coalesce(company,'')) @@ plainto_tsquery('simple',?)) AND (?='' OR city=?) AND"
-            + " (?='' OR opportunity_type=?)";
-    Object[] params = {q, q, city, city, type, type};
+            + " coalesce(company,'')) @@ plainto_tsquery('simple',?) OR EXISTS (SELECT 1 FROM"
+            + " jsonb_array_elements(coalesce(prediction->'skills','[]'::jsonb)) skill WHERE"
+            + " lower(skill->>'name')=lower(?))) AND (?='' OR city=?) AND (?='' OR"
+            + " opportunity_type=?) AND (?='' OR"
+            + " coalesce(prediction->>'category',facts->>'sourceDomain')=?) AND (?='' OR"
+            + " lower(contract_type)=lower(?))";
+    Object[] params = {q, q, q, city, city, type, type, domain, domain, contract, contract};
     long total =
         Objects.requireNonNull(
             db.queryForObject("SELECT count(*) FROM jobs" + where, Long.class, params));

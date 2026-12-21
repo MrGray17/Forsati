@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-12",
+  "operatorInstruction": "Collect public pages where their rules permit extraction; seek technical fixes and official RSS/API alternatives for blocked sources.",
+  "scope": "Bounded local non-commercial academic RSS reader; published feed content and original links only. No private/candidate pages, no restricted API, no linked job detail crawling, no TLS verification disablement.",
+  "sources": [
+    {
+      "id": "credit-maroc",
+      "feed": "https://creditdumaroc-career.talent-soft.com/handlers/offerRss.ashx?LCID=1036",
+      "feedDocumentation": "https://creditdumaroc-career.talent-soft.com/offre-de-emploi/tous-les-flux-rss.aspx",
+      "terms": "https://creditdumaroc-career.talent-soft.com/mention-legale.aspx",
+      "robots": "https://creditdumaroc-career.talent-soft.com/robots.txt",
+      "robotsStatus": 200,
+      "robotsEmpty": true,
+      "solution": "Official public external career tenant offers valid TLS and published RSS; custom domain failed certificate-chain verification. Internal employee tenant excluded. Original feed job links retained.",
+      "separateWrittenPermission": false
+    },
+    {
+      "id": "jawb",
+      "feed": "https://jawb.ma/rss.xml",
+      "feedDocumentation": "https://jawb.ma/rss",
+      "terms": "https://jawb.ma/cgu",
+      "displayDocumentation": "https://jawb.ma/widget",
+      "robots": "https://jawb.ma/robots.txt",
+      "robotsStatus": 200,
+      "solution": "Use explicitly published RSS; /api/ remains disallowed and is never requested. General terms prohibit unauthorized copying; public RSS reader/display documentation provides a narrow published-feed use basis under the operator instruction, not blanket reuse rights.",
+      "separateWrittenPermission": false
+    }
+  ],
+  "approvalExpiresOn": "2026-12-13"
+}

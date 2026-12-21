@@ -18,6 +18,10 @@ public final class SafeHttp {
   private final Map<String, Long> next = new HashMap<>();
   private final String userAgent;
 
+  private record RobotsSnapshot(String body, Instant checkedAt) {}
+
+  private final Map<String, RobotsSnapshot> robots = new HashMap<>();
+
   public SafeHttp(String userAgent) {
     if (userAgent == null || userAgent.isBlank())
       throw new IllegalArgumentException("Contactable user agent required");
@@ -82,6 +86,19 @@ public final class SafeHttp {
     URI current = uri;
     for (int redirect = 0; redirect < 4; redirect++) {
       validate(current, policy.allowedHosts());
+      if (!current.getPath().equals("/robots.txt")) {
+        RobotsSnapshot snapshot = robots.get(current.getHost());
+        if (snapshot == null || snapshot.checkedAt().isBefore(Instant.now().minusSeconds(3600))) {
+          String body = get(URI.create("https://" + current.getHost() + "/robots.txt"), policy);
+          snapshot = new RobotsSnapshot(body, Instant.now());
+          robots.put(current.getHost(), snapshot);
+        }
+        String path =
+            current.getRawPath()
+                + (current.getRawQuery() == null ? "" : "?" + current.getRawQuery());
+        if (!RobotsRules.allows(snapshot.body(), userAgent, path))
+          throw new SecurityException("Source robots rules prohibit requested path");
+      }
       for (int attempt = 0; attempt < 3; attempt++) {
         limit(current.getHost());
         var request =
@@ -104,6 +121,8 @@ public final class SafeHttp {
         int status = response.statusCode();
         {
           if (status >= 300 && status < 400) {
+            if (uri.getPath().equals("/robots.txt"))
+              throw new IOException("Robots redirect requires manual policy verification");
             String location =
                 response
                     .headers()

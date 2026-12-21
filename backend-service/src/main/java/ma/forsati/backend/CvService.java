@@ -4,8 +4,6 @@ import java.net.*;
 import java.net.http.*;
 import java.time.Duration;
 import java.util.*;
-import org.apache.pdfbox.Loader;
-import org.apache.pdfbox.text.PDFTextStripper;
 import org.springframework.stereotype.Service;
 import org.springframework.web.multipart.MultipartFile;
 
@@ -33,10 +31,8 @@ public class CvService {
       if (bytes.length < 5
           || !new String(bytes, 0, 5, java.nio.charset.StandardCharsets.US_ASCII).equals("%PDF-"))
         throw new IllegalArgumentException("Invalid PDF signature");
-      try (var document = Loader.loadPDF(bytes)) {
-        if (document.isEncrypted() || document.getNumberOfPages() > 30)
-          throw new IllegalArgumentException("Unencrypted PDF, 30 pages maximum");
-        String text = new PDFTextStripper().getText(document);
+      {
+        String text = PdfTextExtractor.extract(bytes);
         if (text.length() > 100000) throw new IllegalArgumentException("PDF text too large");
         if (text.isBlank())
           return Map.of(

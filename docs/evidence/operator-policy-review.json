@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-12T13:26:30.511Z",
+  "reviewIntervalDays": 30,
+  "scope": "Only the three already reviewed/operational sources; source restrictions remain binding; robots checked each run. No new source or unrestricted reuse approved.",
+  "initialTrialExpiresOn": "2026-12-13",
+  "currentReviewDueOn": "2027-01-11",
+  "schedule": "Existing Java scheduler: 04:00 Africa/Casablanca daily, bounded collection.",
+  "sources": [
+    {
+      "sourceId": "cih",
+      "verifiedOn": "2026-12-12",
+      "expiresOn": "2027-01-11",
+      "basis": "Continuation of existing user authorization; public rules reviewed today; not written rights-holder permission."
+    },
+    {
+      "sourceId": "credit-maroc",
+      "verifiedOn": "2026-12-12",
+      "expiresOn": "2027-01-11",
+      "basis": "Continuation of existing user authorization; public rules reviewed today; not written rights-holder permission."
+    },
+    {
+      "sourceId": "jawb",
+      "verifiedOn": "2026-12-12",
+      "expiresOn": "2027-01-11",
+      "basis": "Continuation of existing user authorization; public rules reviewed today; not written rights-holder permission."
+    }
+  ]
+}

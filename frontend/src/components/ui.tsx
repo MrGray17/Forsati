@@ -1,4 +1,4 @@
-import { ArrowRight, Check, Compass, RefreshCw } from "lucide-react";
+import { ArrowRight, Check, Compass } from "lucide-react";
 import { type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { t } from "../i18n";
@@ -38,7 +38,7 @@ export function Empty({
     <div className="empty">
       <Compass size={32} strokeWidth={1.3} />
       <h3>{title}</h3>
-      <p>{children}</p>
+      <div className="empty-body">{children}</div>
     </div>
   );
 }
@@ -46,8 +46,17 @@ export function Empty({
 export function Loading() {
   return (
     <div className="loading" role="status">
-      <RefreshCw className="spin" size={18} />
-      {t.loading}
+      <span className="sr-only">{t.loading}</span>
+      {[0, 1, 2].map((row) => (
+        <div className="skeleton-row" key={row} aria-hidden="true">
+          <span className="skeleton-avatar" />
+          <span className="skeleton-lines">
+            <span className="skeleton-line short" />
+            <span className="skeleton-line long" />
+            <span className="skeleton-line" />
+          </span>
+        </div>
+      ))}
     </div>
   );
 }

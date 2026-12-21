@@ -76,6 +76,22 @@
             }
           },
           {
+            "name": "domain",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "default": ""
+            }
+          },
+          {
+            "name": "contract",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "default": ""
+            }
+          },
+          {
             "name": "page",
             "in": "query",
             "schema": {
@@ -223,6 +239,153 @@
           }
         },
         "parameters": []
+      }
+    },
+    "/api/v1/refresh": {
+      "get": {
+        "summary": "Latest shared refresh status; no caller/private data",
+        "operationId": "get_api_v1_refresh",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RefreshSnapshot"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "403": {
+            "description": "Access denied"
+          },
+          "409": {
+            "description": "Version conflict or duplicate account"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        },
+        "parameters": []
+      },
+      "post": {
+        "summary": "Authenticated user: enqueue approved-source collection or reuse active/recent run; global five-minute cooldown",
+        "operationId": "post_api_v1_refresh",
+        "security": [
+          {
+            "bearer": []
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RefreshTicket"
+                }
+              }
+            }
+          },
+          "202": {
+            "description": "Queued background collection; poll refresh status",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RefreshTicket"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "403": {
+            "description": "Access denied"
+          },
+          "409": {
+            "description": "NO_ACTIVE_SOURCES: no approved, unexpired, ready source"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        },
+        "parameters": []
+      }
+    },
+    "/api/v1/refresh/{id}": {
+      "get": {
+        "summary": "Read durable refresh progress",
+        "operationId": "get_api_v1_refresh__id_",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RefreshView"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid input",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Authentication required"
+          },
+          "403": {
+            "description": "Access denied"
+          },
+          "409": {
+            "description": "Version conflict or duplicate account"
+          },
+          "503": {
+            "description": "Dependency unavailable"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
       }
     },
     "/api/v1/auth/register": {
@@ -1919,6 +2082,148 @@
           },
           "status": {
             "type": "integer"
+          }
+        }
+      },
+      "RefreshView": {
+        "type": "object",
+        "required": [
+          "id",
+          "state",
+          "sources",
+          "results",
+          "availableJobs",
+          "nextAllowedAt"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "state": {
+            "enum": [
+              "QUEUED",
+              "RUNNING",
+              "FINISHED",
+              "PARTIAL",
+              "FAILED"
+            ]
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "startedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "finishedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "results": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "sourceId": {
+                  "type": "string"
+                },
+                "state": {
+                  "enum": [
+                    "FINISHED",
+                    "FAILED",
+                    "DELIVERY_PENDING"
+                  ]
+                },
+                "valid": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "invalid": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "outboxPending": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "code": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "finishedAt": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              }
+            }
+          },
+          "currentSource": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "availableJobs": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "nextAllowedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "failureCode": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "RefreshSnapshot": {
+        "type": "object",
+        "properties": {
+          "refresh": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RefreshView"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      },
+      "RefreshTicket": {
+        "type": "object",
+        "properties": {
+          "refresh": {
+            "$ref": "#/components/schemas/RefreshView"
+          },
+          "started": {
+            "type": "boolean"
           }
         }
       }

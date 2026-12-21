@@ -1,10 +1,23 @@
-import { ArrowUpRight, MapPin } from "lucide-react";
+import { ArrowUpRight, Bookmark, MapPin } from "lucide-react";
 import { type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { type Job } from "../api";
+import { domainLabels, opportunityLabels } from "../labels";
+import { useExperience } from "./Experience";
 
-export function JobCard({ job, extra }: { job: Job; extra?: ReactNode }) {
+export function JobCard({
+  job,
+  extra,
+  selected,
+  onCompare,
+}: {
+  job: Job;
+  extra?: ReactNode;
+  selected?: boolean;
+  onCompare?: (job: Job) => void;
+}) {
   const f = job.facts;
+  const { saved, pending, toggleSaved } = useExperience();
   return (
     <article className="job-card">
       <div className="company-avatar" aria-hidden="true">
@@ -28,11 +41,17 @@ export function JobCard({ job, extra }: { job: Job; extra?: ReactNode }) {
             {f.city ?? "Ville non précisée"}
           </span>
           <span>{f.contractType ?? "Contrat non précisé"}</span>
-          <span>{f.opportunityType ?? "Type non précisé"}</span>
+          <span>
+            {f.opportunityType
+              ? (opportunityLabels[f.opportunityType] ?? f.opportunityType)
+              : "Type non précisé"}
+          </span>
         </div>
         <div className="tags">
           {job.prediction?.category && (
-            <span className="tag emerald">{job.prediction.category}</span>
+            <span className="tag brand">
+              {domainLabels[job.prediction.category] ?? job.prediction.category}
+            </span>
           )}
           {job.prediction?.skills.slice(0, 4).map((s) => (
             <span className="tag" key={s.name}>
@@ -44,14 +63,40 @@ export function JobCard({ job, extra }: { job: Job; extra?: ReactNode }) {
           )}
         </div>
         {extra}
+        {onCompare && (
+          <label className="job-compare">
+            <input
+              type="checkbox"
+              checked={selected ?? false}
+              onChange={() => onCompare(job)}
+            />
+            Comparer cette opportunité
+            <span className="sr-only"> : {f.title}</span>
+          </label>
+        )}
       </div>
-      <Link
-        className="icon job-open"
-        to={"/offres/" + job.id}
-        aria-label={"Voir " + f.title}
-      >
-        <ArrowUpRight size={21} />
-      </Link>
+      <div className="job-actions">
+        <button
+          type="button"
+          className={"icon bookmark" + (saved.has(job.id) ? " active" : "")}
+          aria-label={
+            (saved.has(job.id) ? "Retirer des favoris : " : "Enregistrer : ") +
+            f.title
+          }
+          aria-pressed={saved.has(job.id)}
+          disabled={pending.has(job.id)}
+          onClick={() => void toggleSaved(job.id)}
+        >
+          <Bookmark size={18} />
+        </button>
+        <Link
+          className="icon job-open"
+          to={"/offres/" + job.id}
+          aria-label={"Voir " + f.title}
+        >
+          <ArrowUpRight size={21} />
+        </Link>
+      </div>
     </article>
   );
 }

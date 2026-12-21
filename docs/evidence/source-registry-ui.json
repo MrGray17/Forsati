@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-12T13:22:09.232Z",
+  "privateAdminEndpointsIntercepted": true,
+  "productionAuthorizationUnchanged": true,
+  "results": [
+    {
+      "width": 1440,
+      "sourceRows": 25,
+      "documentOverflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "width": 1024,
+      "sourceRows": 25,
+      "documentOverflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "width": 768,
+      "sourceRows": 25,
+      "documentOverflow": false,
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "width": 390,
+      "sourceRows": 25,
+      "documentOverflow": false,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1701 @@
+{
+  "date": "2026-12-12",
+  "base": "http://127.0.0.1:3000",
+  "engine": "Playwright Chromium + axe-core; reduced motion",
+  "results": [
+    {
+      "name": "market-empty",
+      "path": "/marche",
+      "width": 1440,
+      "synthetic": false,
+      "screenshot": "market-empty-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "login",
+      "path": "/connexion",
+      "width": 1440,
+      "synthetic": false,
+      "screenshot": "login-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "not-found",
+      "path": "/page-absente",
+      "width": 1440,
+      "synthetic": false,
+      "screenshot": "not-found-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "market",
+      "path": "/marche",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "market-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "dashboard",
+      "path": "/espace",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "dashboard-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "cv",
+      "path": "/espace/cv",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "cv-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "skills",
+      "path": "/espace/competences",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "skills-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "alerts",
+      "path": "/espace/alertes",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "alerts-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "admin",
+      "path": "/admin",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "admin-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "error",
+      "path": "/offres",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "error-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "loading",
+      "path": "/offres",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "loading-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "market-empty",
+      "path": "/marche",
+      "width": 1024,
+      "synthetic": false,
+      "screenshot": "market-empty-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "login",
+      "path": "/connexion",
+      "width": 1024,
+      "synthetic": false,
+      "screenshot": "login-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "not-found",
+      "path": "/page-absente",
+      "width": 1024,
+      "synthetic": false,
+      "screenshot": "not-found-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "explorer",
+      "path": "/offres",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "explorer-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "detail",
+      "path": "/offres/00000000-0000-4000-8000-000000000001",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "detail-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "market",
+      "path": "/marche",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "market-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "dashboard",
+      "path": "/espace",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "dashboard-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "cv",
+      "path": "/espace/cv",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "cv-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "recommendations",
+      "path": "/espace/recommandations",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "recommendations-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "skills",
+      "path": "/espace/competences",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "skills-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "favorites",
+      "path": "/espace/favoris",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "favorites-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "alerts",
+      "path": "/espace/alertes",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "alerts-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "admin",
+      "path": "/admin",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "admin-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "explorer-dark",
+      "path": "/offres",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "explorer-dark-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "error",
+      "path": "/offres",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "error-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "loading",
+      "path": "/offres",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "loading-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "market-empty",
+      "path": "/marche",
+      "width": 768,
+      "synthetic": false,
+      "screenshot": "market-empty-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "login",
+      "path": "/connexion",
+      "width": 768,
+      "synthetic": false,
+      "screenshot": "login-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "not-found",
+      "path": "/page-absente",
+      "width": 768,
+      "synthetic": false,
+      "screenshot": "not-found-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "explorer",
+      "path": "/offres",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "explorer-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "detail",
+      "path": "/offres/00000000-0000-4000-8000-000000000001",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "detail-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "market",
+      "path": "/marche",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "market-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "dashboard",
+      "path": "/espace",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "dashboard-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "cv",
+      "path": "/espace/cv",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "cv-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "recommendations",
+      "path": "/espace/recommandations",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "recommendations-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "skills",
+      "path": "/espace/competences",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "skills-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "favorites",
+      "path": "/espace/favoris",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "favorites-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "alerts",
+      "path": "/espace/alertes",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "alerts-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "admin",
+      "path": "/admin",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "admin-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "explorer-dark",
+      "path": "/offres",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "explorer-dark-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "error",
+      "path": "/offres",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "error-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "loading",
+      "path": "/offres",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "loading-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "market-empty",
+      "path": "/marche",
+      "width": 390,
+      "synthetic": false,
+      "screenshot": "market-empty-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "login",
+      "path": "/connexion",
+      "width": 390,
+      "synthetic": false,
+      "screenshot": "login-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "not-found",
+      "path": "/page-absente",
+      "width": 390,
+      "synthetic": false,
+      "screenshot": "not-found-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "explorer",
+      "path": "/offres",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "explorer-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "detail",
+      "path": "/offres/00000000-0000-4000-8000-000000000001",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "detail-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "market",
+      "path": "/marche",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "market-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "dashboard",
+      "path": "/espace",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "dashboard-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "cv",
+      "path": "/espace/cv",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "cv-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "recommendations",
+      "path": "/espace/recommandations",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "recommendations-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "skills",
+      "path": "/espace/competences",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "skills-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "favorites",
+      "path": "/espace/favoris",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "favorites-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "alerts",
+      "path": "/espace/alertes",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "alerts-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "admin",
+      "path": "/admin",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "admin-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "explorer-dark",
+      "path": "/offres",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "explorer-dark-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "error",
+      "path": "/offres",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "error-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "loading",
+      "path": "/offres",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "loading-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "explorer",
+      "path": "/offres",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "explorer-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "detail",
+      "path": "/offres/00000000-0000-4000-8000-000000000001",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "detail-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "recommendations",
+      "path": "/espace/recommandations",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "recommendations-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "favorites",
+      "path": "/espace/favoris",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "favorites-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "explorer-dark",
+      "path": "/offres",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "explorer-dark-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "register",
+      "path": "/connexion",
+      "width": 1440,
+      "synthetic": false,
+      "screenshot": "register-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "register",
+      "path": "/connexion",
+      "width": 1024,
+      "synthetic": false,
+      "screenshot": "register-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "register",
+      "path": "/connexion",
+      "width": 768,
+      "synthetic": false,
+      "screenshot": "register-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "register",
+      "path": "/connexion",
+      "width": 390,
+      "synthetic": false,
+      "screenshot": "register-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [],
+      "base": "http://127.0.0.1:5173"
+    },
+    {
+      "name": "explorer-empty",
+      "base": "http://127.0.0.1:3000",
+      "path": "/offres",
+      "width": 1440,
+      "synthetic": false,
+      "screenshot": "explorer-empty-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "explorer-empty",
+      "base": "http://127.0.0.1:3000",
+      "path": "/offres",
+      "width": 1024,
+      "synthetic": false,
+      "screenshot": "explorer-empty-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "explorer-empty",
+      "base": "http://127.0.0.1:3000",
+      "path": "/offres",
+      "width": 768,
+      "synthetic": false,
+      "screenshot": "explorer-empty-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "explorer-empty",
+      "base": "http://127.0.0.1:3000",
+      "path": "/offres",
+      "width": 390,
+      "synthetic": false,
+      "screenshot": "explorer-empty-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "landing",
+      "base": "http://127.0.0.1:3000",
+      "path": "/",
+      "width": 1440,
+      "synthetic": false,
+      "screenshot": "landing-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "profile",
+      "base": "http://127.0.0.1:3000",
+      "path": "/espace/profil",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "profile-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "comparison",
+      "base": "http://127.0.0.1:3000",
+      "path": "/offres",
+      "width": 1440,
+      "synthetic": true,
+      "screenshot": "comparison-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "landing-dark",
+      "base": "http://127.0.0.1:3000",
+      "path": "/",
+      "width": 1440,
+      "synthetic": false,
+      "screenshot": "landing-dark-1440.png",
+      "metrics": {
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1,
+          "details": [
+            {
+              "target": [
+                ".poster-monogram"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "landing",
+      "base": "http://127.0.0.1:3000",
+      "path": "/",
+      "width": 1024,
+      "synthetic": false,
+      "screenshot": "landing-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "profile",
+      "base": "http://127.0.0.1:3000",
+      "path": "/espace/profil",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "profile-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "comparison",
+      "base": "http://127.0.0.1:3000",
+      "path": "/offres",
+      "width": 1024,
+      "synthetic": true,
+      "screenshot": "comparison-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "landing-dark",
+      "base": "http://127.0.0.1:3000",
+      "path": "/",
+      "width": 1024,
+      "synthetic": false,
+      "screenshot": "landing-dark-1024.png",
+      "metrics": {
+        "viewport": 1024,
+        "scrollWidth": 1024,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1,
+          "details": [
+            {
+              "target": [
+                ".poster-monogram"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "landing",
+      "base": "http://127.0.0.1:3000",
+      "path": "/",
+      "width": 768,
+      "synthetic": false,
+      "screenshot": "landing-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "profile",
+      "base": "http://127.0.0.1:3000",
+      "path": "/espace/profil",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "profile-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 2,
+          "details": [
+            {
+              "target": [
+                ".sidebar > a[href$=\"favoris\"][data-discover=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            },
+            {
+              "target": [
+                "a[href$=\"alertes\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "comparison",
+      "base": "http://127.0.0.1:3000",
+      "path": "/offres",
+      "width": 768,
+      "synthetic": true,
+      "screenshot": "comparison-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "landing-dark",
+      "base": "http://127.0.0.1:3000",
+      "path": "/",
+      "width": 768,
+      "synthetic": false,
+      "screenshot": "landing-dark-768.png",
+      "metrics": {
+        "viewport": 768,
+        "scrollWidth": 768,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1,
+          "details": [
+            {
+              "target": [
+                ".poster-monogram"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "landing",
+      "base": "http://127.0.0.1:3000",
+      "path": "/",
+      "width": 390,
+      "synthetic": false,
+      "screenshot": "landing-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": []
+    },
+    {
+      "name": "profile",
+      "base": "http://127.0.0.1:3000",
+      "path": "/espace/profil",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "profile-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4,
+          "details": [
+            {
+              "target": [
+                "a[href$=\"recommandations\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            },
+            {
+              "target": [
+                "a[href$=\"competences\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            },
+            {
+              "target": [
+                ".sidebar > a[href$=\"favoris\"][data-discover=\"true\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            },
+            {
+              "target": [
+                "a[href$=\"alertes\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "comparison",
+      "base": "http://127.0.0.1:3000",
+      "path": "/offres",
+      "width": 390,
+      "synthetic": true,
+      "screenshot": "comparison-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 4,
+          "details": [
+            {
+              "target": [
+                "tr:nth-child(1) > td:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            },
+            {
+              "target": [
+                "tr:nth-child(2) > td:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            },
+            {
+              "target": [
+                "tr:nth-child(4) > td:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            },
+            {
+              "target": [
+                "tr:nth-child(5) > td:nth-child(3)"
+              ],
+              "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "landing-dark",
+      "base": "http://127.0.0.1:3000",
+      "path": "/",
+      "width": 390,
+      "synthetic": false,
+      "screenshot": "landing-dark-390.png",
+      "metrics": {
+        "viewport": 390,
+        "scrollWidth": 390,
+        "serifLoaded": true,
+        "interfaceLoaded": true
+      },
+      "errors": [],
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 1,
+          "details": [
+            {
+              "target": [
+                ".poster-monogram"
+              ],
+              "summary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

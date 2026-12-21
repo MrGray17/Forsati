@@ -56,10 +56,7 @@ public class CollectionService {
 
   private SourceAuthorizationPolicy policy(String id) throws Exception {
     JsonNode n = json.readTree(request("/internal/v1/sources/" + id, null));
-    Set<String> hosts =
-        id.equals("cih")
-            ? Set.of("recrutement.cihbank.ma")
-            : Set.of("api.smartrecruiters.com", "jobs.smartrecruiters.com");
+    Set<String> hosts = registry.allowedHosts(id);
     return new SourceAuthorizationPolicy(
         id,
         n.path("enabled").asBoolean(),

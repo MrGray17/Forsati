@@ -1,1 +1,1264 @@
-[]
+[
+  {
+    "sourceId": "cih",
+    "startedAt": "2026-12-12T12:53:57.455Z",
+    "finishedAt": "2026-12-12T12:55:38.492Z",
+    "authorized": true,
+    "authorizationBasis": "USER_APPROVED_PUBLIC_RULES_REVIEW_NOT_RIGHTS_HOLDER_LICENSE",
+    "rightsHolderWrittenPermission": false,
+    "evidence": "docs/evidence/collection-decision-2026-12-12.json",
+    "validMoroccanRecords": 40,
+    "visibleTotal": 40,
+    "report": {
+      "outboxPending": 0,
+      "invalid": 0,
+      "valid": 40
+    },
+    "run": {
+      "id": "8adcc93d-ab89-4748-aac8-cc250a79a4b1",
+      "source_id": "cih",
+      "started_at": "2026-12-12T12:54:34.181Z",
+      "finished_at": "2026-12-12T12:55:38.352Z",
+      "status": "FINISHED",
+      "report": {
+        "null": false,
+        "type": "jsonb",
+        "value": "{\"valid\": 40, \"invalid\": 0, \"outboxPending\": 0}"
+      }
+    },
+    "records": [
+      {
+        "id": "51f30563-1dd5-46d9-85f0-25c9ee5f817f",
+        "sourceRecordId": "1119",
+        "url": "https://recrutement.cihbank.ma/1119_offre-emploi-administrateurtrice-base-de-donnees-senior.html",
+        "revision": 1,
+        "publicationDate": "2026-12-01",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "6d9b0c28c0559aeb4ec2c8627fd308b6a60587352e5d02e7d6cf0887cfab936a"
+      },
+      {
+        "id": "20ff96ba-b7e4-4188-9da7-96c1af378a1a",
+        "sourceRecordId": "1092",
+        "url": "https://recrutement.cihbank.ma/1092_offre-emploi-chef-de-projet-digital.html",
+        "revision": 1,
+        "publicationDate": "2026-12-02",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "dc74371f23782b7e850d3f642710de4e8d1db88f83a3003774c72fa6b3454eb8"
+      },
+      {
+        "id": "6c04adc8-546d-41a6-b1d2-39864a6eebe2",
+        "sourceRecordId": "1108",
+        "url": "https://recrutement.cihbank.ma/1108_offre-emploi-chef-de-projet-pilotage-des-risques.html",
+        "revision": 1,
+        "publicationDate": "2026-11-19",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "ea550d31c72fbe84a0aed959378ebb79d12b97247453b772856dc4e6cbefd815"
+      },
+      {
+        "id": "bdac2908-c46e-4a50-8cf9-3fe9a415f460",
+        "sourceRecordId": "1062",
+        "url": "https://recrutement.cihbank.ma/1062_offre-emploi-chargee-de-clientele-casablanca.html",
+        "revision": 1,
+        "publicationDate": "2026-11-25",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "39289b8cfba4c8d29aa1b631168ed446c683944400084231df2df3fc88d1a7eb"
+      },
+      {
+        "id": "80f97014-5e9c-408c-beb7-c8c5db7ce31c",
+        "sourceRecordId": "1101",
+        "url": "https://recrutement.cihbank.ma/1101_offre-emploi-chargee-de-clientele-larache.html",
+        "revision": 1,
+        "publicationDate": "2026-11-29",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "f19155d298daf315bf70b0221766b677e3217c1c7b44955d14a4c01b35657390"
+      },
+      {
+        "id": "0ada7cb7-1caf-45cc-bd3f-04f8a00d6ee6",
+        "sourceRecordId": "1114",
+        "url": "https://recrutement.cihbank.ma/1114_offre-emploi-responsable-monetique.html",
+        "revision": 1,
+        "publicationDate": "2026-11-29",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "0eb2633bf61cc1fc7f29aa140282178ef6bc222a0fc79c4488de17e5ed4bf913"
+      },
+      {
+        "id": "c832f11e-f107-43ef-a4a8-d85b8daff4ee",
+        "sourceRecordId": "1111",
+        "url": "https://recrutement.cihbank.ma/1111_offre-emploi-responsable-orchestration-omnicanale-performance.html",
+        "revision": 1,
+        "publicationDate": "2026-11-27",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "fc41c4f6c1e9b57d4c57fe1257192a2e55f9fb1bd86bb0d0158f21333baff15c"
+      },
+      {
+        "id": "346de0eb-b940-481e-8910-876f4691fa0c",
+        "sourceRecordId": "1121",
+        "url": "https://recrutement.cihbank.ma/1121_offre-emploi-gestionnaire-virements-retour.html",
+        "revision": 1,
+        "publicationDate": "2026-12-04",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "baf047e4b3158afd3b3383db04f5173cd7832b09562fbcd7cd1956e5ce6778e0"
+      },
+      {
+        "id": "681ce813-79c2-4ef7-a3a2-686041e408e4",
+        "sourceRecordId": "982",
+        "url": "https://recrutement.cihbank.ma/982_offre-emploi-chargee-de-clientele-taroudant.html",
+        "revision": 1,
+        "publicationDate": "2026-11-20",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "2db1b92bed8753c684476462afdcea49864c9f25ced3812d869673f090d67076"
+      },
+      {
+        "id": "ea86bc1c-5763-431e-a2ba-2aa44758f640",
+        "sourceRecordId": "1034",
+        "url": "https://recrutement.cihbank.ma/1034_offre-emploi-chef-de-projet-strategie.html",
+        "revision": 1,
+        "publicationDate": "2026-12-10",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "128b30cddde5ebde145d2ebf79792c94df2cde044b0ed653c8c1035d957ed062"
+      },
+      {
+        "id": "cef497a9-1f87-47a6-9017-32ae638b6bcb",
+        "sourceRecordId": "590",
+        "url": "https://recrutement.cihbank.ma/590_offre-emploi-chargee-de-clientele-rabat-kenitra.html",
+        "revision": 1,
+        "publicationDate": "2026-11-19",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "ff24ad121cf34ddff32c394fea31978bc5af9b506578d2d71e0e8ab7276d2bc6"
+      },
+      {
+        "id": "682d19b1-8f06-4fb2-aff4-d9afb6ae864b",
+        "sourceRecordId": "1073",
+        "url": "https://recrutement.cihbank.ma/1073_offre-emploi-chargee-de-clientele-pro.html",
+        "revision": 1,
+        "publicationDate": "2026-12-01",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "8edef6d64c9c4bb298a5b41206e18248236bafac399ec800eb319393185e236c"
+      },
+      {
+        "id": "a10ce8cc-d429-431b-b9c9-cfc3bec2780c",
+        "sourceRecordId": "1095",
+        "url": "https://recrutement.cihbank.ma/1095_offre-emploi-chargee-daffaires-immobilier.html",
+        "revision": 1,
+        "publicationDate": "2026-12-03",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "aa3223334cb54318e22f3a6278c677f1c1010cda9980a5f9e4d1cc52bb58c4ed"
+      },
+      {
+        "id": "ff8e415f-5aba-411d-b178-9159c8846898",
+        "sourceRecordId": "796",
+        "url": "https://recrutement.cihbank.ma/796_offre-emploi-chargee-de-clientele-tanger.html",
+        "revision": 1,
+        "publicationDate": "2026-11-29",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "f19155d298daf315bf70b0221766b677e3217c1c7b44955d14a4c01b35657390"
+      },
+      {
+        "id": "de570062-3575-41fa-8a50-f3d9de2db2ff",
+        "sourceRecordId": "1074",
+        "url": "https://recrutement.cihbank.ma/1074_offre-emploi-chargee-de-compte-chefchaouen.html",
+        "revision": 1,
+        "publicationDate": "2026-12-03",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "1c7e9214da4d041df4f2c205ee4f9b68a5c4fcc10561bc5eab444caa0689bd77"
+      },
+      {
+        "id": "aa2bde66-48a8-47ca-aede-1eef07f2c2e4",
+        "sourceRecordId": "1115",
+        "url": "https://recrutement.cihbank.ma/1115_offre-emploi-data-scientist-direction-digitale-paiements.html",
+        "revision": 1,
+        "publicationDate": "2026-11-29",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "f7e1ca0973156199d4c0762addf091f729ebbaeabeea908c7d322b935543d81e"
+      },
+      {
+        "id": "1b70647b-d969-4563-be93-bdec292fe095",
+        "sourceRecordId": "1112",
+        "url": "https://recrutement.cihbank.ma/1112_offre-emploi-une-cheffe-de-projet-marketing.html",
+        "revision": 1,
+        "publicationDate": "2026-11-27",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "44be044d0031ddaf5040bd1b2cdbe3cc10092cd98b8065f777b97ac7a69f4fc6"
+      },
+      {
+        "id": "7887293e-e178-42f8-8d37-0d58065c79b3",
+        "sourceRecordId": "1123",
+        "url": "https://recrutement.cihbank.ma/1123_offre-emploi-ingenieure-de-production-monetique.html",
+        "revision": 1,
+        "publicationDate": "2026-12-04",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "4bf6c7851135c21c0f2145874d9cfb90597ee6e21678c9523b4c426dad5e998d"
+      },
+      {
+        "id": "4b5f36af-85a6-433c-9416-6e02fede4566",
+        "sourceRecordId": "1124",
+        "url": "https://recrutement.cihbank.ma/1124_offre-emploi-responsable-projet-tma-et-testing-monetique.html",
+        "revision": 1,
+        "publicationDate": "2026-12-04",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "e856a0fba8b3ae67745f1914faa5c07823400dde09b47bf679eae0d6e50a272a"
+      },
+      {
+        "id": "dc8c8190-d568-4cb6-843a-d138dbf12d61",
+        "sourceRecordId": "637",
+        "url": "https://recrutement.cihbank.ma/637_offre-emploi-chargee-de-compte-taroudant.html",
+        "revision": 1,
+        "publicationDate": "2026-11-20",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "4d857b18659f5d8e53f2afe53c68b255b9e774ec9c3b3ec4f49ea057fb46d1dd"
+      },
+      {
+        "id": "4b08c6e6-f888-47a3-bfb7-6fd9a01e620a",
+        "sourceRecordId": "1120",
+        "url": "https://recrutement.cihbank.ma/1120_offre-emploi--responsable-de-gestion-partenaires-et-multicanal.html",
+        "revision": 1,
+        "publicationDate": "2026-12-04",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "cbcfdd88c2ab6d7db448a32b90dc8d8e932aedb07ead0d2ca36b414da6eb3c98"
+      },
+      {
+        "id": "e25de95d-abfb-4d8f-b3c6-614edfd1a34a",
+        "sourceRecordId": "1110",
+        "url": "https://recrutement.cihbank.ma/1110_offre-emploi-directeur-dagence-casablanca.html",
+        "revision": 1,
+        "publicationDate": "2026-11-25",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "23b1e768d8130ccea2f6b8456dfc52088510b1fc45256f8cdb4a97742d6d780b"
+      },
+      {
+        "id": "fb1b460b-78ee-4b4d-ae41-94c5bc8ecbc6",
+        "sourceRecordId": "1053",
+        "url": "https://recrutement.cihbank.ma/1053_offre-emploi-chargee-de-comptes-laayoune.html",
+        "revision": 1,
+        "publicationDate": "2026-11-20",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "7bcf7fda927aeb5d7e92101573fc2d5aebcad19aec92beb1e8824e38af475209"
+      },
+      {
+        "id": "3a9d86e8-45c4-4812-a31c-835ce8faa07f",
+        "sourceRecordId": "1000",
+        "url": "https://recrutement.cihbank.ma/1000_offre-emploi-team-manager-plateforme-de-vente-a-distance.html",
+        "revision": 1,
+        "publicationDate": "2026-11-19",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "00de96b089e75b6fd751f0daf4ef825d335a28eaf8d40be1b78cc64b445fdf3b"
+      },
+      {
+        "id": "4f0c6299-c778-4641-8e0b-b26718202347",
+        "sourceRecordId": "922",
+        "url": "https://recrutement.cihbank.ma/922_offre-emploi-responsable-gestion-partenaires-et-multicanal.html",
+        "revision": 1,
+        "publicationDate": "2026-12-03",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "d96d48ea7a291aeef4028176b242b86bdc7ce84be91c9b86b001b534706de706"
+      },
+      {
+        "id": "15314242-7024-4f39-8f64-78e57b9656f6",
+        "sourceRecordId": "999",
+        "url": "https://recrutement.cihbank.ma/999_offre-emploi-chargee-de-clientele-a-distance.html",
+        "revision": 1,
+        "publicationDate": "2026-11-25",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "c80f0e872142300245ec256f706f5ee3268066696272bc3272e005fd084f6995"
+      },
+      {
+        "id": "128ef799-5af7-4fdf-bfd4-807284835f14",
+        "sourceRecordId": "1098",
+        "url": "https://recrutement.cihbank.ma/1098_offre-emploi-chargee-de-compte-rabat.html",
+        "revision": 1,
+        "publicationDate": "2026-11-19",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "1c7e9214da4d041df4f2c205ee4f9b68a5c4fcc10561bc5eab444caa0689bd77"
+      },
+      {
+        "id": "35f258a2-6771-4ef0-b1e1-010d7c5462c6",
+        "sourceRecordId": "936",
+        "url": "https://recrutement.cihbank.ma/936_offre-emploi-chargee-de-compte-tanger.html",
+        "revision": 1,
+        "publicationDate": "2026-11-29",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "1c7e9214da4d041df4f2c205ee4f9b68a5c4fcc10561bc5eab444caa0689bd77"
+      },
+      {
+        "id": "5ca6ec47-1ea1-4d61-ac1d-d1ce56f10a7a",
+        "sourceRecordId": "842",
+        "url": "https://recrutement.cihbank.ma/842_offre-emploi-gestionnaire-flux-multicanal-et-partenaires.html",
+        "revision": 1,
+        "publicationDate": "2026-12-04",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "6b476d56e233450686b32883ba0ef4f69959cb704918cc50dd3cb1849cbb2489"
+      },
+      {
+        "id": "c927503c-4341-443a-9216-a1cd1c67a324",
+        "sourceRecordId": "1117",
+        "url": "https://recrutement.cihbank.ma/1117_offre-emploi-chargee-de-suivi-de-la-qualite-daccueil-et-de-linformation-reseau.html",
+        "revision": 1,
+        "publicationDate": "2026-11-30",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "569763a81da89d193758303fc2d7e358a5d696722d4118c7abb2109ac23d1ccb"
+      },
+      {
+        "id": "06e148f9-4beb-4f18-95f7-50e21ceb6c52",
+        "sourceRecordId": "1116",
+        "url": "https://recrutement.cihbank.ma/1116_offre-emploi-animateurtrice-segments-fonctionnaires-retraites.html",
+        "revision": 1,
+        "publicationDate": "2026-11-30",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "dfb3b11eb059120eba3758ee31582dff617db632b35c58ceb264db2abc30b9cf"
+      },
+      {
+        "id": "a44aa68f-8759-41f0-94ff-e1c52be711dd",
+        "sourceRecordId": "1113",
+        "url": "https://recrutement.cihbank.ma/1113_offre-emploi-responsable-digital-banking.html",
+        "revision": 1,
+        "publicationDate": "2026-11-29",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "e1b6f0e84db4cc9d87d00e68e0a741a3d809426758a5856babb56db23ba48b4f"
+      },
+      {
+        "id": "66e3a61f-1de5-4136-965e-e7300d010b25",
+        "sourceRecordId": "1027",
+        "url": "https://recrutement.cihbank.ma/1027_offre-emploi-chargee-de-clientele-laayoune.html",
+        "revision": 1,
+        "publicationDate": "2026-11-20",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "2db1b92bed8753c684476462afdcea49864c9f25ced3812d869673f090d67076"
+      },
+      {
+        "id": "8a17cb9e-93f6-4ce4-a6a3-6d081d04c530",
+        "sourceRecordId": "1122",
+        "url": "https://recrutement.cihbank.ma/1122_offre-emploi-cheffe-de-projets-monetique-pole-si.html",
+        "revision": 1,
+        "publicationDate": "2026-12-04",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "12d5417811820e7ba62c435c34ecde2e8b5c91228110cbf07abdad6916879038"
+      },
+      {
+        "id": "2709421e-6081-4102-9450-78f7c219f102",
+        "sourceRecordId": "1063",
+        "url": "https://recrutement.cihbank.ma/1063_offre-emploi-chargee-de-comptes-casablanca.html",
+        "revision": 1,
+        "publicationDate": "2026-12-08",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "23e8fa7f8fe4083e8493ed3174d547f115d4f1fbe12e6e247c53231f4a97de5d"
+      },
+      {
+        "id": "6af9053d-ab35-4648-b51c-8b8b1d2cae40",
+        "sourceRecordId": "1107",
+        "url": "https://recrutement.cihbank.ma/1107_offre-emploi-gestionnaire-caisse-centrale.html",
+        "revision": 1,
+        "publicationDate": "2026-12-04",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "439430809738929cdd89041ee5dd15a41de937ede9c91d6f9a87c3f142396893"
+      },
+      {
+        "id": "882bc502-6f37-4fc2-b699-cb746bd4b1bd",
+        "sourceRecordId": "914",
+        "url": "https://recrutement.cihbank.ma/914_offre-emploi-analyste-risque-credit.html",
+        "revision": 1,
+        "publicationDate": "2026-11-10",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "34442ca9056d971a56878361157d7add8c02953cd67fb90d9d17d8cb9a52d61c"
+      },
+      {
+        "id": "208bc7fb-d5c3-4222-a0da-5f4c12090bf6",
+        "sourceRecordId": "1125",
+        "url": "https://recrutement.cihbank.ma/1125_offre-emploi-charge-daffaires-speciales.html",
+        "revision": 1,
+        "publicationDate": "2026-12-08",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "3aaf880d2b0a3cb31b3ae6d964501c79ff211d219e966d52dacc10e23db2e4eb"
+      },
+      {
+        "id": "33a52026-5bc5-4adc-9bbb-e09c85f32635",
+        "sourceRecordId": "1118",
+        "url": "https://recrutement.cihbank.ma/1118_offre-emploi-cheffe-de-projet-marketing-marche-des-professionnels-et-tpe.html",
+        "revision": 1,
+        "publicationDate": "2026-11-30",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "761603439c728c5b73b16215652d1f6af5fee4b8272d8719bd771c4061333bd7"
+      },
+      {
+        "id": "bf237b29-d713-4050-89d1-f9a1036de790",
+        "sourceRecordId": "1109",
+        "url": "https://recrutement.cihbank.ma/1109_offre-emploi-stage-pfe-si.html",
+        "revision": 1,
+        "publicationDate": "2026-11-19",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "9d70d5b0aa5e7ea51b2a96b612f878f244c8283fc3957e1f153503b2c78ceaae"
+      }
+    ]
+  },
+  {
+    "sourceId": "credit-maroc",
+    "startedAt": "2026-12-12T13:11:37.899Z",
+    "finishedAt": "2026-12-12T13:12:07.357Z",
+    "authorized": true,
+    "authorizationBasis": "USER_APPROVED_PUBLISHED_RSS_RULES_REVIEW",
+    "rightsHolderWrittenPermission": false,
+    "evidence": "docs/evidence/public-feed-decisions-2026-12-12.json",
+    "validMoroccanRecords": 11,
+    "unknownCountryRecords": 9,
+    "visibleTotal": 110,
+    "report": {
+      "outboxPending": 0,
+      "invalid": 0,
+      "valid": 20
+    },
+    "run": {
+      "id": "79f3aae1-a92b-41f0-812f-c05a7bb8dbf1",
+      "source_id": "credit-maroc",
+      "started_at": "2026-12-12T13:12:03.684Z",
+      "finished_at": "2026-12-12T13:12:07.158Z",
+      "status": "FINISHED",
+      "report": {
+        "null": false,
+        "type": "jsonb",
+        "value": "{\"valid\": 20, \"invalid\": 0, \"outboxPending\": 0}"
+      }
+    },
+    "records": [
+      {
+        "id": "636bb3dd-5831-489e-8a71-c5f4b0db70de",
+        "sourceRecordId": "8301c829596a20700ca02e72aec6dd10b73272d8e8afda1645b5a28a07e1568c",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3315&idOrigine=502&LCID=1036&offerReference=2026-3315",
+        "revision": 2,
+        "publicationDate": "2026-12-10",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "679a7fea579162c448db2615b56b74e5e70793d218c8df8f7ba12d5dd147b59c"
+      },
+      {
+        "id": "62f85a65-6d13-410a-92d9-392ae93df2fa",
+        "sourceRecordId": "f2d3bebff91944b00e9b8f18cff7eccaf40b93150fd1dfff11cffb4fb0063c13",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3344&idOrigine=502&LCID=1036&offerReference=2026-3344",
+        "revision": 2,
+        "publicationDate": "2026-11-16",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "6f9ec2e18c63f5919dec5996fa5939ddfdd29f02d03b0e8231bf3814dcc0b9a2"
+      },
+      {
+        "id": "301aa063-320f-41b2-97a2-19d67d95d587",
+        "sourceRecordId": "3231d63557be176ee5c1defb1608f05570957673ec2f487548a830785a9b7a50",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3346&idOrigine=502&LCID=1036&offerReference=2026-3346",
+        "revision": 2,
+        "publicationDate": "2026-11-17",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "bba5534a880b755b509fdec03960ae809830d6463320fced9bd4e0e945a3679b"
+      },
+      {
+        "id": "6f068068-5d21-43a1-9a59-7db7666c8c2e",
+        "sourceRecordId": "e932e71c77db0ada33b6a15c5128b324120f89921c9062067d16572f70a80d3b",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3356&idOrigine=502&LCID=1036&offerReference=2026-3356",
+        "revision": 2,
+        "publicationDate": "2026-12-11",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "3daa150f9d655cca3dc168165bb001fd227a064b9798e54cae7c176279360121"
+      },
+      {
+        "id": "4bf183f2-7c8c-46a0-b9ea-e1d5ba8a1128",
+        "sourceRecordId": "6e6fbd91b8ac224d715b932ce0b029ebb90b5e4602b0409da875b237bb10cf4b",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3353&idOrigine=502&LCID=1036&offerReference=2026-3353",
+        "revision": 2,
+        "publicationDate": "2026-12-03",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "a5348a0257890c03fc39ce86ed6b72fa8718080bf99351d184cd49ca9c0fe3dc"
+      },
+      {
+        "id": "698e1db4-0103-4446-85aa-c1bd05e60566",
+        "sourceRecordId": "b11d9298fda46b3cc1e2a7afaf24799126b2e153c79c66b4ce3f7a8616145d06",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3352&idOrigine=502&LCID=1036&offerReference=2026-3352",
+        "revision": 2,
+        "publicationDate": "2026-12-01",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "f33875af1573cf4f66b185691bebc3b866f4f0caad46e027efaed3f6b412cc19"
+      },
+      {
+        "id": "cdfeb869-0133-4fde-9653-bd1041cdcf27",
+        "sourceRecordId": "6510b6602bce145435052f36d5b629d48abea39bc3b0db5fe5ce6233ec0c1469",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3322&idOrigine=502&LCID=1036&offerReference=2026-3322",
+        "revision": 2,
+        "publicationDate": "2026-11-25",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "3cd240fd95b1629e17ef9958d14e6aeff8bd6726c58865eb2e526dab8978b358"
+      },
+      {
+        "id": "2face9bc-fd5c-46a6-b5ad-600acea1b19b",
+        "sourceRecordId": "68d878af8dafa495ccf0840e872807e120ff8617894d2b2b0825372d87aff48a",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3350&idOrigine=502&LCID=1036&offerReference=2026-3350",
+        "revision": 2,
+        "publicationDate": "2026-12-01",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "0652a798c2e2c8a1b1ec22c47cccaa348e046c6b9c3fceb06911a83f240b8fdc"
+      },
+      {
+        "id": "66ac18a1-8694-461f-9561-12522ec96332",
+        "sourceRecordId": "6337616d66de2cbb3cbe7c53d21fef4ed03e00c6da2a23c8c67464f97076e297",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3354&idOrigine=502&LCID=1036&offerReference=2026-3354",
+        "revision": 2,
+        "publicationDate": "2026-12-07",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "bdd1dc89c1aef6cf7a7306206c54335ee4d88b098b9371c5f814315fedda7fad"
+      },
+      {
+        "id": "b74a465a-db48-4103-b47e-d7c7d0538190",
+        "sourceRecordId": "18de6119727a31b14852dbcf0a7654c11fd08a4ea01b3ee4dda15a977be0f59d",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3263&idOrigine=502&LCID=1036&offerReference=2026-3263",
+        "revision": 2,
+        "publicationDate": "2026-11-20",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "3c30b226f600f9964e4745436f8a6e07df57a5e173b5b128f99d0055d2ffe3db"
+      },
+      {
+        "id": "060f2e2b-cefd-4c08-b8b9-ed7be198d49e",
+        "sourceRecordId": "a149f7cf022fe00d2901bc7e9411c2e93380fd3cc65e3741babd548498d5f98f",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3343&idOrigine=502&LCID=1036&offerReference=2026-3343",
+        "revision": 2,
+        "publicationDate": "2026-11-17",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "91633a68b6a2e309e610747846ca0ea3038afc0b903acdd8aa00a303ee5e5261"
+      },
+      {
+        "id": "dae2e86e-7711-4aa2-8413-d180f38c158b",
+        "sourceRecordId": "45915e96b56300ea74511b03b5892aac838bd7029a31b826d4505b594d58ba5a",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3349&idOrigine=502&LCID=1036&offerReference=2026-3349",
+        "revision": 2,
+        "publicationDate": "2026-11-25",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "d56a5078b25d21efa28e3ec0bdd86c3daac9e0a292c393b23c23e489c2d5b254"
+      },
+      {
+        "id": "3848bc10-a81b-4b3a-b2ab-7f7b3dc08e64",
+        "sourceRecordId": "e209b3ab3ef8e07ab9023696b69ad644d6f23440f223510af29d35fc74a63334",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3278&idOrigine=502&LCID=1036&offerReference=2026-3278",
+        "revision": 2,
+        "publicationDate": "2026-11-24",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "5d17d9de7ea5e861707d2ea3d9aea66f0c1abc0fc06a0c0df0000555bd0bdc49"
+      },
+      {
+        "id": "c6df639a-6f8d-4335-85a3-a175771594e1",
+        "sourceRecordId": "86d79f5417686c300e5d7c1fd00789986793431e16bece084ab4fb90f9dcf3dd",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3355&idOrigine=502&LCID=1036&offerReference=2026-3355",
+        "revision": 2,
+        "publicationDate": "2026-12-04",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "f3f1578bdd0cdd8f797ac8fb42cf039c1b250a64c4f31879ee59144d16364e2f"
+      },
+      {
+        "id": "7be43882-a03d-47e8-bf94-9123045fbfa2",
+        "sourceRecordId": "dd1a352c7d965eb236380b48ba079dc405b8b6ef92d899896830c553a33cdf0b",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3333&idOrigine=502&LCID=1036&offerReference=2026-3333",
+        "revision": 2,
+        "publicationDate": "2026-12-10",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "3c30b226f600f9964e4745436f8a6e07df57a5e173b5b128f99d0055d2ffe3db"
+      },
+      {
+        "id": "eb3d2f3b-13a8-4791-a033-cdc798964b82",
+        "sourceRecordId": "89ff5a8b7eb16a4eb4722ac6fc9f532b5d5fa9532c8872868a0eea6e017806f1",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3294&idOrigine=502&LCID=1036&offerReference=2026-3294",
+        "revision": 2,
+        "publicationDate": "2026-12-01",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "c5cfb166f342ad4d543e5ed70ed2ff2e6bfd2863122d9f27c12f48480fdb9f54"
+      },
+      {
+        "id": "39137166-b7ae-4299-9569-5a04553271b4",
+        "sourceRecordId": "c6ff8dcd687c8862d0c04a79ccf0bbdc99094d416d724fe1ae9c087dbd9e819f",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3342&idOrigine=502&LCID=1036&offerReference=2026-3342",
+        "revision": 2,
+        "publicationDate": "2026-12-01",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "cbe8b526cf8cecb17b80fdd00eb53ba2d5470ed7c0a86d672f1b122b50fac9db"
+      },
+      {
+        "id": "a2b40f85-fc9e-4694-b7bf-cc48a23e05b6",
+        "sourceRecordId": "6681e74e23b40d5c308d8bc62c56d03bca2661b00d8e2a6ac879e7f4870ebb4d",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3345&idOrigine=502&LCID=1036&offerReference=2026-3345",
+        "revision": 2,
+        "publicationDate": "2026-11-17",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "b64d5776d096ab95bf41bf78cc7a994e20396ad2f46c5b9689886c4ae3b7a1ef"
+      },
+      {
+        "id": "b404e6f4-1d1c-4df2-a142-11e15bf3179e",
+        "sourceRecordId": "231192f6784628f3a88b3f81354c2def660847fa65e788182d04271a723ac563",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3348&idOrigine=502&LCID=1036&offerReference=2026-3348",
+        "revision": 2,
+        "publicationDate": "2026-11-20",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "5158db63dc77de2a719e71e95c050bc05aed1150961278589e960e427380df77"
+      },
+      {
+        "id": "7bf1c7b1-235d-43db-b8fd-82ee9379ab12",
+        "sourceRecordId": "a0a8ed85c68d032bc64280237c6ec1dfe03869d9eddb98cb129097929e1e58d3",
+        "url": "https://carriere.creditdumaroc.ma/Pages/Offre/detailoffre.aspx?idOffre=3347&idOrigine=502&LCID=1036&offerReference=2026-3347",
+        "revision": 2,
+        "publicationDate": "2026-11-20",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "3c30b226f600f9964e4745436f8a6e07df57a5e173b5b128f99d0055d2ffe3db"
+      }
+    ]
+  },
+  {
+    "sourceId": "jawb",
+    "startedAt": "2026-12-12T13:11:37.899Z",
+    "finishedAt": "2026-12-12T13:12:10.590Z",
+    "authorized": true,
+    "authorizationBasis": "USER_APPROVED_PUBLISHED_RSS_RULES_REVIEW",
+    "rightsHolderWrittenPermission": false,
+    "evidence": "docs/evidence/public-feed-decisions-2026-12-12.json",
+    "validMoroccanRecords": 43,
+    "unknownCountryRecords": 7,
+    "visibleTotal": 110,
+    "report": {
+      "outboxPending": 0,
+      "invalid": 0,
+      "valid": 50
+    },
+    "run": {
+      "id": "fbaf22d4-6cc4-4318-8a90-f8a803d67f3b",
+      "source_id": "jawb",
+      "started_at": "2026-12-12T13:12:07.459Z",
+      "finished_at": "2026-12-12T13:12:10.461Z",
+      "status": "FINISHED",
+      "report": {
+        "null": false,
+        "type": "jsonb",
+        "value": "{\"valid\": 50, \"invalid\": 0, \"outboxPending\": 0}"
+      }
+    },
+    "records": [
+      {
+        "id": "7d470e6e-eae2-4103-8512-d657d354d1cf",
+        "sourceRecordId": "0dac11b26660e282504de66c4d8a7193cc47d79c26d22156ae08b3b1ab3a59b9",
+        "url": "https://jawb.ma/offres/commercial-terrain-freelance-agadir-agadir-9b1c96c4",
+        "revision": 2,
+        "publicationDate": "2026-11-23",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "9175137bb8affce4f36cd24008faf8b71d9fb56648375abb96f9a59cbedf344b"
+      },
+      {
+        "id": "72000ba9-6c1e-45c0-b63a-c2220aec0325",
+        "sourceRecordId": "cf0b2a6ae64579b1f7ab58e4cb3ef6f3739aa40d7f9d8f2b843923743dba440a",
+        "url": "https://jawb.ma/offres/stage-ressources-humaines-et-recrutement-marrakech-marrakech-5fc86a20",
+        "revision": 2,
+        "publicationDate": "2026-11-24",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "e31e245dcfeb83c3dfaa084787f4b545078c91c993b9bcfe0b2ef582609297fe"
+      },
+      {
+        "id": "5163297e-a862-45e4-a523-e6ece9e95a28",
+        "sourceRecordId": "37271195d35bc60f20621c040846f29ff4964d3c4252a812fb6e029ba4049f80",
+        "url": "https://jawb.ma/offres/technicien-topographe-confirme-cdi-marrakech-marrakech-4dbbc79e",
+        "revision": 2,
+        "publicationDate": "2026-11-28",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "dbb82c845c42f6e27da82b469bb26c306fcf8213c662c4389d164ff92d8d597e"
+      },
+      {
+        "id": "8c43633f-3117-4e7a-8dbc-6f7ade763bf3",
+        "sourceRecordId": "999908567d0c6984afdbf60f52f107517f6da49551113d8002015e9983cb95f4",
+        "url": "https://jawb.ma/offres/commercial-b2b-uk-debutant-meknes-freelance-meknes-23e57858",
+        "revision": 2,
+        "publicationDate": "2026-11-26",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "4e74bb26300465d3d8ce4496d599a831804151c0cd6d2e436fced22b2bb2993d"
+      },
+      {
+        "id": "4e2f2734-954e-4ad4-9193-5ef6761e7492",
+        "sourceRecordId": "5af8b674e03a0d96c593d4789db7befbc43fcd05476718cc452ba25abea710d1",
+        "url": "https://jawb.ma/offres/correcteur-de-textes-en-darija-freelance-casablanca-casablanca-7d06d4fb",
+        "revision": 2,
+        "publicationDate": "2026-12-11",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "488dafbd60e4498e51981655177cf7312f5447a4bb7f39409bea06c216edbc28"
+      },
+      {
+        "id": "3f73973b-1275-4515-a941-5f3b4ca88a8b",
+        "sourceRecordId": "0c0d7f180cc9657f7b98a61ba0a14c5f88dd37f4332ef616a871cf2129de8ee1",
+        "url": "https://jawb.ma/offres/commercial-terrain-freelance-debutant-tetouan-tetouan-c63a3272",
+        "revision": 2,
+        "publicationDate": "2026-12-08",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "3c350f6aa166bd07c9b6d1703cb8583c41903220c9693f3434a859a06e85d9be"
+      },
+      {
+        "id": "ec69184d-5760-40cb-a6f0-e7b4b8ad9f3b",
+        "sourceRecordId": "d26670b292f8c7253fb8ce5f0fa4cd66491e44d6b73333e67254dd0e4f5aa8c6",
+        "url": "https://jawb.ma/offres/commercial-en-vente-debutant-marrakech-marrakech-0b4fa2ac",
+        "revision": 2,
+        "publicationDate": "2026-11-30",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "e6b75e765d4d18883f586e0ae9894ad6935234dba9aff7ff50fc29447f51281a"
+      },
+      {
+        "id": "45f1e7ee-8863-4b72-bd70-24bdb8f1fccc",
+        "sourceRecordId": "3bde5771badf46745d4777932bcf8ec2a707fadd258a5c584313e7a5783d11b5",
+        "url": "https://jawb.ma/offres/assistant-administratif-et-secretariat-cdi-casablanca-casablanca-4365486e",
+        "revision": 2,
+        "publicationDate": "2026-11-19",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "79b96032a9928bd6d615eff4b047e0a2cfd2928a66ee79b3be0b2e3c726022df"
+      },
+      {
+        "id": "0ff8b988-8e85-44a6-a730-fd8a34d35b1a",
+        "sourceRecordId": "cd7ccf07fa56dc35c97a9eba2d22f2230ce48d3230d7f03740abd7963f006229",
+        "url": "https://jawb.ma/offres/agent-commercial-b2b-independant-noyaux-de-transformateurs-commission-casablanca-a9194742",
+        "revision": 2,
+        "publicationDate": "2026-11-13",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "204a9f00737d4b8238d635da790eef09e32a320c4c17965a94dc63320224d4a7"
+      },
+      {
+        "id": "5a3f8019-f991-4b63-b3c0-510443d0943f",
+        "sourceRecordId": "7aa2855f2318a00a04118c3e6b137fdd28b99323e2aeb5f11fcd911c46821381",
+        "url": "https://jawb.ma/offres/chauffeur-poids-lourd-expert-tanger-cdi-tanger-f1a1d3fe",
+        "revision": 2,
+        "publicationDate": "2026-12-07",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "8b6d404b501ee4264ca58ea29b00f8c0db78a4e359b2d4495eacf111d319d40c"
+      },
+      {
+        "id": "606c36bd-ee9c-4322-9ef5-08c42fa8c378",
+        "sourceRecordId": "8c647abdfe70c7063a5ead6b3e9ffc5060aa2581fd7676037a5e3f38a95f2248",
+        "url": "https://jawb.ma/offres/commercial-freelance-b2b-decoration-murale-casablanca-casablanca-b0b4dfc7",
+        "revision": 2,
+        "publicationDate": "2026-12-01",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "b5a91de8f5669fa76c00aaf7b2474ed3b94f73c994dc7d51c788979fafd97659"
+      },
+      {
+        "id": "d655af95-5a3a-4fa5-aa4a-62a0e8db36e7",
+        "sourceRecordId": "65f8fcdbdbcbdcb0f7737cb2a3e4cae2e705b0dbb0614361604bace2875b6213",
+        "url": "https://jawb.ma/offres/infographiste-debutant-meknes-meknes-d3f2e673",
+        "revision": 2,
+        "publicationDate": "2026-11-15",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "12ec9bd0d1b71fd5bf0b68fc4f6f91809eafdd971dd26b0df354da3640ae39f2"
+      },
+      {
+        "id": "280e7ede-1f05-433a-8896-282fa1b0fcbd",
+        "sourceRecordId": "d819431016c75256b80f5d1dc07baf6200aa9cc515e379c5af280b485d0ef1c6",
+        "url": "https://jawb.ma/offres/responsable-comptable-senior-hf-comptabilite-francaise-casablanca-f40b22a1",
+        "revision": 2,
+        "publicationDate": "2026-11-12",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "cbba74d87c13644f644be92553cad85e65823348b620cd2f2afbd02e70d72d94"
+      },
+      {
+        "id": "dbe2e67e-e5f0-4a65-bba1-70c02e616915",
+        "sourceRecordId": "d4abf874e0fa767280113059800007c1c57a9088a73f2230797bd2bc661add89",
+        "url": "https://jawb.ma/offres/vendeuse-boulangerie-patisserie-casablanca-casablanca-de8be129",
+        "revision": 2,
+        "publicationDate": "2026-12-10",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "5e1dfbf868ed7e7aaf0581bb7189b4cd51bae5117897b3e2ae531be66161f6e6"
+      },
+      {
+        "id": "5bc2848d-781c-45bd-9914-559f7265ace5",
+        "sourceRecordId": "dbe0e19601da7aea7a6718fa78a9883181d820e092d55319f67bcb5bdeed7688",
+        "url": "https://jawb.ma/offres/chauffeur-prive-drivemeworld-casablanca-et-rabat-casablanca-9ba2e5e2",
+        "revision": 2,
+        "publicationDate": "2026-12-09",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "fc57f1f5e15f4a1f4a2191271ac08fac4b8116d8d026ec3430068261ffd47ba9"
+      },
+      {
+        "id": "df1bfda8-4fb3-469f-8e47-b757d3ae3fd7",
+        "sourceRecordId": "ca63bfe0357c288445939b0e899c945d8a89c5cf7782e14e5695dce590dacaa1",
+        "url": "https://jawb.ma/offres/commercial-terrain-cdi-casablanca-casablanca-11e464eb",
+        "revision": 2,
+        "publicationDate": "2026-12-07",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "a210676afb8b610fbf207724570df7d30f87a837a5bbcfc68f3a90ec6b047e59"
+      },
+      {
+        "id": "79525d8b-6733-4629-baae-30652a6a83c9",
+        "sourceRecordId": "5c80d511d0a93b8225893882bf7df8d546696ca17471c796fca1f6343a5ef4af",
+        "url": "https://jawb.ma/offres/stage-prompt-engineer-ia-marrakech-marrakech-6a6028ba",
+        "revision": 2,
+        "publicationDate": "2026-11-20",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "8e5c87e89c73fca14a7cd356e1962c4272dc297a188444a1d8d8232d73c61d22"
+      },
+      {
+        "id": "caf28cf7-199b-45a5-8b2d-70a2d571742c",
+        "sourceRecordId": "f578f03061467471b7cbf526f29c86e3cf88f600efaf593813dae1287dfbef6f",
+        "url": "https://jawb.ma/offres/caissierere-boulangerie-patisserie-cdi-casablanca-maarif-casablanca-253d1e40",
+        "revision": 2,
+        "publicationDate": "2026-12-10",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "2f06db632d17435cbd9bd33b483104b6b6724eb84709f2b34e1d237ab9087aaf"
+      },
+      {
+        "id": "78c56eaa-572e-4cb9-ad12-b48f041e9cd1",
+        "sourceRecordId": "f3befe38e8f3f0a97c25f7190ce62f278079ace8b3d19e0582128f06b3a2c1a7",
+        "url": "https://jawb.ma/offres/electromecanicien-hf-berrechid-3567ec30",
+        "revision": 2,
+        "publicationDate": "2026-11-20",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "6752946c22542e7fdebbb2d672d2b5288b156965b51e257c39bdfe9ae187b112"
+      },
+      {
+        "id": "db6463a2-0fee-460d-b834-c5ed04b729af",
+        "sourceRecordId": "f5ffc9c683f7dc29164690390e5ab95fbb27b9dc1c0cae5e79d3db77fab170bf",
+        "url": "https://jawb.ma/offres/enseignant-danglais-en-ligne-pour-francophones-120-a-200-mad-par-heure-casablanca-b83096e0",
+        "revision": 2,
+        "publicationDate": "2026-11-10",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "07ef8e66a3812db388832b4139679eac5b881f3399939dbcde64cb50aa1ff7b4"
+      },
+      {
+        "id": "9cbde56e-05d0-47be-a979-6e8ce332ed99",
+        "sourceRecordId": "777f712c443ab9c870c39175902552b1c21669dbb191d00ab3b43f38e8d51fa9",
+        "url": "https://jawb.ma/offres/agente-de-vente-casablanca-b3b7de97",
+        "revision": 2,
+        "publicationDate": "2026-11-09",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "f6d54a43e0fa639000ae0380b562833075a103bd6c2ade68c8794187ff21da99"
+      },
+      {
+        "id": "6b0802c4-0827-4409-ad12-280824fd22de",
+        "sourceRecordId": "cc6602b3ac1c1b579ce3533b9f12060b60abb5d53c156d9ce92e193914bd1386",
+        "url": "https://jawb.ma/offres/charge-de-recrutement-freelance-azilal-azilal-e4fcfecd",
+        "revision": 2,
+        "publicationDate": "2026-11-18",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "12438a4421729f856f4281440f69cf21b98ed90d4159055ea1e852bfff24d2f5"
+      },
+      {
+        "id": "ed8acb18-97dc-4139-bd28-76e8deebda69",
+        "sourceRecordId": "4d5135912117f2b8851be9d73d6d9b53ac353e5a311c11780d046a8613e42b0b",
+        "url": "https://jawb.ma/offres/stage-marketing-digital-seo-marrakech-marrakech-1979f22a",
+        "revision": 2,
+        "publicationDate": "2026-11-25",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "ebd1f29d2c11223ccf1765c90b09bc30d7efdd8064546303f8e6bf54aa4d1380"
+      },
+      {
+        "id": "9cfa5e4f-5a15-4209-85cd-d341c58b9e6e",
+        "sourceRecordId": "425d0758c7e344a87b578af68a40977b98588fcc804c9d6b8210e685f0c2431b",
+        "url": "https://jawb.ma/offres/commercial-b2b-outbound-freelance-meknes-meknes-ab4938f0",
+        "revision": 2,
+        "publicationDate": "2026-11-29",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "e70456db22fb495725c8da6e7f75be9c8f4a5b7c9085a7fc4b877687cb2697fd"
+      },
+      {
+        "id": "c8c78f3b-4a56-494d-9720-ac9f2cd5f810",
+        "sourceRecordId": "8d79b8bf13b567885253322bb0c591e172b039e9e3fbc1a6f7e920056ec3b003",
+        "url": "https://jawb.ma/offres/chargee-marketing-hf-berrechid-adc4e490",
+        "revision": 2,
+        "publicationDate": "2026-11-13",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "babf1d738e7b4d1ce83b017af7bd9e0d4438f93399e582060334b49b3821e28a"
+      },
+      {
+        "id": "b2e788c9-8b42-42b5-87e9-0119c1f3386c",
+        "sourceRecordId": "270c25f93991128225b446fd984bdeafd111b80198d1c8e1de1c229db1b97bb8",
+        "url": "https://jawb.ma/offres/commerce-vente-immobilier-1-2-ans-marrakech-marrakech-628d0a0b",
+        "revision": 2,
+        "publicationDate": "2026-11-09",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "8103f4c393b5318cd678709e6c08ffcc1c8089af32a250ba02d43457c3e76619"
+      },
+      {
+        "id": "069c60a9-d835-43dd-9ca9-8bd0cb72ca2c",
+        "sourceRecordId": "2a9353301d9dd45c3678147c031b211fe46dacbe6dc711f6bb4218e25aa322a2",
+        "url": "https://jawb.ma/offres/stagiaire-marketing-digital-content-seo-marrakech-marrakech-62759ecb",
+        "revision": 2,
+        "publicationDate": "2026-11-19",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "f455e3d6d56c0204be8aad623cc511acc51d3e3e6ba1f094fea1e659af0841f6"
+      },
+      {
+        "id": "e064b6ca-e8a1-4d82-9ce2-1b4d425b2879",
+        "sourceRecordId": "978b02cda3ff6d5c8e7ab87d3bfd6352237ca514e3c98bae6a425addbfaea6fa",
+        "url": "https://jawb.ma/offres/directeur-marketing-hf-berrechid-a8e81fe4",
+        "revision": 2,
+        "publicationDate": "2026-11-13",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "618d2b600064d444a18b7a7c7c7c8a308752792b33c3aa4377b0c9a5f095fc50"
+      },
+      {
+        "id": "7325a404-441e-4002-9d39-a3b5b57805ba",
+        "sourceRecordId": "9f465621c3dab62f380ef3c49e20d2120b4df6378f3b979b27e67a2776ce39c0",
+        "url": "https://jawb.ma/offres/chef-de-projet-ingenierie-industrielle-benslimane-cdi-benslimane-8a50569c",
+        "revision": 2,
+        "publicationDate": "2026-11-25",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "b156d23f068ab9d2264ba57b8b6aea5ebd7ff52b7ba1bc3b5275ad0756b89f33"
+      },
+      {
+        "id": "72656464-5b4d-42e1-8148-0bfb89dc3bb3",
+        "sourceRecordId": "52eb5c32acbec3b3a3318425a61f485efdc975e5478860d52b10f5c3060d467e",
+        "url": "https://jawb.ma/offres/freelance-marketing-digital-reseau-el-kelaa-des-sraghna-el-kelaa-des-sraghna-bccd261a",
+        "revision": 2,
+        "publicationDate": "2026-11-18",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "8f07eb200b5c4b26b30cde10f4cdf8d89ef0d34eead58f65ead55b51f41d9875"
+      },
+      {
+        "id": "e94bf284-3141-4d26-9fea-658362b55292",
+        "sourceRecordId": "8b8f3b005bd9313e17913809746270782012d9003f36e943626a1b822a2fc305",
+        "url": "https://jawb.ma/offres/ingenieur-etudes-techniques-cdi-mohammedia-mohammedia-0596e786",
+        "revision": 2,
+        "publicationDate": "2026-11-30",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "210ba5d3726fe65d9747e4fe353336f29c88dd92fefba0af300ace705e39dcdf"
+      },
+      {
+        "id": "dcf2c976-2edb-4655-bd8c-238b157a159d",
+        "sourceRecordId": "171b1ba6215c63d11b579107522ed7f6eb7bbdd14b0676f10e2d8027073f668b",
+        "url": "https://jawb.ma/offres/commercial-magasin-senior-casablanca-casablanca-f575452d",
+        "revision": 2,
+        "publicationDate": "2026-12-10",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "fec0c8b16452be821bb922b6a9e9d61f8de321039101b8d5242f242cfefd37f3"
+      },
+      {
+        "id": "c74e3387-2c44-4e0e-9e09-a8737355bc26",
+        "sourceRecordId": "f3498570847ca5999ba8f4be2278a4aa260aa5fe43b7d977fa57c1aad32f1090",
+        "url": "https://jawb.ma/offres/responsable-marketing-hf-berrechid-c10d4547",
+        "revision": 2,
+        "publicationDate": "2026-11-13",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "08580ef752c95ea1713dd3eb0353aec58c5263f321e30a545efa75cc2e44b5e2"
+      },
+      {
+        "id": "19289b6b-c66d-48bb-9503-b089d51b7490",
+        "sourceRecordId": "9b5dd0b4f9c6702b52d596253026f47f74b63db054707a91afa104a371c5bd57",
+        "url": "https://jawb.ma/offres/serveurse-cafe-restaurant-cdi-casablanca-maarif-casablanca-7662346d",
+        "revision": 2,
+        "publicationDate": "2026-12-10",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "3443f1aa1e2ccd92b8e6b09cc3c7c2d9c7eb395d745a61649869e9aacfd97057"
+      },
+      {
+        "id": "909afef0-9d4d-426e-8505-f8da1eb02cc8",
+        "sourceRecordId": "7d3e1f2a214b38172b4df1a6ebe7b6fc8066cbb4653d06f67a78b335936ebfe4",
+        "url": "https://jawb.ma/offres/charge-rh-senior-cdd-kenitra-kenitra-7f9e09ec",
+        "revision": 2,
+        "publicationDate": "2026-11-18",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "d752867c2d30f26eca8bc467bbb6cf4257f9ce0029d9f3037ae9eadede66a026"
+      },
+      {
+        "id": "07296ccb-6879-479a-bb77-c6212d7ac3aa",
+        "sourceRecordId": "547a58ffd903d501b234ed3403a155c68064c83556ddeeebd85c33fe0fc6f99c",
+        "url": "https://jawb.ma/offres/administration-secretariat-support-1-2-ans-casablanca-casablanca-50ea5864",
+        "revision": 2,
+        "publicationDate": "2026-11-15",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "033790cf0c0bf579a4d114e768a1b13f907033cc61e9b6afcacf943c5fa4ff06"
+      },
+      {
+        "id": "c06d50cd-15e8-4653-9ed5-addac2b5b66c",
+        "sourceRecordId": "34cfb985902ddffb1495712734afb31979750b58ef1ba95df2a8aab645e0f08a",
+        "url": "https://jawb.ma/offres/barista-cdi-cafe-restaurant-boulangerie-fine-casablanca-casablanca-2eb7ec86",
+        "revision": 2,
+        "publicationDate": "2026-12-10",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "146103680f34caf75fa3116d9d2aae60447b3a73b4bd0d46af48b6cf8569ec42"
+      },
+      {
+        "id": "679c2617-dd0b-4bb0-ac28-d1616cae16a5",
+        "sourceRecordId": "7794fb240b4c484701697abfbdb7543fff97887f72dc8055517cacc6e7a49e09",
+        "url": "https://jawb.ma/offres/commercial-b2b-outbound-freelance-meknes-meknes-6228268b",
+        "revision": 2,
+        "publicationDate": "2026-11-29",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "3c9752f26ff48c3f5f809bdf92fb987b40d3de70f9ec1fd4a540bb37f7f9f430"
+      },
+      {
+        "id": "8c184674-75bd-4ad2-af48-f271230c0d5b",
+        "sourceRecordId": "d22a272bca456a42864d500d4671679c52dd3f0283242e215c4c455b2093ed64",
+        "url": "https://jawb.ma/offres/stage-ressources-humaines-et-recrutement-marrakech-marrakech-80bfd1dd",
+        "revision": 2,
+        "publicationDate": "2026-11-20",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "3c298298d25337d93e8ef0137edc72ac6740d964f25517345b58d8ef1789ba28"
+      },
+      {
+        "id": "21ec2c38-285e-46c7-aa48-f26bf394cbf8",
+        "sourceRecordId": "a2c8297f1914533f1b792050c3e39f688fdfe3f71957c1791165c1940de8ca99",
+        "url": "https://jawb.ma/offres/education-formation-coaching-3-5-ans-casablanca-casablanca-a1188554",
+        "revision": 2,
+        "publicationDate": "2026-11-10",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "b7d04ceeaa9fa744d8e14dc8ee5d5678e2c4ee88191e2158e681e2d3ceb8a9c4"
+      },
+      {
+        "id": "b462e015-68da-4ee5-b6f8-6c1af4fcc3f3",
+        "sourceRecordId": "08088708dae2ca551a9b3c3a1691c92903f6fa962a7258d81be2230356e8001e",
+        "url": "https://jawb.ma/offres/technicien-controle-qualite-cdi-sale-sale-85c4a902",
+        "revision": 2,
+        "publicationDate": "2026-12-08",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "5abdba0230d8dde2f80a835f9ea956d9a0b87de61909794a983c6e1b25548d3c"
+      },
+      {
+        "id": "c0765437-4e9b-49d7-a994-bb6023176887",
+        "sourceRecordId": "45e07293cea3419cfcb093547a970fcc0789dc1ad43d6af4fd226ed4ed5f6ab8",
+        "url": "https://jawb.ma/offres/charge-daccueil-et-dorientation-projet-numerique-agadir-cdd-agadir-fd7de8ae",
+        "revision": 2,
+        "publicationDate": "2026-11-20",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "a9c8b91c4444314ae1f620b9b64c9aaa7fbe5b3208227600b15b6cddad8f5a00"
+      },
+      {
+        "id": "7f6fb411-23d9-4a48-8ec3-380f8950605c",
+        "sourceRecordId": "bf691f926def13b9277239cdbe595e723ad572a8afe6cb6d417931616002b594",
+        "url": "https://jawb.ma/offres/deux-aide-comptable-f-en-cabinet-dexpertise-comptable-casablanca-casablanca-6a0d0b4a",
+        "revision": 2,
+        "publicationDate": "2026-11-27",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "d5537a808f6b417e2eba3500e89fa6413834c225ee8ae5e06e6503f3ba15d9aa"
+      },
+      {
+        "id": "5ca07307-4458-4f59-af1e-0147380491bf",
+        "sourceRecordId": "ab6d49c404eee0a8eff11f7f7d25ab1c40ab5f0639887531f74f6ba79150e9c6",
+        "url": "https://jawb.ma/offres/comptable-immobilisations-cdi-casablanca-casablanca-e50815c8",
+        "revision": 2,
+        "publicationDate": "2026-11-19",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "8ab0f7c32c4783af98f6827d2a5f25be629beba059a0d0ea3243fc07b31b0a79"
+      },
+      {
+        "id": "2485fb4c-fa10-4ba7-8486-3b3b54ad664d",
+        "sourceRecordId": "282768a460c20511f382da37c92eac5594290141ff73ef8107705da912f58e25",
+        "url": "https://jawb.ma/offres/expert-en-design-video-et-montage-sidi-bennour-cdd-sidi-bennour-b94b0846",
+        "revision": 2,
+        "publicationDate": "2026-12-10",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "9bd5df524396137e776674aac986f8f3db294f5bc530b2d93050bb9ecbc0e757"
+      },
+      {
+        "id": "3b0b805d-d3f8-4bb8-bbd9-526aa20870de",
+        "sourceRecordId": "a4bedc07cab30d4fc9b0eb9567e49c0f74a29a41c573a78e470665d1012181db",
+        "url": "https://jawb.ma/offres/developpeur-web-et-mobile-debutant-stage-a-marrakech-marrakech-13e7a886",
+        "revision": 2,
+        "publicationDate": "2026-11-20",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "c735fb51b46852cd6072f3af3f2ea36782bb2690c7369175fea4e6be7b86417a"
+      },
+      {
+        "id": "170fa2c6-c0d2-4fc6-a840-457bed74bfb9",
+        "sourceRecordId": "fef2557753afa750855bc2ed0a471a303d608c1ed6a67f34902ff206631cbd8e",
+        "url": "https://jawb.ma/offres/administration-secretariat-support-1-2-ans-ouezzane-ouezzane-cb9db382",
+        "revision": 2,
+        "publicationDate": "2026-11-11",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "9b7d0e27f611dac3ebe0e265d18086fba59d8be6621f82db6cdce1c3ee7fe84f"
+      },
+      {
+        "id": "c085446e-99fc-4eee-ba27-8f49a210a9fa",
+        "sourceRecordId": "5b7e3b61a619b6c9d055b0aa787b8be70ed813421d8458053e766feaf75bf87c",
+        "url": "https://jawb.ma/offres/stage-marketing-digital-seo-marrakech-marrakech-d22cce1e",
+        "revision": 2,
+        "publicationDate": "2026-11-21",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "d4d9a0403780666cac3fb7bf6d0bd5951bfc919cdfd88bb4b87ea398aaea1265"
+      },
+      {
+        "id": "212941cc-eec0-4d06-ac4b-ccde6e88065e",
+        "sourceRecordId": "a369642225e813fcce150ccc1e43c963fdc32328e91d95b8ba0a03199ebdb729",
+        "url": "https://jawb.ma/offres/btp-construction-immobilier-technique-1-2-ans-ouezzane-ouezzane-4f4d5743",
+        "revision": 2,
+        "publicationDate": "2026-11-10",
+        "country": null,
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "2f84e590dfa429a6082aa41a3914e33b6ab4a19e15fec1f1afd96fd29d427720"
+      },
+      {
+        "id": "0eeef145-bd88-450a-a0e2-d3603b1c3985",
+        "sourceRecordId": "67a600bf54f4237866271fe9c4815a5992231dcc54de1fb473166bd6332f3823",
+        "url": "https://jawb.ma/offres/assistant-administratif-bilingue-coreen-cdi-rabat-rabat-4abc63ee",
+        "revision": 2,
+        "publicationDate": "2026-12-03",
+        "country": "MA",
+        "classificationStatus": "PENDING",
+        "descriptionPresent": true,
+        "descriptionHash": "7914152de35db004f601de706e1da302c494ba4fef3f7bb2f592b44e8054011e"
+      }
+    ]
+  }
+]

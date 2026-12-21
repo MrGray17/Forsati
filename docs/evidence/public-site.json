@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-12-12T20:32:14.078Z",
+  "baseURL": "https://tune-acre-resulting-tin.trycloudflare.com",
+  "networkFixtures": false,
+  "views": [
+    {
+      "width": 1440,
+      "overflow": false,
+      "axeViolations": 0,
+      "axeIncomplete": []
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "axeViolations": 0,
+      "axeIncomplete": []
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "axeViolations": 0,
+      "axeIncomplete": []
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "axeViolations": 0,
+      "axeIncomplete": []
+    }
+  ],
+  "securityHeaders": true,
+  "publicAdminBlocked": true,
+  "internalBlocked": true,
+  "actuatorBlocked": true,
+  "refreshRequiresLogin": true,
+  "availableJobs": 111,
+  "syntheticPdfReview": true,
+  "extractionDidNotSaveProfile": true,
+  "realFilterCompareAndFavoritePersistence": true,
+  "pageErrors": [],
+  "status": "VERIFIED",
+  "syntheticAccountDeleted": true,
+  "anonymousRefreshBurstStatuses": [
+    429,
+    401,
+    429,
+    401
+  ],
+  "rateLimitVerified": true,
+  "forgedHeaderProbe": {
+    "statuses": [
+      403,
+      403,
+      403,
+      403
+    ],
+    "interpretation": "Received HTTP 403; response origin was not established. This probe does not independently verify nginx limiting."
+  },
+  "screenshotsInspected": [
+    1440,
+    1024,
+    768,
+    390
+  ],
+  "idempotentLauncherPreservedURL": true
+}

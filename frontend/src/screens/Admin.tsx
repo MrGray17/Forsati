@@ -69,19 +69,39 @@ export function Admin() {
                     </a>
                   </td>
                   <td>
-                    <span className={"tag " + (s.enabled ? "emerald" : "")}>
+                    <span className={"tag " + (s.enabled ? "brand" : "")}>
                       {s.enabled
-                        ? "Autorisée"
+                        ? "Collecte activée"
                         : s.authorization_status === "RESTRICTED"
                           ? "Restreinte"
                           : "Permission à obtenir"}
                     </span>
+                    <small>
+                      {s.integration_status === "READY"
+                        ? "Connecteur disponible"
+                        : s.integration_status === "BLOCKED_POLICY"
+                          ? "Accord ou flux autorisé requis"
+                          : s.integration_status === "TLS_REVIEW"
+                            ? "Connexion à corriger"
+                            : "Intégration en préparation"}
+                    </small>
+                    {s.priority === "VERY_HIGH" && (
+                      <small>Priorité très élevée</small>
+                    )}
+                    {s.integration_notes && (
+                      <details>
+                        <summary>Détail de l’intégration</summary>
+                        <p>{s.integration_notes}</p>
+                      </details>
+                    )}
                   </td>
                   <td>
                     <button
                       className="text-link"
                       disabled={
-                        busy || !s.enabled || !["cih", "alten"].includes(s.id)
+                        busy ||
+                        !s.enabled ||
+                        !["cih", "alten", "credit-maroc", "jawb"].includes(s.id)
                       }
                       onClick={() =>
                         void perform("/admin/sources/" + s.id + "/collect")

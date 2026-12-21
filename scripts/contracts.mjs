@@ -6,9 +6,19 @@ const schemas={JobInput:jobInput,Skill:{type:'object',properties:{name:{type:'st
 const paths={};
 function add(path,method,summary,{input,output,security='bearer',params=[],voidResponse=false}={}){const operation={summary,operationId:method+path.replace(/[^a-zA-Z0-9]/g,'_'),security:security?[{[security]:[]}]:[],responses:{[voidResponse?'200':'200']:{description:voidResponse?'Operation completed (empty body)':'Success',...(!voidResponse?{content:{'application/json':{schema:output?ref(output):{}}}}:{})},400:{description:'Invalid input',content:{'application/json':{schema:ref('Error')}}},401:{description:'Authentication required'},403:{description:'Access denied'},409:{description:'Version conflict or duplicate account'},503:{description:'Dependency unavailable'}},parameters:[...params]};for(const match of path.matchAll(/\{(\w+)\}/g))operation.parameters.push({name:match[1],in:'path',required:true,schema:{type:'string'}});if(input)operation.requestBody={required:true,content:{'application/json':{schema:ref(input)}}};paths[path]??={};paths[path][method]=operation;}
 const q=(name,type='string',defaultValue='')=>({name,in:'query',schema:{type,default:defaultValue}});
-add('/api/v1/jobs','get','Search active jobs; source facts distinct from predictions',{security:null,output:'JobPage',params:[q('q'),q('city'),q('type'),q('page','integer',0),q('size','integer',20)]});
+add('/api/v1/jobs','get','Search active jobs; source facts distinct from predictions',{security:null,output:'JobPage',params:[q('q'),q('city'),q('type'),q('domain'),q('contract'),q('page','integer',0),q('size','integer',20)]});
 add('/api/v1/jobs/{id}','get','Get job details and original source',{security:null,output:'JobView'});
 for(const name of ['analytics','sources'])add('/api/v1/'+name,'get','Read '+name+' from actual collected sample',{security:null});
+const instant={type:'string',format:'date-time'};const nullableInstant={type:['string','null'],format:'date-time'};
+schemas.RefreshView={type:'object',required:['id','state','sources','results','availableJobs','nextAllowedAt'],properties:{id:{type:'string',format:'uuid'},state:{enum:['QUEUED','RUNNING','FINISHED','PARTIAL','FAILED']},createdAt:instant,startedAt:nullableInstant,finishedAt:nullableInstant,sources:arr,results:{type:'array',items:{type:'object',properties:{sourceId:{type:'string'},state:{enum:['FINISHED','FAILED','DELIVERY_PENDING']},valid:{type:['integer','null']},invalid:{type:['integer','null']},outboxPending:{type:['integer','null']},code:str,finishedAt:instant}}},currentSource:str,availableJobs:{type:'integer',minimum:0},nextAllowedAt:instant,failureCode:str}};
+schemas.RefreshSnapshot={type:'object',properties:{refresh:{anyOf:[ref('RefreshView'),{type:'null'}]}}};
+schemas.RefreshTicket={type:'object',properties:{refresh:ref('RefreshView'),started:{type:'boolean'}}};
+add('/api/v1/refresh','get','Latest shared refresh status; no caller/private data',{security:null,output:'RefreshSnapshot'});
+add('/api/v1/refresh/{id}','get','Read durable refresh progress',{security:null,output:'RefreshView'});
+add('/api/v1/refresh','post','Authenticated user: enqueue approved-source collection or reuse active/recent run; global five-minute cooldown',{output:'RefreshTicket'});
+paths['/api/v1/refresh'].post.responses['202']={...paths['/api/v1/refresh'].post.responses['200'],description:'Queued background collection; poll refresh status'};
+paths['/api/v1/refresh'].post.responses['409'].description='NO_ACTIVE_SOURCES: no approved, unexpired, ready source';
+
 for(const action of ['register','login'])add('/api/v1/auth/'+action,'post',action==='login'?'Create an eight-hour bearer session':'Register candidate and create session',{security:null,input:'Credentials',output:'Session'});
 add('/api/v1/me/logout','post','Revoke current bearer session',{voidResponse:true});add('/api/v1/me','delete','Delete owned account and all personal associations',{voidResponse:true});
 add('/api/v1/me/profile','get','Read owned versioned profile',{output:'Profile'});add('/api/v1/me/profile','put','Confirm and save with optimistic profile version',{input:'ProfileUpdate',output:'Profile'});

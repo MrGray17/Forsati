@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-12",
+  "results": [
+    {
+      "width": 1440,
+      "motion": "no-preference",
+      "actual": {
+        "fonts": [
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Manrope Variable",
+            "status": "loaded",
+            "weight": "200 800"
+          }
+        ],
+        "headingFamily": "\"Instrument Serif\", Georgia, serif",
+        "uiFamily": "\"Manrope Variable\", Manrope, system-ui, sans-serif",
+        "animation": "0.22s",
+        "transition": "0.14s, 0.14s",
+        "reduced": false
+      },
+      "skipLinkKeyboardFocus": true,
+      "allFontAndStyleRequestsLocal": true,
+      "resources": [
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400.woff2",
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400-italic.woff2",
+        "http://127.0.0.1:3000/fonts/manrope-5.3.2-latin-wght.woff2",
+        "http://127.0.0.1:3000/assets/index-CnBA1EeM.css"
+      ]
+    },
+    {
+      "width": 1440,
+      "motion": "reduce",
+      "actual": {
+        "fonts": [
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Manrope Variable",
+            "status": "loaded",
+            "weight": "200 800"
+          }
+        ],
+        "headingFamily": "\"Instrument Serif\", Georgia, serif",
+        "uiFamily": "\"Manrope Variable\", Manrope, system-ui, sans-serif",
+        "animation": "0s",
+        "transition": "0s",
+        "reduced": true
+      },
+      "skipLinkKeyboardFocus": true,
+      "allFontAndStyleRequestsLocal": true,
+      "resources": [
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400.woff2",
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400-italic.woff2",
+        "http://127.0.0.1:3000/fonts/manrope-5.3.2-latin-wght.woff2",
+        "http://127.0.0.1:3000/assets/index-CnBA1EeM.css"
+      ]
+    },
+    {
+      "width": 1024,
+      "motion": "no-preference",
+      "actual": {
+        "fonts": [
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Manrope Variable",
+            "status": "loaded",
+            "weight": "200 800"
+          }
+        ],
+        "headingFamily": "\"Instrument Serif\", Georgia, serif",
+        "uiFamily": "\"Manrope Variable\", Manrope, system-ui, sans-serif",
+        "animation": "0.22s",
+        "transition": "0.14s, 0.14s",
+        "reduced": false
+      },
+      "skipLinkKeyboardFocus": true,
+      "allFontAndStyleRequestsLocal": true,
+      "resources": [
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400.woff2",
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400-italic.woff2",
+        "http://127.0.0.1:3000/fonts/manrope-5.3.2-latin-wght.woff2",
+        "http://127.0.0.1:3000/assets/index-CnBA1EeM.css"
+      ]
+    },
+    {
+      "width": 1024,
+      "motion": "reduce",
+      "actual": {
+        "fonts": [
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Manrope Variable",
+            "status": "loaded",
+            "weight": "200 800"
+          }
+        ],
+        "headingFamily": "\"Instrument Serif\", Georgia, serif",
+        "uiFamily": "\"Manrope Variable\", Manrope, system-ui, sans-serif",
+        "animation": "0s",
+        "transition": "0s",
+        "reduced": true
+      },
+      "skipLinkKeyboardFocus": true,
+      "allFontAndStyleRequestsLocal": true,
+      "resources": [
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400.woff2",
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400-italic.woff2",
+        "http://127.0.0.1:3000/fonts/manrope-5.3.2-latin-wght.woff2",
+        "http://127.0.0.1:3000/assets/index-CnBA1EeM.css"
+      ]
+    },
+    {
+      "width": 768,
+      "motion": "no-preference",
+      "actual": {
+        "fonts": [
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Manrope Variable",
+            "status": "loaded",
+            "weight": "200 800"
+          }
+        ],
+        "headingFamily": "\"Instrument Serif\", Georgia, serif",
+        "uiFamily": "\"Manrope Variable\", Manrope, system-ui, sans-serif",
+        "animation": "0.22s",
+        "transition": "0.14s, 0.14s",
+        "reduced": false
+      },
+      "skipLinkKeyboardFocus": true,
+      "allFontAndStyleRequestsLocal": true,
+      "resources": [
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400.woff2",
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400-italic.woff2",
+        "http://127.0.0.1:3000/fonts/manrope-5.3.2-latin-wght.woff2",
+        "http://127.0.0.1:3000/assets/index-CnBA1EeM.css"
+      ]
+    },
+    {
+      "width": 768,
+      "motion": "reduce",
+      "actual": {
+        "fonts": [
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Manrope Variable",
+            "status": "loaded",
+            "weight": "200 800"
+          }
+        ],
+        "headingFamily": "\"Instrument Serif\", Georgia, serif",
+        "uiFamily": "\"Manrope Variable\", Manrope, system-ui, sans-serif",
+        "animation": "0s",
+        "transition": "0s",
+        "reduced": true
+      },
+      "skipLinkKeyboardFocus": true,
+      "allFontAndStyleRequestsLocal": true,
+      "resources": [
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400.woff2",
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400-italic.woff2",
+        "http://127.0.0.1:3000/fonts/manrope-5.3.2-latin-wght.woff2",
+        "http://127.0.0.1:3000/assets/index-CnBA1EeM.css"
+      ]
+    },
+    {
+      "width": 390,
+      "motion": "no-preference",
+      "actual": {
+        "fonts": [
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Manrope Variable",
+            "status": "loaded",
+            "weight": "200 800"
+          }
+        ],
+        "headingFamily": "\"Instrument Serif\", Georgia, serif",
+        "uiFamily": "\"Manrope Variable\", Manrope, system-ui, sans-serif",
+        "animation": "0.22s",
+        "transition": "0.14s, 0.14s",
+        "reduced": false
+      },
+      "skipLinkKeyboardFocus": true,
+      "allFontAndStyleRequestsLocal": true,
+      "resources": [
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400.woff2",
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400-italic.woff2",
+        "http://127.0.0.1:3000/fonts/manrope-5.3.2-latin-wght.woff2",
+        "http://127.0.0.1:3000/assets/index-CnBA1EeM.css"
+      ]
+    },
+    {
+      "width": 390,
+      "motion": "reduce",
+      "actual": {
+        "fonts": [
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Instrument Serif",
+            "status": "loaded",
+            "weight": "400"
+          },
+          {
+            "family": "Manrope Variable",
+            "status": "loaded",
+            "weight": "200 800"
+          }
+        ],
+        "headingFamily": "\"Instrument Serif\", Georgia, serif",
+        "uiFamily": "\"Manrope Variable\", Manrope, system-ui, sans-serif",
+        "animation": "0s",
+        "transition": "0s",
+        "reduced": true
+      },
+      "skipLinkKeyboardFocus": true,
+      "allFontAndStyleRequestsLocal": true,
+      "resources": [
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400.woff2",
+        "http://127.0.0.1:3000/fonts/instrument-serif-5.3.1-latin-400-italic.woff2",
+        "http://127.0.0.1:3000/fonts/manrope-5.3.2-latin-wght.woff2",
+        "http://127.0.0.1:3000/assets/index-CnBA1EeM.css"
+      ]
+    }
+  ]
+}

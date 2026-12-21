@@ -95,6 +95,6 @@ test("real API registration, confirmed profile, alerts, logout and account delet
     .getByRole("button", { name: "Supprimer mon compte", exact: true })
     .click();
   await expect(
-    page.getByRole("heading", { name: /Votre talent/ }),
+    page.getByRole("heading", { name: /Le prochain chapitre/ }),
   ).toBeVisible();
 });

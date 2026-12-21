@@ -1,0 +1,9 @@
+import postcss from '../frontend/node_modules/postcss/lib/postcss.mjs';
+import{readFileSync,writeFileSync,mkdirSync}from'node:fs';
+const root=postcss.parse(readFileSync('frontend/src/tokens.css','utf8'));const light={},dark={};
+root.walkRules(rule=>{if(rule.selector===':root')rule.walkDecls(d=>light[d.prop]=d.value);if(rule.selector==='[data-theme="dark"]')rule.walkDecls(d=>dark[d.prop]=d.value)});
+function resolve(value,tokens){return value.startsWith('var(')?resolve(tokens[value.slice(4,-1)],tokens):value}
+function luminance(hex){const rgb=hex.slice(1).match(/../g).slice(0,3).map(v=>parseInt(v,16)/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*rgb[0]+.7152*rgb[1]+.0722*rgb[2]}
+const pairs=[['ink','canvas'],['muted','canvas'],['ink','surface'],['muted','surface'],['brand','canvas'],['link','surface'],['action-text','action'],['action-text','action-hover'],['highlight-ink','highlight'],['inverse-ink','inverse'],['inverse-muted','inverse'],['danger','danger-surface'],['positive','positive-surface'],['focus','canvas',3],['focus','surface',3],['control-border','surface',3],['control-border','canvas',3]];
+const report=[];for(const[theme,tokens]of[['light',light],['dark',{...light,...dark}]])for(const[text,background,min=4.5]of pairs){const a=resolve(tokens['--'+text],tokens),b=resolve(tokens['--'+background],tokens);const ratio=(Math.max(luminance(a),luminance(b))+.05)/(Math.min(luminance(a),luminance(b))+.05);report.push({theme,text,background,textColor:a,backgroundColor:b,ratio:Math.round(ratio*100)/100,minimum:min,pass:ratio>=min});}
+mkdirSync('docs/design',{recursive:true});writeFileSync('docs/design/contrast.json',JSON.stringify({method:'WCAG 2 relative sRGB luminance; normal text 4.5:1, focus/control boundaries 3:1',pairs:report},null,2));console.log(report.filter(x=>!x.pass));if(report.some(x=>!x.pass))process.exitCode=1;

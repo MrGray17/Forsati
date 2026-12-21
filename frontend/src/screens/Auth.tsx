@@ -1,6 +1,6 @@
 import { ArrowRight, Check, UserRound } from "lucide-react";
 import { useState, type FormEvent } from "react";
-import { useNavigate } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { api, type Session } from "../api";
 import { Feedback } from "../components/ui";
 
@@ -11,6 +11,7 @@ export function Auth({ onSession }: { onSession: (s: Session) => void }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const navigate = useNavigate();
+  const location = useLocation();
   const submit = async (e: FormEvent) => {
     e.preventDefault();
     setBusy(true);
@@ -21,7 +22,10 @@ export function Auth({ onSession }: { onSession: (s: Session) => void }) {
         { method: "POST", body: JSON.stringify({ email, password }) },
       );
       onSession(s);
-      navigate("/espace");
+      const from = (location.state as { from?: string } | null)?.from;
+      navigate(
+        from?.startsWith("/") && !from.startsWith("//") ? from : "/espace",
+      );
     } catch (e) {
       setError((e as Error).message);
     } finally {

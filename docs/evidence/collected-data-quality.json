@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-12T20:14:28.356Z",
+  "scope": "Actual public jobs API; no fixtures, no private profile data; no descriptions retained in this report.",
+  "total": 111,
+  "loaded": 111,
+  "sourceCounts": {
+    "jawb": 51,
+    "credit-maroc": 20,
+    "cih": 40
+  },
+  "countryCounts": {
+    "MA": 95,
+    "unknown": 16
+  },
+  "classificationCounts": {
+    "UNVALIDATED": 111
+  },
+  "requiredFieldFailures": 0,
+  "duplicateCanonicalUrlGroups": [],
+  "potentialExactContentDuplicateGroups": [],
+  "uniqueValidMoroccanRecords": 95,
+  "unknownCountryRecords": 16,
+  "definition": "Required title/source/id/HTTPS URL, known MA country; uniqueness by NFKC lowercase whitespace-normalized title + company + city + description fingerprint. This is mechanical validation, not independent human quality review.",
+  "sourceRecordIdentitiesUnique": true,
+  "allPredictedCategoriesRemainUnvalidated": true
+}

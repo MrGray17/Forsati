@@ -1,0 +1,91 @@
+/* Forsati — Chocolate Truffle. The only source of application color values. */
+:root {
+  --chocolate: #713600;
+  --caramel: #c05800;
+  --cream: #fdfbd4;
+  --espresso: #38240d;
+  --canvas: #faf7f2;
+  --surface: #fffdfa;
+  --soft: #f0e9de;
+  --ink: var(--espresso);
+  --muted: #786650;
+  --line: #e5d8c7;
+  --control-border: #9b8060;
+  --brand: var(--chocolate);
+  --accent: var(--caramel);
+  --link: var(--chocolate);
+  --focus: var(--caramel);
+  --action: var(--espresso);
+  --action-text: var(--cream);
+  --action-hover: var(--chocolate);
+  --highlight: var(--cream);
+  --highlight-ink: var(--espresso);
+  --inverse: var(--espresso);
+  --inverse-ink: var(--cream);
+  --inverse-muted: #dfcbb2;
+  --inverse-line: #755638;
+  --danger: #8b301d;
+  --danger-surface: #fff0e8;
+  --positive: var(--chocolate);
+  --positive-surface: #f7eedb;
+  --scrim: #24180fc9;
+  --shadow: 0 8px 32px #38240d0a;
+  --font-ui: "Manrope Variable", "Manrope", system-ui, sans-serif;
+  --font-editorial: "Instrument Serif", Georgia, serif;
+  --text-display: clamp(4.1rem, 8.1vw, 7.4rem);
+  --text-page: clamp(2.8rem, 5.2vw, 4.5rem);
+  --text-section: clamp(2.7rem, 4.7vw, 4.2rem);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --ease: cubic-bezier(0.2, 0.65, 0.3, 1);
+  --page-width: 1280px;
+  --page-gutter: 56px;
+  color-scheme: light;
+}
+[data-theme="dark"] {
+  --canvas: #241b13;
+  --surface: #2e2217;
+  --soft: #392a1c;
+  --ink: #fbf3e6;
+  --muted: #cdb9a1;
+  --line: #70563a;
+  --control-border: #a48a6d;
+  --brand: #efc79c;
+  --accent: #f0ae73;
+  --link: #efc79c;
+  --focus: #f0ae73;
+  --action: var(--cream);
+  --action-text: var(--espresso);
+  --action-hover: #f0dfba;
+  --highlight: #49351f;
+  --highlight-ink: var(--cream);
+  --danger: #ffc5b2;
+  --danger-surface: #4a2b20;
+  --positive: #f2d2aa;
+  --positive-surface: #3b2d1d;
+  --shadow: none;
+  color-scheme: dark;
+}
+@media (max-width: 1100px) {
+  :root {
+    --page-gutter: 36px;
+  }
+}
+@media (max-width: 640px) {
+  :root {
+    --page-gutter: 22px;
+    --text-display: clamp(3.75rem, 14.8vw, 5.5rem);
+  }
+}

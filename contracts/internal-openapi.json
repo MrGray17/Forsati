@@ -543,6 +543,148 @@
             "type": "integer"
           }
         }
+      },
+      "RefreshView": {
+        "type": "object",
+        "required": [
+          "id",
+          "state",
+          "sources",
+          "results",
+          "availableJobs",
+          "nextAllowedAt"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "state": {
+            "enum": [
+              "QUEUED",
+              "RUNNING",
+              "FINISHED",
+              "PARTIAL",
+              "FAILED"
+            ]
+          },
+          "createdAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "startedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "finishedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "results": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "sourceId": {
+                  "type": "string"
+                },
+                "state": {
+                  "enum": [
+                    "FINISHED",
+                    "FAILED",
+                    "DELIVERY_PENDING"
+                  ]
+                },
+                "valid": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "invalid": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "outboxPending": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "code": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "finishedAt": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              }
+            }
+          },
+          "currentSource": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "availableJobs": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "nextAllowedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "failureCode": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "RefreshSnapshot": {
+        "type": "object",
+        "properties": {
+          "refresh": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/RefreshView"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      },
+      "RefreshTicket": {
+        "type": "object",
+        "properties": {
+          "refresh": {
+            "$ref": "#/components/schemas/RefreshView"
+          },
+          "started": {
+            "type": "boolean"
+          }
+        }
       }
     }
   }

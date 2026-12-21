@@ -1,0 +1,5 @@
+/* Keep the cascade deterministic even when TypeScript organizes side-effect imports. */
+@import "./fonts.css";
+@import "./tokens.css";
+@import "./styles.css";
+@import "./editorial.css";

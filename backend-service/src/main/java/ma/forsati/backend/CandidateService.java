@@ -85,8 +85,10 @@ public class CandidateService {
     return db.queryForList(
         "SELECT a.id,a.query,a.city,a.created_at,a.last_read_at,(SELECT count(*) FROM jobs j WHERE"
             + " j.status='ACTIVE' AND j.first_collected_at>a.last_read_at AND"
-            + " to_tsvector('simple',j.title || ' ' || coalesce(j.company,'')) @@"
-            + " plainto_tsquery('simple',a.query) AND ((j.facts->>'deadline') IS NULL OR"
+            + " (to_tsvector('simple',j.title || ' ' || coalesce(j.company,'')) @@"
+            + " plainto_tsquery('simple',a.query) OR EXISTS (SELECT 1 FROM"
+            + " jsonb_array_elements(coalesce(j.prediction->'skills','[]'::jsonb)) skill WHERE"
+            + " lower(skill->>'name')=lower(a.query))) AND ((j.facts->>'deadline') IS NULL OR"
             + " (j.facts->>'deadline')::date>=current_date) AND (a.city IS NULL OR a.city='' OR"
             + " a.city=j.city)) AS unread FROM alerts a WHERE a.user_id=? ORDER BY a.created_at"
             + " DESC",

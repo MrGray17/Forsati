@@ -22,6 +22,7 @@ import {
   type ProfileData,
   type Recommendation,
 } from "../api";
+import { useExperience } from "../components/Experience";
 import { JobCard } from "../components/JobCard";
 import { DataState, Empty, Feedback } from "../components/ui";
 import { useData } from "../hooks/useData";
@@ -40,7 +41,7 @@ export const tabs = [
 export function Candidate() {
   return (
     <div className="workspace wrap">
-      <aside className="sidebar">
+      <nav className="sidebar" aria-label="Navigation de votre espace">
         <div className="eyebrow">VOTRE ESPACE</div>
         {tabs.map(([path, label, Icon]) => (
           <NavLink key={path} end to={"/espace" + (path ? "/" + path : "")}>
@@ -48,7 +49,7 @@ export function Candidate() {
             {label}
           </NavLink>
         ))}
-      </aside>
+      </nav>
       <div className="workspace-main">
         <Routes>
           <Route index element={<Overview />} />
@@ -495,38 +496,19 @@ export function Gaps() {
 
 export function Saved() {
   const state = useData<Job[]>("/me/favorites");
-  const [error, setError] = useState("");
-  const remove = async (id: string) => {
-    try {
-      await api("/me/favorites/" + id, { method: "DELETE" });
-      state.reload();
-    } catch (e) {
-      setError((e as Error).message);
-    }
-  };
+  const { saved } = useExperience();
+  const visibleJobs = state.data?.filter((job) => saved.has(job.id)) ?? [];
   return (
     <>
       <div className="eyebrow">À GARDER EN VUE</div>
       <h1 className="page-title">
         Vos <em>favoris.</em>
       </h1>
-      <Feedback error={error} />
       <DataState {...state}>
-        {state.data?.length ? (
+        {visibleJobs.length ? (
           <div className="jobs-list">
-            {state.data.map((j) => (
-              <JobCard
-                key={j.id}
-                job={j}
-                extra={
-                  <button
-                    className="text-link"
-                    onClick={() => void remove(j.id)}
-                  >
-                    Retirer des favoris
-                  </button>
-                }
-              />
+            {visibleJobs.map((j) => (
+              <JobCard key={j.id} job={j} />
             ))}
           </div>
         ) : (

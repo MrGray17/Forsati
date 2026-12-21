@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-12",
+  "failures": [
+    {
+      "check": "Backend verification rerun before Docker recovery",
+      "cause": "PostgreSQL localhost:55432 refused connections because Docker was stopped.",
+      "resolution": "Docker restarted; isolated forsati_test database started; full Java reactor rerun with 71 tests passing, zero failures/errors/skips."
+    },
+    {
+      "check": "First standalone Playwright fixture command",
+      "cause": "Command was launched from repository root with the wrong configuration directory, causing invalid relative URLs.",
+      "resolution": "Executed from frontend with its actual Playwright configuration; all 12 new refresh fixture checks passed."
+    },
+    {
+      "check": "First actual collection accessibility scan",
+      "cause": "Axe heading-order: the results list skipped from its page h1 to job h3 headings.",
+      "resolution": "Added an accessible h2 for search results; rebuilt the frontend and reran actual browser checks. Original real collection completed successfully before this accessibility failure."
+    }
+  ],
+  "policyReview": {
+    "initialTrialExpiresOn": "2026-12-13",
+    "currentReviewDueOn": "2027-01-11",
+    "evidence": "operator-policy-review.json",
+    "scope": "Existing three approved sources only; no new source or restriction bypass."
+  },
+  "knownBoundaries": [
+    "Chromium viewports, not physical devices or Safari/Firefox.",
+    "No human screen-reader or usability study.",
+    "Manual requests share a cooldown; the existing daily scheduler has its own trigger.",
+    "A successful collect count is not a count of newly created opportunities."
+  ]
+}

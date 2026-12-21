@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-11T21:51:44.420Z",
+  "checkedAt": "2026-12-12T20:34:41.366Z",
   "frontendStatus": 200,
   "backendHealth": "UP",
   "cspPresent": true,
-  "activeJobCount": 0,
+  "activeJobCount": 111,
   "databaseCounts": {
-    "retainedRecords": 0,
-    "accounts": 0,
-    "sourceReports": 0,
+    "retainedRecords": 111,
+    "accounts": 1,
+    "sourceReports": 8,
     "expired": 0
   },
-  "enabledSources": 0,
+  "enabledSources": 3,
   "services": [
     {
       "name": "backend",

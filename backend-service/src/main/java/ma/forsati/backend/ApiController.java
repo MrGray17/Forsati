@@ -42,11 +42,16 @@ public class ApiController {
       @RequestParam(defaultValue = "") String q,
       @RequestParam(defaultValue = "") String city,
       @RequestParam(defaultValue = "") String type,
+      @RequestParam(defaultValue = "") String domain,
+      @RequestParam(defaultValue = "") String contract,
       @RequestParam(defaultValue = "0") int page,
       @RequestParam(defaultValue = "20") int size) {
-    if (q.length() > 200 || city.length() > 120 || type.length() > 80)
-      throw new IllegalArgumentException("Filter too long");
-    return jobs.search(q, city, type, page, size);
+    if (q.length() > 200
+        || city.length() > 120
+        || type.length() > 80
+        || domain.length() > 200
+        || contract.length() > 80) throw new IllegalArgumentException("Filter too long");
+    return jobs.search(q, city, type, domain, contract, page, size);
   }
 
   @GetMapping("/api/v1/jobs/{id}")
@@ -62,7 +67,7 @@ public class ApiController {
   @GetMapping("/api/v1/sources")
   public List<Map<String, Object>> sources() {
     return db.queryForList(
-        "SELECT id,name,url,enabled,authorization_status,verified_on FROM sources ORDER BY name");
+        "SELECT id,name,url,enabled,authorization_status,verified_on,integration_status,integration_notes,priority FROM sources ORDER BY name");
   }
 
   @PostMapping("/internal/v1/jobs")

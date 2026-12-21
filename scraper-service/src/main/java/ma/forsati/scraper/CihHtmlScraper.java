@@ -6,8 +6,8 @@ import ma.forsati.contracts.JobInput;
 import org.jsoup.Jsoup;
 
 /**
- * Selectors inspected on the public portal on 2026-12-11. Disabled pending retention/reuse
- * permission.
+ * Public selectors inspected on 2026-12-11/12. Activation requires a dated operator policy decision;
+ * robots are independently enforced by SafeHttp on every requested path.
  */
 public final class CihHtmlScraper extends AbstractJobScraper {
   public String sourceId() {

@@ -1,5 +1,7 @@
 # Deployment, backup and recovery
 
+For the user's chosen hosting on this Windows PC, use [the public tunnel guide](public-from-pc.md). Publier-Forsati.cmd starts a temporary HTTPS Cloudflare link; Arreter-Partage.cmd stops public sharing without stopping local services or deleting data. Public verification is recorded in [public-site.json](evidence/public-site.json). This temporary sharing mode does not claim permanent production hosting.
+
 Start: scripts/init-env.ps1; docker compose up --build -d. Check docker compose ps and docker compose logs --tail 100 backend. Health endpoints expose health only publicly; detailed internal administration requires authorization. Scraper runs nightly at 04:00 Africa/Casablanca only for enabled sources, and retries its delivery outbox every 30 seconds. Classification polling runs every two seconds; lease duration 45 seconds; request timeout 20 seconds; five attempts maximum. No model is required to start; extraction still works and classification is explicitly UNVALIDATED.
 
 Set ADMIN_EMAIL and ADMIN_PASSWORD before first start if admin functions are needed. Do not expose postgres/ml/scraper ports, INTERNAL_API_KEY or actuator internals. Production requires TLS, reviewed permissions/privacy procedures, dependency and container scans, limits/monitoring and a backup policy. First Compose builds need Internet access to Maven Central/npm/container registries. Review evidence/startup.json for actual verification status; do not infer a successful clean startup merely from Compose syntax validation.

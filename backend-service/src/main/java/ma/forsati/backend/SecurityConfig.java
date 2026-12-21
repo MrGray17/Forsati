@@ -55,6 +55,11 @@ public class SecurityConfig {
                         "/api/v1/analytics",
                         "/api/v1/sources")
                     .permitAll()
+                    .requestMatchers(
+                        org.springframework.http.HttpMethod.GET,
+                        "/api/v1/refresh",
+                        "/api/v1/refresh/*")
+                    .permitAll()
                     .requestMatchers("/internal/**")
                     .hasRole("INTERNAL")
                     .requestMatchers("/api/v1/admin/**")

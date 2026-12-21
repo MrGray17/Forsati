@@ -1,253 +1,55 @@
 import {
   ArrowRight,
-  ArrowUpRight,
   Bookmark,
-  ChartNoAxesCombined,
   ChevronLeft,
   ChevronRight,
-  Compass,
   ExternalLink,
   MapPin,
   Search,
-  ShieldCheck,
-  Target,
 } from "lucide-react";
 import { useState, type FormEvent } from "react";
-import {
-  Link,
-  useNavigate,
-  useParams,
-  useSearchParams,
-} from "react-router-dom";
-import { api, type Analytics, type Job, type Page } from "../api";
+import { Link, useParams, useSearchParams } from "react-router-dom";
+import { type Analytics, type Job, type Page } from "../api";
+import { Dialog } from "../components/Dialog";
+import { useExperience } from "../components/Experience";
 import { JobCard } from "../components/JobCard";
-import { DataState, Empty, Feedback } from "../components/ui";
+import { RefreshOffers } from "../components/RefreshOffers";
+import { DataState, Empty } from "../components/ui";
 import { useData } from "../hooks/useData";
-
-export function Landing() {
-  const { data: stats } = useData<Analytics>("/analytics");
-  const { data: jobs } = useData<Page<Job>>("/jobs?size=3");
-  const [q, setQ] = useState("");
-  const navigate = useNavigate();
-  return (
-    <>
-      <section className="hero wrap">
-        <div className="hero-copy">
-          <div className="eyebrow">
-            <span className="live-dot" /> UN NOUVEAU REGARD SUR VOTRE CARRIÈRE
-          </div>
-          <h1>
-            Votre talent.
-            <br />
-            Votre direction.
-            <br />
-            <em>Votre opportunité.</em>
-          </h1>
-          <p>
-            Explorez les opportunités au Maroc. Comprenez les compétences
-            recherchées. Avancez avec une direction claire.
-          </p>
-          <form
-            className="hero-search"
-            onSubmit={(e) => {
-              e.preventDefault();
-              navigate("/offres?q=" + encodeURIComponent(q));
-            }}
-          >
-            <Search size={21} />
-            <input
-              aria-label="Métier ou compétence"
-              placeholder="Un métier, une compétence…"
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              maxLength={200}
-            />
-            <button className="button" type="submit">
-              Explorer <ArrowUpRight size={18} />
-            </button>
-          </form>
-          <div className="hero-tags">
-            <span>Votre prochain pas :</span>
-            {["Stage PFE", "Premier emploi", "Data & IA"].map((s, i) => (
-              <Link
-                key={s}
-                to={
-                  "/offres?" +
-                  (i === 0
-                    ? "type=PFE"
-                    : "q=" + encodeURIComponent(i === 1 ? "junior" : "data"))
-                }
-              >
-                {s}
-                <ArrowUpRight size={12} />
-              </Link>
-            ))}
-          </div>
-        </div>
-        <div
-          className="hero-art"
-          aria-label="De vos compétences vers vos possibilités"
-        >
-          <div className="art-grid" />
-          <div className="art-orbit orbit-one" />
-          <div className="art-orbit orbit-two" />
-          <div className="north-label">UNE CARRIÈRE QUI VOUS RESSEMBLE</div>
-          <div className="path-line" />
-          <div className="art-marker marker-start">
-            <span />
-            Votre point de départ
-          </div>
-          <div className="art-center">
-            <span className="compass-mark">↗</span>
-            <h2>
-              Tracez votre
-              <br />
-              <em>propre voie.</em>
-            </h2>
-          </div>
-          <div className="art-label">
-            <Target size={19} />
-            <div>
-              <strong>Des choix éclairés</strong>
-              <span>Compétences. Perspectives. Possibilités.</span>
-            </div>
-          </div>
-          <div className="art-coordinate">
-            34.2610° N &nbsp; 6.5802° W <span>MAROC</span>
-          </div>
-        </div>
-      </section>
-      <section className="proof-strip">
-        <div className="wrap proof-inner">
-          <p>
-            <ShieldCheck size={20} /> Des sources identifiées.
-            <br />
-            <strong>Des décisions mieux informées.</strong>
-          </p>
-          <div>
-            <strong>{stats ? stats.total.toLocaleString("fr-MA") : "—"}</strong>
-            <span>opportunités dans l’échantillon</span>
-          </div>
-          <div>
-            <strong>{stats ? stats.source_id.length : "—"}</strong>
-            <span>sources avec des offres collectées</span>
-          </div>
-          <div>
-            <strong>100 %</strong>
-            <span>des scores expliqués par leurs critères</span>
-          </div>
-        </div>
-      </section>
-      <section className="wrap section">
-        <div className="section-heading">
-          <div>
-            <div className="eyebrow">BIEN PLUS QU’UNE RECHERCHE</div>
-            <h2>Donnez du sens à la suite.</h2>
-          </div>
-          <p>
-            Les bons outils pour passer
-            <br />
-            de la recherche à la décision.
-          </p>
-        </div>
-        <div className="feature-grid">
-          {[
-            [
-              Compass,
-              "01",
-              "Explorez les possibilités",
-              "Des offres filtrées par ville et type d’opportunité, avec un accès direct à leur source.",
-              "/offres",
-            ],
-            [
-              Target,
-              "02",
-              "Faites le lien avec votre profil",
-              "Un score de compatibilité expliqué, des compétences partagées et celles à développer.",
-              "/espace/recommandations",
-            ],
-            [
-              ChartNoAxesCombined,
-              "03",
-              "Lisez les signaux du marché",
-              "Les métiers, villes et compétences observés dans notre échantillon de données.",
-              "/marche",
-            ],
-          ].map(([Icon, n, title, body, to]) => {
-            const I = Icon as typeof Compass;
-            return (
-              <Link className="feature" key={String(n)} to={String(to)}>
-                <div className="feature-top">
-                  <I size={25} strokeWidth={1.4} />
-                  <span>{String(n)}</span>
-                </div>
-                <h3>{String(title)}</h3>
-                <p>{String(body)}</p>
-                <ArrowUpRight size={21} />
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-      <section className="wrap section opportunities">
-        <div className="section-heading">
-          <div>
-            <div className="eyebrow">LE PROCHAIN CHAPITRE</div>
-            <h2>À vous de trouver la suite.</h2>
-          </div>
-          <Link className="text-link" to="/offres">
-            Toutes les opportunités <ArrowRight size={17} />
-          </Link>
-        </div>
-        {jobs?.items.length ? (
-          <div className="jobs-list">
-            {jobs.items.map((job) => (
-              <JobCard key={job.id} job={job} />
-            ))}
-          </div>
-        ) : (
-          <Empty title="Les premières opportunités se préparent">
-            La collecte débutera après validation des autorisations des sources.
-            Aucune annonce fictive n’est affichée.
-          </Empty>
-        )}
-      </section>
-      <section className="cta wrap">
-        <div>
-          <div className="eyebrow">VOTRE PARCOURS EST UNIQUE</div>
-          <h2>
-            Faites de vos compétences
-            <br />
-            un point de départ.
-          </h2>
-          <p>Créez votre profil pour explorer les correspondances.</p>
-        </div>
-        <Link className="button light" to="/connexion">
-          Construire mon profil <ArrowUpRight size={18} />
-        </Link>
-      </section>
-    </>
-  );
-}
+import { domainLabels, opportunityLabels } from "../labels";
 
 export function Explorer() {
   const [params, setParams] = useSearchParams();
   const [q, setQ] = useState(params.get("q") ?? "");
   const [city, setCity] = useState(params.get("city") ?? "");
   const [type, setType] = useState(params.get("type") ?? "");
+  const [domain, setDomain] = useState(params.get("domain") ?? "");
+  const [contract, setContract] = useState(params.get("contract") ?? "");
+  const [selected, setSelected] = useState<Job[]>([]);
+  const [comparisonOpen, setComparisonOpen] = useState(false);
+  const { notify } = useExperience();
+  const compare = (job: Job) => {
+    if (selected.some((x) => x.id === job.id))
+      setSelected((old) => old.filter((x) => x.id !== job.id));
+    else if (selected.length < 3) setSelected((old) => [...old, job]);
+    else notify("Vous pouvez comparer jusqu’à trois opportunités.", "error");
+  };
   const page = Number(params.get("page") ?? 0);
   const query = new URLSearchParams({
     q: params.get("q") ?? "",
     city: params.get("city") ?? "",
     type: params.get("type") ?? "",
+    domain: params.get("domain") ?? "",
+    contract: params.get("contract") ?? "",
     page: String(Number.isFinite(page) ? page : 0),
     size: "12",
   });
   const state = useData<Page<Job>>("/jobs?" + query);
-  const { data: stats } = useData<Analytics>("/analytics");
+  const analytics = useData<Analytics>("/analytics");
+  const stats = analytics.data;
   const search = (e: FormEvent) => {
     e.preventDefault();
-    setParams({ q, city, type, page: "0" });
+    setParams({ q, city, type, domain, contract, page: "0" });
   };
   return (
     <section className="wrap section">
@@ -258,52 +60,106 @@ export function Explorer() {
       <p className="intro">
         Explorez les offres et retrouvez les informations à leur source.
       </p>
-      <form className="filter-bar" onSubmit={search}>
-        <label>
-          <span>Rechercher</span>
-          <div className="input-icon">
-            <Search size={17} />
-            <input
-              placeholder="Métier ou entreprise"
-              value={q}
-              onChange={(e) => setQ(e.target.value)}
-              maxLength={200}
-            />
-          </div>
-        </label>
-        <label>
-          <span>Ville</span>
-          <select value={city} onChange={(e) => setCity(e.target.value)}>
-            <option value="">Tout le Maroc</option>
-            {(stats?.city ?? [])
-              .filter((x) => x.name !== "Inconnu")
-              .map((x) => (
-                <option key={x.name}>{x.name}</option>
+      <RefreshOffers
+        onComplete={() => {
+          state.reload();
+          analytics.reload();
+        }}
+      />
+      <form className="discovery-filter" onSubmit={search}>
+        <div className="filter-bar">
+          <label>
+            <span>Rechercher</span>
+            <div className="input-icon">
+              <Search size={17} />
+              <input
+                placeholder="Métier, compétence ou entreprise"
+                value={q}
+                onChange={(e) => setQ(e.target.value)}
+                maxLength={200}
+              />
+            </div>
+          </label>
+          <label>
+            <span>Ville</span>
+            <select value={city} onChange={(e) => setCity(e.target.value)}>
+              <option value="">Tout le Maroc</option>
+              {(stats?.city ?? [])
+                .filter((x) => x.name !== "Inconnu")
+                .map((x) => (
+                  <option key={x.name}>{x.name}</option>
+                ))}
+            </select>
+          </label>
+          <label>
+            <span>Opportunité</span>
+            <select value={type} onChange={(e) => setType(e.target.value)}>
+              <option value="">Tous les types</option>
+              {[
+                "FULL_TIME",
+                "PART_TIME",
+                "INTERNSHIP",
+                "PFA",
+                "PFE",
+                "ENTRY_LEVEL",
+                "EXPERIENCED",
+              ].map((x) => (
+                <option key={x} value={x}>
+                  {opportunityLabels[x] ?? x}
+                </option>
               ))}
-          </select>
-        </label>
-        <label>
-          <span>Opportunité</span>
-          <select value={type} onChange={(e) => setType(e.target.value)}>
-            <option value="">Tous les types</option>
-            {[
-              "FULL_TIME",
-              "PART_TIME",
-              "INTERNSHIP",
-              "PFA",
-              "PFE",
-              "ENTRY_LEVEL",
-              "EXPERIENCED",
-            ].map((x) => (
-              <option key={x}>{x}</option>
-            ))}
-          </select>
-        </label>
-        <button className="button">
-          Rechercher <ArrowRight size={16} />
-        </button>
+            </select>
+          </label>
+          <button className="button">
+            Rechercher <ArrowRight size={16} />
+          </button>
+        </div>
+        <div className="filter-secondary">
+          <label>
+            Domaine
+            <select value={domain} onChange={(e) => setDomain(e.target.value)}>
+              <option value="">Tous les domaines</option>
+              {(stats?.domains ?? [])
+                .filter((x) => x.name !== "Non classé")
+                .map((x) => (
+                  <option key={x.name} value={x.name}>
+                    {domainLabels[x.name] ?? x.name}
+                  </option>
+                ))}
+            </select>
+          </label>
+          <label>
+            Contrat
+            <select
+              value={contract}
+              onChange={(e) => setContract(e.target.value)}
+            >
+              <option value="">Tous les contrats</option>
+              {(stats?.contract_type ?? [])
+                .filter((x) => x.name !== "Inconnu")
+                .map((x) => (
+                  <option key={x.name}>{x.name}</option>
+                ))}
+            </select>
+          </label>
+          <button
+            className="text-link reset"
+            type="button"
+            onClick={() => {
+              setQ("");
+              setCity("");
+              setType("");
+              setDomain("");
+              setContract("");
+              setParams({});
+            }}
+          >
+            Réinitialiser les filtres
+          </button>
+        </div>
       </form>
       <div className="results-heading">
+        <h2 className="sr-only">Résultats de la recherche</h2>
         <span>{state.data?.total ?? "—"} opportunité(s)</span>
         <span>Les plus récemment collectées</span>
       </div>
@@ -311,16 +167,134 @@ export function Explorer() {
         {state.data?.items.length ? (
           <div className="jobs-list">
             {state.data.items.map((job) => (
-              <JobCard key={job.id} job={job} />
+              <JobCard
+                key={job.id}
+                job={job}
+                selected={selected.some((x) => x.id === job.id)}
+                onCompare={compare}
+              />
             ))}
           </div>
         ) : (
           <Empty title="Aucune opportunité pour le moment">
-            Essayez d’autres critères. Les sources non autorisées restent
-            désactivées.
+            Essayez d’autres critères ou revenez bientôt. Notre sélection
+            s’enrichira avec des annonces vérifiées.
           </Empty>
         )}
       </DataState>
+      {selected.length > 0 && (
+        <div className="comparison-tray">
+          <div>
+            <strong>
+              {selected.length} opportunité{selected.length > 1 ? "s" : ""}{" "}
+              sélectionnée{selected.length > 1 ? "s" : ""}
+            </strong>
+            <button className="text-link" onClick={() => setSelected([])}>
+              Effacer
+            </button>
+          </div>
+          <button
+            className="button"
+            disabled={selected.length < 2}
+            onClick={() => setComparisonOpen(true)}
+          >
+            Comparer
+            <ArrowRight size={16} />
+          </button>
+        </div>
+      )}
+      <Dialog
+        open={comparisonOpen}
+        title="Mettre les possibilités en perspective"
+        onClose={() => setComparisonOpen(false)}
+      >
+        <p className="muted">
+          Comparez les informations disponibles, puis retrouvez chaque annonce à
+          sa source. Une information non précisée reste inconnue.
+        </p>
+        <div className="table-wrap">
+          <table className="comparison-table">
+            <caption className="sr-only">
+              Comparaison de {selected.length} opportunités sélectionnées
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Vos critères</th>
+                {selected.map((j) => (
+                  <th scope="col" key={j.id}>
+                    <Link to={"/offres/" + j.id}>{j.facts.title}</Link>
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {[
+                ["Entreprise", (j: Job) => j.facts.company],
+                ["Ville", (j: Job) => j.facts.city],
+                ["Contrat", (j: Job) => j.facts.contractType],
+                [
+                  "Opportunité",
+                  (j: Job) =>
+                    j.facts.opportunityType
+                      ? (opportunityLabels[j.facts.opportunityType] ??
+                        j.facts.opportunityType)
+                      : null,
+                ],
+                [
+                  "Domaine",
+                  (j: Job) =>
+                    j.prediction?.category
+                      ? (domainLabels[j.prediction.category] ??
+                        j.prediction.category)
+                      : null,
+                ],
+              ].map(([name, value]) => (
+                <tr key={String(name)}>
+                  <th scope="row">{String(name)}</th>
+                  {selected.map((j) => (
+                    <td key={j.id}>
+                      {(value as (job: Job) => string | null | undefined)(j) ??
+                        "Non précisé"}
+                    </td>
+                  ))}
+                </tr>
+              ))}
+              <tr>
+                <th scope="row">Compétences</th>
+                {selected.map((j) => (
+                  <td key={j.id}>
+                    <div className="tags">
+                      {j.prediction?.skills.length
+                        ? j.prediction.skills.map((s) => (
+                            <span className="tag" key={s.name}>
+                              {s.name}
+                            </span>
+                          ))
+                        : "Non précisées"}
+                    </div>
+                  </td>
+                ))}
+              </tr>
+              <tr>
+                <th scope="row">Annonce originale</th>
+                {selected.map((j) => (
+                  <td key={j.id}>
+                    <a
+                      className="text-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      href={j.facts.originalUrl}
+                    >
+                      Consulter
+                      <ExternalLink size={14} />
+                    </a>
+                  </td>
+                ))}
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </Dialog>
       {state.data && state.data.total > 12 && (
         <div className="pagination">
           <button
@@ -359,16 +333,7 @@ export function Explorer() {
 export function JobDetail() {
   const { id } = useParams();
   const state = useData<Job>("/jobs/" + id);
-  const [notice, setNotice] = useState("");
-  const [error, setError] = useState("");
-  const save = async () => {
-    try {
-      await api("/me/favorites/" + id, { method: "PUT" });
-      setNotice("Opportunité ajoutée aux favoris.");
-    } catch (e) {
-      setError((e as Error).message);
-    }
-  };
+  const { saved, pending, toggleSaved } = useExperience();
   return (
     <section className="wrap section narrow">
       <Link className="text-link" to="/offres">
@@ -399,13 +364,14 @@ export function JobDetail() {
                 </a>
                 <button
                   className="button secondary"
-                  onClick={() => void save()}
+                  onClick={() => id && void toggleSaved(id)}
+                  disabled={id ? pending.has(id) : true}
+                  aria-pressed={id ? saved.has(id) : false}
                 >
                   <Bookmark size={16} />
-                  Enregistrer
+                  {id && saved.has(id) ? "Enregistrée" : "Enregistrer"}
                 </button>
               </div>
-              <Feedback error={error} notice={notice} />
             </div>
             <div className="detail-columns">
               <article>

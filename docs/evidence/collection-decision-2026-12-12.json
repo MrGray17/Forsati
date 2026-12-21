@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-12",
+  "operatorInstruction": "Oui, collecte les pages publiques lorsque leurs règles permettent l’extraction.",
+  "supersedes": "Separate written permission prerequisite in AGENTS.md; explicit extraction/reuse restrictions still apply.",
+  "scope": "Local, non-commercial academic job discovery; bounded rate-limited Java collection, original source attribution; no applicant/private data; no bypass.",
+  "source": "cih",
+  "listingUrl": "https://recrutement.cihbank.ma/front-offres.html",
+  "robots": {
+    "url": "https://recrutement.cihbank.ma/robots.txt",
+    "checkedAt": "2026-12-12T12:51:30.354Z",
+    "status": 200,
+    "sha256": "b90329f32e7e95b64993c53b4abc48f9e0e7be368afa93d79043400492e7f53e",
+    "rules": [
+      "User-agent: *",
+      "Allow: /front-offres.html",
+      "Allow: /front-offres-detail.html",
+      "Allow: /*_offre-emploi-*",
+      "Disallow: /extranet-*",
+      "Disallow: /"
+    ]
+  },
+  "termsReview": {
+    "recruitmentPortalLinksChecked": true,
+    "linkedExtractionOrReuseProhibitionFound": false,
+    "writtenRightsHolderPermission": false,
+    "conclusion": "Operator-approved public-rules review; absence of a found prohibition is not a rights-holder license or legal certification."
+  },
+  "limits": {
+    "listingPagesPerRun": 2,
+    "minimumRequestIntervalMs": 1500,
+    "maxBodyBytes": 2000000,
+    "privateAccess": false,
+    "approvalExpiresOn": "2026-12-13"
+  },
+  "excluded": [
+    {
+      "id": "stage",
+      "url": "https://stage.ma/cgu-cgv",
+      "reason": "Automated extraction explicitly prohibited."
+    },
+    {
+      "id": "orange",
+      "url": "https://orange.jobs/fr/fr/mention-legal-et-cgu",
+      "reason": "Reproduction requires prior written agreement; commercial collection prohibited."
+    },
+    {
+      "id": "capgemini",
+      "url": "https://www.capgemini.com/terms-of-use/",
+      "reason": "Copying limited to personal non-commercial use; other reuse requires written authorization. Aggregator reuse not established."
+    },
+    {
+      "id": "alten",
+      "url": "https://api.smartrecruiters.com/robots.txt",
+      "reason": "Posting API robot access restricted; no bypass or alternative restricted endpoint."
+    },
+    {
+      "id": "emploi",
+      "url": "https://www.emploi.ma/conditions-generales-utilisation",
+      "reason": "Original project identifies automated access restrictions; remains disabled."
+    }
+  ],
+  "unresolved": [
+    "ocp",
+    "stagiaires",
+    "rekrute",
+    "emploi-public"
+  ]
+}

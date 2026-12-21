@@ -26,6 +26,7 @@ class PostgresIntegrationTest {
     p.add("spring.datasource.password", () -> System.getenv("TEST_DATABASE_PASSWORD"));
     p.add("forsati.internal-key", () -> "test-only-internal-key-32-characters-long");
     p.add("forsati.worker-enabled", () -> false);
+    p.add("forsati.refresh-worker-enabled", () -> false);
   }
 
   @Autowired JdbcTemplate db;
@@ -38,9 +39,12 @@ class PostgresIntegrationTest {
   @Value("${local.server.port}")
   int port;
 
+  @Autowired org.springframework.transaction.PlatformTransactionManager refreshTransactions;
+
   @BeforeEach
   void reset() {
-    db.execute("TRUNCATE jobs,accounts,ingestion_runs,quarantine CASCADE");
+    db.execute("TRUNCATE jobs,accounts,ingestion_runs,quarantine,collection_refresh CASCADE");
+    db.update("UPDATE sources SET enabled=false WHERE id IN ('cih','credit-maroc','jawb')");
     db.update(
         "INSERT INTO"
             + " sources(id,name,url,enabled,authorization_status,evidence,verified_on,expires_on)"
@@ -56,6 +60,159 @@ class PostgresIntegrationTest {
         null,
         "none-unvalidated",
         List.of(new Prediction.Skill("Java", "UNSPECIFIED")));
+  }
+
+  private void refreshSource(String id) {
+    db.update(
+        "UPDATE sources SET enabled=true,authorization_status='AUTHORIZED',evidence='SYNTHETIC"
+            + " LOCAL REFRESH TEST"
+            + " ONLY',verified_on=current_date,expires_on=current_date+1,integration_status='READY'"
+            + " WHERE id=?",
+        id);
+  }
+
+  private CollectionRefreshService refreshWith(SourceCollectionClient client) {
+    return new CollectionRefreshService(db, client, refreshTransactions, false);
+  }
+
+  @Test
+  void manualRefreshRequiresLoginCoalescesConcurrentRequestsAndUsesCooldown() throws Exception {
+    assertEquals(200, http("GET", "/api/v1/refresh", null, null, false).statusCode());
+    assertTrue(
+        Set.of(401, 403).contains(http("POST", "/api/v1/refresh", null, null, false).statusCode()));
+    var account =
+        accounts.register(
+            new AccountService.Credentials("refresh@example.test", "a secure test password"));
+    String token = account.get("token").toString();
+    assertEquals(409, http("POST", "/api/v1/refresh", null, token, false).statusCode());
+    refreshSource("cih");
+    refreshSource("credit-maroc");
+    db.update("UPDATE sources SET expires_on=current_date-1 WHERE id='credit-maroc'");
+    var accepted = http("POST", "/api/v1/refresh", null, token, false);
+    assertEquals(202, accepted.statusCode());
+    UUID id =
+        UUID.fromString(Json.MAPPER.readTree(accepted.body()).path("refresh").path("id").asText());
+    var calls = new java.util.concurrent.atomic.AtomicInteger();
+    var service =
+        refreshWith(
+            new SourceCollectionClient("http://unused.invalid", "synthetic-unused-test-key") {
+              @Override
+              public Map<String, Object> collect(String source) {
+                assertFalse(
+                    org.springframework.transaction.support.TransactionSynchronizationManager
+                        .isActualTransactionActive());
+                calls.incrementAndGet();
+                return Map.of("valid", 2, "invalid", 0, "outboxPending", 0);
+              }
+            });
+    assertEquals(List.of("cih"), service.get(id).sources());
+    var pool = Executors.newFixedThreadPool(8);
+    try {
+      var tasks =
+          java.util.stream.IntStream.range(0, 8)
+              .<Callable<CollectionRefreshService.Ticket>>mapToObj(i -> service::request)
+              .toList();
+      for (var result : pool.invokeAll(tasks)) {
+        assertEquals(id, result.get().refresh().id());
+        assertFalse(result.get().started());
+      }
+    } finally {
+      pool.shutdownNow();
+    }
+    assertEquals(
+        0, calls.get()); // POST only enqueues; it never calls external sources synchronously.
+    service.workOne();
+    assertEquals(1, calls.get());
+    assertEquals("FINISHED", service.get(id).state());
+    assertFalse(service.request().started());
+    assertEquals(1, calls.get());
+    db.update(
+        "UPDATE collection_refresh SET created_at=now()-interval '7"
+            + " minutes',finished_at=now()-interval '6 minutes' WHERE id=?",
+        id);
+    assertTrue(service.request().started());
+  }
+
+  @Test
+  void refreshContinuesAfterSourceFailureAndNeverPersistsPrivateExceptionText() {
+    refreshSource("cih");
+    refreshSource("credit-maroc");
+    refreshSource("jawb");
+    var service =
+        refreshWith(
+            new SourceCollectionClient("http://unused.invalid", "synthetic-unused-test-key") {
+              @Override
+              public Map<String, Object> collect(String source) throws Exception {
+                if (source.equals("cih"))
+                  throw new java.io.IOException("PRIVATE_TEST_SENTINEL_MUST_NOT_BE_LOGGED");
+                if (source.equals("jawb"))
+                  return Map.of("valid", 1); // Incomplete reports cannot claim success.
+                return Map.of("valid", 5, "invalid", 0, "outboxPending", 0);
+              }
+            });
+    var id = service.request().refresh().id();
+    service.workOne();
+    var view = service.get(id);
+    assertEquals("PARTIAL", view.state());
+    assertEquals(3, view.results().size());
+    assertEquals("FAILED", view.results().getFirst().state());
+    assertEquals("FINISHED", view.results().get(1).state());
+    assertEquals("FAILED", view.results().getLast().state());
+    assertFalse(Json.write(view).contains("PRIVATE_TEST_SENTINEL"));
+  }
+
+  @Test
+  void refreshRecoveryFencesStaleCompletionAndStopsAfterThreeClaims() {
+    refreshSource("cih");
+    var service =
+        refreshWith(
+            new SourceCollectionClient("http://unused.invalid", "synthetic-unused-test-key"));
+    UUID id = service.request().refresh().id();
+    var first = service.claim().orElseThrow();
+    db.update("UPDATE collection_refresh SET lease_until=now()-interval '1 second' WHERE id=?", id);
+    service.recoverExpired();
+    var second = service.claim().orElseThrow();
+    assertNotEquals(first.token(), second.token());
+    assertFalse(service.record(first, List.of()));
+    assertTrue(service.record(second, List.of()));
+    db.update("UPDATE collection_refresh SET lease_until=now()-interval '1 second' WHERE id=?", id);
+    service.recoverExpired();
+    service.claim().orElseThrow();
+    db.update("UPDATE collection_refresh SET lease_until=now()-interval '1 second' WHERE id=?", id);
+    service.recoverExpired();
+    assertEquals("FAILED", service.get(id).state());
+    assertEquals("RECOVERY_EXHAUSTED", service.get(id).failureCode());
+    assertTrue(service.claim().isEmpty());
+  }
+
+  @Test
+  void recoveredRefreshResumesWithoutRepeatingCompletedSources() {
+    refreshSource("cih");
+    refreshSource("credit-maroc");
+    var seen = new ArrayList<String>();
+    var service =
+        refreshWith(
+            new SourceCollectionClient("http://unused.invalid", "synthetic-unused-test-key") {
+              @Override
+              public Map<String, Object> collect(String source) {
+                seen.add(source);
+                return Map.of("valid", 1, "invalid", 0, "outboxPending", 0);
+              }
+            });
+    UUID id = service.request().refresh().id();
+    var first = service.claim().orElseThrow();
+    assertTrue(
+        service.record(
+            first,
+            List.of(
+                new CollectionRefreshService.SourceResult(
+                    "cih", "FINISHED", 1, 0, 0, null, Instant.now()))));
+    db.update("UPDATE collection_refresh SET lease_until=now()-interval '1 second' WHERE id=?", id);
+    service.recoverExpired();
+    service.execute(service.claim().orElseThrow());
+    assertEquals(List.of("credit-maroc"), seen);
+    assertEquals("FINISHED", service.get(id).state());
+    assertEquals(2, service.get(id).results().size());
   }
 
   @Test
@@ -378,6 +535,32 @@ class PostgresIntegrationTest {
   }
 
   @Test
+  void discoveryFiltersMatchExtractedSkillsDomainAndContractWithoutChangingLegacySearch() {
+    var job = jobs.ingest(BusinessTest.input("Synthetic filter fixture"));
+    var lease = queue.claim().orElseThrow();
+    queue.complete(
+        lease,
+        new Prediction(
+            "CLASSIFIED",
+            "Software Engineering",
+            .8,
+            "synthetic-test-model",
+            List.of(new Prediction.Skill("Docker", "REQUIRED"))));
+    db.update("UPDATE jobs SET contract_type='CDI' WHERE id=?", job.id());
+    assertEquals(1, jobs.search("Docker", "", "", "Software Engineering", "cdi", 0, 20).total());
+    assertEquals(0, jobs.search("Docker", "", "", "Finance and Accounting", "cdi", 0, 20).total());
+    assertEquals(0, jobs.search("Docker", "", "", "Software Engineering", "CDD", 0, 20).total());
+    assertEquals(1, jobs.search("Java", "Casablanca", "", 0, 20).total());
+    assertEquals(0, jobs.search("Docker' OR 1=1 --", "", "", "", "", 0, 20).total());
+    UUID user = register("skill-alert@example.test");
+    candidates.addAlert(user, "Docker", null);
+    db.update("UPDATE alerts SET last_read_at=now()-interval '1 day' WHERE user_id=?", user);
+    var alert = candidates.alerts(user).getFirst();
+    assertEquals(1, ((Number) alert.get("unread")).intValue());
+    assertEquals(job.id(), candidates.alertMatches(user, (UUID) alert.get("id")).getFirst().id());
+  }
+
+  @Test
   void alertUnreadCountUsesSameCompanyAndSearchSemanticsAsMatches() {
     UUID user = register("alerts@example.test");
     candidates.addAlert(user, "Test company", null);
@@ -428,6 +611,10 @@ class PostgresIntegrationTest {
     assertEquals(
         400,
         http("POST", "/api/v1/admin/sources/fixture/collect", null, token, false).statusCode());
+    var policyResponse = http("GET", "/internal/v1/sources/fixture", null, null, true);
+    var policy = Json.MAPPER.readTree(policyResponse.body());
+    assertEquals(LocalDate.now().toString(), policy.path("verified_on").asText());
+    assertEquals(LocalDate.now().plusDays(1).toString(), policy.path("expires_on").asText());
     UUID run = UUID.randomUUID();
     assertEquals(
         200,

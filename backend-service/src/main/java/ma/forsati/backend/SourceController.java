@@ -2,35 +2,31 @@ package ma.forsati.backend;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.*;
-import java.net.*;
-import java.net.http.*;
 import java.time.*;
 import java.util.*;
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
 public class SourceController {
   private final JdbcTemplate db;
-  private final String scraper, key;
-  private final HttpClient client =
-      HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(5)).build();
+  private final SourceCollectionClient collector;
 
-  public SourceController(
-      JdbcTemplate db,
-      @Value("${forsati.scraper-url}") String scraper,
-      @Value("${forsati.internal-key}") String key) {
+  public SourceController(JdbcTemplate db, SourceCollectionClient collector) {
     this.db = db;
-    this.scraper = scraper;
-    this.key = key;
+    this.collector = collector;
   }
 
   @GetMapping("/internal/v1/sources/{id}")
   public Map<String, Object> policy(@PathVariable String id) {
     var rows = db.queryForList("SELECT * FROM sources WHERE id=?", id);
     if (rows.isEmpty()) throw new NoSuchElementException("Source not found");
-    return rows.getFirst();
+    var result = rows.getFirst();
+    // JDBC DATE must retain its calendar-date API contract, rather than serialize as an instant.
+    for (String field : List.of("verified_on", "expires_on"))
+      if (result.get(field) instanceof java.sql.Date date)
+        result.put(field, date.toLocalDate().toString());
+    return result;
   }
 
   public record Approval(
@@ -70,21 +66,12 @@ public class SourceController {
 
   @PostMapping("/api/v1/admin/sources/{id}/collect")
   public Object collect(@PathVariable String id) throws Exception {
-    if (!Set.of("cih", "alten").contains(id))
+    if (!SourceCollectionClient.SUPPORTED.contains(id))
       throw new IllegalArgumentException("Adapter unavailable");
     var p = policy(id);
     if (!Boolean.TRUE.equals(p.get("enabled")))
       throw new IllegalArgumentException("Source disabled");
-    var response =
-        client.send(
-            HttpRequest.newBuilder(URI.create(scraper + "/internal/v1/collect/" + id))
-                .timeout(Duration.ofMinutes(3))
-                .header("X-Internal-Key", key)
-                .POST(HttpRequest.BodyPublishers.noBody())
-                .build(),
-            HttpResponse.BodyHandlers.ofString());
-    if (response.statusCode() != 200) throw new IllegalStateException("COLLECTION_UNAVAILABLE");
-    return Json.MAPPER.readValue(response.body(), java.util.Map.class);
+    return collector.collect(id);
   }
 
   public record Run(

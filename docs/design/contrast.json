@@ -1,0 +1,345 @@
+{
+  "method": "WCAG 2 relative sRGB luminance; normal text 4.5:1, focus/control boundaries 3:1",
+  "pairs": [
+    {
+      "theme": "light",
+      "text": "ink",
+      "background": "canvas",
+      "textColor": "#38240d",
+      "backgroundColor": "#faf7f2",
+      "ratio": 13.78,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "muted",
+      "background": "canvas",
+      "textColor": "#786650",
+      "backgroundColor": "#faf7f2",
+      "ratio": 5.15,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "ink",
+      "background": "surface",
+      "textColor": "#38240d",
+      "backgroundColor": "#fffdfa",
+      "ratio": 14.5,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "muted",
+      "background": "surface",
+      "textColor": "#786650",
+      "backgroundColor": "#fffdfa",
+      "ratio": 5.42,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "brand",
+      "background": "canvas",
+      "textColor": "#713600",
+      "backgroundColor": "#faf7f2",
+      "ratio": 8.81,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "link",
+      "background": "surface",
+      "textColor": "#713600",
+      "backgroundColor": "#fffdfa",
+      "ratio": 9.28,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "action-text",
+      "background": "action",
+      "textColor": "#fdfbd4",
+      "backgroundColor": "#38240d",
+      "ratio": 13.97,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "action-text",
+      "background": "action-hover",
+      "textColor": "#fdfbd4",
+      "backgroundColor": "#713600",
+      "ratio": 8.94,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "highlight-ink",
+      "background": "highlight",
+      "textColor": "#38240d",
+      "backgroundColor": "#fdfbd4",
+      "ratio": 13.97,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "inverse-ink",
+      "background": "inverse",
+      "textColor": "#fdfbd4",
+      "backgroundColor": "#38240d",
+      "ratio": 13.97,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "inverse-muted",
+      "background": "inverse",
+      "textColor": "#dfcbb2",
+      "backgroundColor": "#38240d",
+      "ratio": 9.34,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "danger",
+      "background": "danger-surface",
+      "textColor": "#8b301d",
+      "backgroundColor": "#fff0e8",
+      "ratio": 7.44,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "positive",
+      "background": "positive-surface",
+      "textColor": "#713600",
+      "backgroundColor": "#f7eedb",
+      "ratio": 8.17,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "focus",
+      "background": "canvas",
+      "textColor": "#c05800",
+      "backgroundColor": "#faf7f2",
+      "ratio": 4.24,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "focus",
+      "background": "surface",
+      "textColor": "#c05800",
+      "backgroundColor": "#fffdfa",
+      "ratio": 4.46,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "control-border",
+      "background": "surface",
+      "textColor": "#9b8060",
+      "backgroundColor": "#fffdfa",
+      "ratio": 3.66,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "light",
+      "text": "control-border",
+      "background": "canvas",
+      "textColor": "#9b8060",
+      "backgroundColor": "#faf7f2",
+      "ratio": 3.48,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "ink",
+      "background": "canvas",
+      "textColor": "#fbf3e6",
+      "backgroundColor": "#241b13",
+      "ratio": 15.36,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "muted",
+      "background": "canvas",
+      "textColor": "#cdb9a1",
+      "backgroundColor": "#241b13",
+      "ratio": 8.9,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "ink",
+      "background": "surface",
+      "textColor": "#fbf3e6",
+      "backgroundColor": "#2e2217",
+      "ratio": 14.05,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "muted",
+      "background": "surface",
+      "textColor": "#cdb9a1",
+      "backgroundColor": "#2e2217",
+      "ratio": 8.14,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "brand",
+      "background": "canvas",
+      "textColor": "#efc79c",
+      "backgroundColor": "#241b13",
+      "ratio": 10.73,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "link",
+      "background": "surface",
+      "textColor": "#efc79c",
+      "backgroundColor": "#2e2217",
+      "ratio": 9.81,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "action-text",
+      "background": "action",
+      "textColor": "#38240d",
+      "backgroundColor": "#fdfbd4",
+      "ratio": 13.97,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "action-text",
+      "background": "action-hover",
+      "textColor": "#38240d",
+      "backgroundColor": "#f0dfba",
+      "ratio": 11.2,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "highlight-ink",
+      "background": "highlight",
+      "textColor": "#fdfbd4",
+      "backgroundColor": "#49351f",
+      "ratio": 10.99,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "inverse-ink",
+      "background": "inverse",
+      "textColor": "#fdfbd4",
+      "backgroundColor": "#38240d",
+      "ratio": 13.97,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "inverse-muted",
+      "background": "inverse",
+      "textColor": "#dfcbb2",
+      "backgroundColor": "#38240d",
+      "ratio": 9.34,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "danger",
+      "background": "danger-surface",
+      "textColor": "#ffc5b2",
+      "backgroundColor": "#4a2b20",
+      "ratio": 8.37,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "positive",
+      "background": "positive-surface",
+      "textColor": "#f2d2aa",
+      "backgroundColor": "#3b2d1d",
+      "ratio": 9.23,
+      "minimum": 4.5,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "focus",
+      "background": "canvas",
+      "textColor": "#f0ae73",
+      "backgroundColor": "#241b13",
+      "ratio": 8.87,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "focus",
+      "background": "surface",
+      "textColor": "#f0ae73",
+      "backgroundColor": "#2e2217",
+      "ratio": 8.11,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "control-border",
+      "background": "surface",
+      "textColor": "#a48a6d",
+      "backgroundColor": "#2e2217",
+      "ratio": 4.74,
+      "minimum": 3,
+      "pass": true
+    },
+    {
+      "theme": "dark",
+      "text": "control-border",
+      "background": "canvas",
+      "textColor": "#a48a6d",
+      "backgroundColor": "#241b13",
+      "ratio": 5.18,
+      "minimum": 3,
+      "pass": true
+    }
+  ]
+}

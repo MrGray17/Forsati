@@ -24,7 +24,7 @@ test("landing, navigation, filters, empty state and responsive layout", async ({
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/");
   await expect(
-    page.getByRole("heading", { name: /Votre talent/ }),
+    page.getByRole("heading", { name: /Le prochain chapitre/ }),
   ).toBeVisible();
   await page.screenshot({
     path: `../docs/evidence/landing-${testInfo.project.name}.png`,
@@ -38,7 +38,9 @@ test("landing, navigation, filters, empty state and responsive layout", async ({
   await page
     .getByRole("textbox", { name: "Métier ou compétence" })
     .fill("Java");
-  await page.getByRole("button", { name: "Explorer", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Explorer les opportunités", exact: true })
+    .click();
   await expect(page).toHaveURL(
     (url) => url.pathname === "/offres" && url.searchParams.get("q") === "Java",
   );

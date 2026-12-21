@@ -1,6 +1,6 @@
 # Final engineering audit — Forsati
 
-Measured on 2026-12-11; detailed UTC timestamps are embedded in evidence files. **This is an engineering delivery with unresolved academic acceptance gates, not a claim of full completion or production readiness.**
+Measured on 2026-12-12; detailed UTC timestamps are embedded in evidence files. **This is an engineering delivery with unresolved academic acceptance gates, not a claim of full completion or production readiness.**
 
 ## 1. Architecture and implemented features
 
@@ -8,9 +8,15 @@ Java 21 Maven monorepo: contracts, scraper-service, ml-service, backend-service 
 
 ## 2. External data and source acceptance
 
-**Authorized working live integrations: 0. Candidate adapters: 2, including one Java HTML parser. Genuine collected records: 0. Genuine unique valid records: 0.** Source/category/language distributions are empty; no invented breakdown exists. The 500–1,000-record objective is unmet.
+**Authorized working live integrations: 3. Candidate adapters: 4, including a Java HTML parser and two published RSS connectors. Genuine collected records: 111. Genuine unique valid records: 95.** Source/category/language distributions are empty; no invented breakdown exists. The 500–1,000-record objective is unmet.
 
-Exact URLs, robots/terms investigation and status are in [data-sources.md](data-sources.md) and [source-policy-audit.json](evidence/source-policy-audit.json). CIH has inspected HTML structure and robots-path allowance, but no established retention/display permission. ALTEN/SmartRecruiters API is restricted for our agent. Emploi.ma remains restricted. All other candidates remain pending permission. All ten sources are disabled; only CIH and SmartRecruiters have implemented candidate adapters. No live smoke success is claimed from HTTP 200, documentation or synthetic fixtures.
+The registry contains **25 sources**, including all 23 entries explicitly requested by the user. **Three sources currently supply 111 genuine retained opportunities: CIH (40), Crédit du Maroc (20) and Jawb (51).** Of those, 95 meet the mechanical uniqueness/required-field/known-MA-country criteria, and 16 retain an unknown country. No duplicate canonical URLs or exact normalized-content groups were detected. This is mechanical data validation, not independent human/model-quality evaluation. See [collected-data-quality.json](evidence/collected-data-quality.json).
+
+The user explicitly replaced the separate-written-permission prerequisite on 2026-12-12 with a dated public-rules review and operator approval. **This is not a claim of rights-holder written permission or unrestricted redistribution rights.** The initial trial is recorded in [the collection decision](evidence/collection-decision-2026-12-12.json) and [feed decisions](evidence/public-feed-decisions-2026-12-12.json). The current operator review is due 2027-01-11 ([review evidence](evidence/operator-policy-review.json)). Source links and public RSS channels are retained. Nothing was inserted as synthetic production data.
+
+[The source catalogue](morocco-sources.md) records 131 candidate addresses, their actual HTTP/robots checks, redirects, restrictions and next steps. CIH uses real Java HTML collection with per-path robots checks. Crédit du Maroc uses its documented public external RSS tenant with valid TLS; the internal employee tenant is excluded. Jawb uses its published RSS; its disallowed API is never called. All other registered sources remain disabled. Stage, ReKrute and ALTEN have explicit reuse/extraction constraints; Orange, Capgemini and Dreamjob have usage limitations requiring further rights review for a shared service. TLS failures for Emploi public remain unresolved; certificate validation was never disabled. APIs requiring official credentials remain blocked until credentials/rights are available.
+
+Manual collection refresh is available to authenticated users on the opportunities page. Requests are durably queued and coalesced, with a shared five-minute cooldown, fenced recovery and HTTP collection outside database transactions. The UI follows progress across reloads and preserves filters when reloading jobs. See [behavior and boundaries](manual-refresh.md) and [actual collection/browser evidence](evidence/manual-refresh.json). Publication dates are not rewritten as today's date.
 
 ## 3. Models and actual evaluation
 
@@ -20,31 +26,33 @@ Actual independent accuracy/precision/recall/macro F1/confusion matrix: **unavai
 
 ## 4. Tests and execution evidence
 
-JUnit: **57 tests; 0 failures/errors; 0 skipped** in the recorded suites. This includes real PostgreSQL integration, canonical date serialization, actual Weka training/loading, source/regex/normalization, concurrent idempotence, transactional rollback, HTTP ML-outage recovery, fencing/revision checks, retry exhaustion, role/ownership and deletion, PDF review, alert semantics and JavaFX scene rendering. Test counts come from Surefire XML, not hand-entered estimates.
+JUnit: **74 tests; 0 failures/errors; 0 skipped** in the recorded suites. This includes real PostgreSQL integration, canonical date serialization, actual Weka training/loading, source/regex/normalization, concurrent idempotence, transactional rollback, HTTP ML-outage recovery, fencing/revision checks, retry exhaustion, role/ownership and deletion, PDF review, alert semantics and JavaFX scene rendering. Test counts come from Surefire XML, not hand-entered estimates.
 
-Frontend: **2 Vitest tests**, lint and strict production build verified. Playwright: **8 checks** at desktop/mobile sizes (28.7 seconds in the recorded run). Candidate journeys use actual Compose PostgreSQL/backend/ML services, including consented synthetic-PDF review/confirmation and account deletion. Public zero-data/error tests explicitly intercept responses. Screenshots were visually inspected. CI definitions exist; no remote GitHub Actions run is claimed because nothing was pushed.
+Frontend: **2 Vitest tests**, lint and strict production build verified. Playwright: **36 checks** at 1440/1024/768/390 px (132 seconds in the recorded run). Candidate journeys use actual Compose PostgreSQL/backend/ML services, including consented synthetic-PDF review/confirmation and account deletion. Public zero-data/error tests explicitly intercept responses. 88 initial design captures were inspected across four widths; a subsequent real-data journey verifies search, saving/removal, comparison and original links at all four widths without network fixtures ([live evidence](evidence/live-ui-verification.json)). see [the design audit](design/audit.md) and [gallery](design/gallery.html). CI definitions exist; no remote GitHub Actions run is claimed because nothing was pushed.
 
 | Module | Covered lines | Missed lines | Actual JaCoCo line coverage |
 | --- | ---: | ---: | ---: |
-| admin-desktop | 60 | 63 | 48.78% |
-| backend-service | 559 | 116 | 82.81% |
+| admin-desktop | 70 | 69 | 50.36% |
+| backend-service | 722 | 148 | 82.99% |
 | contracts | 1 | 2 | 33.33% |
 | ml-service | 265 | 37 | 87.75% |
-| scraper-service | 163 | 278 | 36.96% |
+| scraper-service | 297 | 270 | 52.38% |
 
 All production classes in each reported module remain in the denominator. Agent instrumentation is restricted to project code to avoid instrumenting third-party Weka/native math libraries; no project business logic is hidden to raise coverage. The broad 80% target remains unmet for collection/desktop/contract modules; backend and ML values above show their actual status.
 
 ## 5. Measured code size and performance
 
-Named Java classes: **38**; records: **21**; interfaces: **1**; total named declarations: **60** across **43 production Java files**. Nonblank non-comment source lines: Java **2669**, frontend **3657**, combined **6326**. This defined source metric excludes generated files, dependencies, build output, tests, SQL/config/docs and anonymous-class bytecode; it is not an inflated whole-directory line count. Reproduce with scripts/inspect-metrics.py.
+Named Java classes: **46**; records: **29**; interfaces: **1**; total named declarations: **76** across **50 production Java files**. Nonblank non-comment source lines: Java **3328**, frontend **5801**, combined **9129**. This defined source metric excludes generated files, dependencies, build output, tests, SQL/config/docs and anonymous-class bytecode; it is not an inflated whole-directory line count. Reproduce with scripts/inspect-metrics.py.
 
-Search experiment: exactly **10,000 synthetic load rows**, 5 warmups, 30 measured paginated searches. Median **135.81 ms**, p95 **293.25 ms**, max **407.90 ms**. Environment: Windows 11, Java 21.0.12.1, 8 logical processors, PostgreSQL 17.7 in Docker. The single-client warmed test meets the <2-second target for this fixture; it is not a general production SLA or a genuine collected dataset.
+Search experiment: exactly **10,000 synthetic load rows**, 5 warmups, 30 measured paginated searches. Median **101.38 ms**, p95 **160.15 ms**, max **181.59 ms**. Environment: Windows 11, Java 21.0.12.1, 8 logical processors, PostgreSQL 17.7 in Docker. The single-client warmed test meets the <2-second target for this fixture; it is not a general production SLA or a genuine collected dataset.
 
 ## 6. Deployment and recovery
 
-Compose startup: **all five services healthy**. Frontend HTTP 200; backend UP; CSP present true; production job count 0; enabled sources 0. PostgreSQL, ML and scraper have no published host ports. The frontend is at http://localhost:3000 and backend at loopback:8080. Initial image/dependency downloads were slow; the final actual service state is recorded in startup.json.
+Compose startup: **all five services healthy**. Frontend HTTP 200; backend UP; CSP present true; production job count 111; enabled sources 3. PostgreSQL, ML and scraper have no published host ports. The frontend is at http://localhost:3000 and backend at loopback:8080. Initial image/dependency downloads were slow; the final actual service state is recorded in startup.json.
 
 Isolated pg_dump/pg_restore was executed and compared by table counts and Flyway schema version; see backup-restore.json. This verifies the synthetic test snapshot restoration, not an unperformed production disaster recovery drill. DB lease/outage/retry scenarios have integration evidence. Live source outage/history-based expiry and every Compose restart permutation are not comprehensively validated.
+
+At the user's request, temporary public HTTPS sharing from the Windows PC is running through Cloudflare Quick Tunnel and a restricted gateway. Actual public checks cover security headers, blocked admin/internal/actuator routes, authenticated-only refresh, registration, consented synthetic-PDF extraction without profile save, real filters/comparison/favorite persistence and four visual/axe viewports; the temporary account was deleted. See [public evidence](evidence/public-site.json) and [start/stop guide](public-from-pc.md). The PC must remain online; the hostname can change and no permanent-hosting availability is promised. A local PostgreSQL backup was encrypted with Windows DPAPI and its byte-for-byte decrypt roundtrip verified; this does not replace off-device backup or production restore testing.
 
 ## 7. Security findings and remaining limitations
 
@@ -52,7 +60,7 @@ Implemented and tested boundaries: BCrypt hashing; digest-stored expiring opaque
 
 npm audit: **0 known findings** in the final response. Java OSV: **122 components, 0 flagged components; NO_KNOWN_FINDINGS_IN_RESPONSE**. Earlier Jackson 2.20.1 findings were corrected by 2.23.0, rebuilt and rescanned. This is not proof that all vulnerabilities are absent. Container-image scanning and comprehensive public abuse testing remain incomplete; secret scanning is configured in CI, not claimed as a completed remote run.
 
-Public deployment still needs TLS, operator/CNDP review under Law 09-08, retention policy, hostile-PDF resource isolation, DNS-rebinding egress controls, trusted-proxy/distributed rate-limit validation and operational monitoring. Structured tracing/alert routing, OCR, full English localization, experience-aware ranking, historical emerging-skill analysis and recommendations beyond the 100 newest active records remain limited or incomplete. No five-student usability study was performed.
+Temporary public sharing supplies HTTPS and gateway rate limits. PDF parsing now runs in a separate JVM with a 96 MB heap, ten-second timeout, two concurrent slots and no inherited application secrets; extraction/encryption/page/text limits have actual tests. This is not a complete OS sandbox. Permanent public operation still requires operator/CNDP review under Law 09-08, retention policy, independent hostile-PDF assessment, DNS-rebinding egress controls, distributed rate-limit validation and operational monitoring. Structured tracing/alert routing, OCR, full English localization, experience-aware ranking, historical emerging-skill analysis and recommendations beyond the 100 newest active records remain limited or incomplete. No five-student usability study was performed.
 
 ## 8. Academic artifacts and unresolved deliverables
 
@@ -73,8 +81,8 @@ docker compose ps
 # Open http://localhost:3000
 ~~~
 
-Optional administrator: set ADMIN_EMAIL/ADMIN_PASSWORD in ignored .env before first startup and recreate backend. JavaFX after Maven install: .\mvnw.cmd -pl admin-desktop javafx:run. Follow [demo.md](demo.md). Do not activate sources without rights-holder evidence, do not import test fixtures into normal mode, and do not present synthetic Weka/load tests as real-data success.
+Optional administrator: set ADMIN_EMAIL/ADMIN_PASSWORD in ignored .env before first startup and recreate backend. JavaFX after Maven install: .\mvnw.cmd -pl admin-desktop javafx:run. Follow [demo.md](demo.md). Do not activate sources without dated applicable-rules review and operator approval; sources requiring rights-holder agreement remain restricted, do not import test fixtures into normal mode, and do not present synthetic Weka/load tests as real-data success.
 
 ## 10. Git audit
 
-Code snapshot when this audit was generated: **No commit yet**. Descriptive local commits are allowed; **no push performed**. The final delivery message reports the final commit and working tree status after committing this audit. Reproduce with git log -1 --oneline and git status --short. No team contribution history was invented.
+Code snapshot when this audit was generated: **c5102dc4f07e8d66ec6e6ee86765a757e55782eb**. Descriptive local commits are allowed; **no push performed**. The redesign and source-integration changes are present in the working tree; this hash identifies the existing baseline, not a new redesign commit. Reproduce with git log -1 --oneline and git status --short. No team contribution history was invented.

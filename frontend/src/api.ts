@@ -62,6 +62,9 @@ export type Source = {
   enabled: boolean;
   authorization_status: string;
   verified_on: string | null;
+  integration_status?: string;
+  integration_notes?: string | null;
+  priority?: string;
 };
 export type Group = { name: string; count: number };
 export type Analytics = {
@@ -90,15 +93,17 @@ export class ApiError extends Error {
     public code: string,
   ) {
     super(
-      status === 401
-        ? "Connectez-vous pour continuer."
-        : status === 409
-          ? "Ces informations ont changé ou ce compte existe déjà. Rechargez puis réessayez."
-          : status === 429
-            ? "Trop de tentatives. Réessayez dans une minute."
-            : status === 400
-              ? "Vérifiez les informations saisies."
-              : "Le service est momentanément indisponible. Réessayez.",
+      code === "NO_ACTIVE_SOURCES"
+        ? "Aucune source de collecte n’est actuellement activée."
+        : status === 401
+          ? "Connectez-vous pour continuer."
+          : status === 409
+            ? "Ces informations ont changé ou ce compte existe déjà. Rechargez puis réessayez."
+            : status === 429
+              ? "Trop de tentatives. Réessayez dans une minute."
+              : status === 400
+                ? "Vérifiez les informations saisies."
+                : "Le service est momentanément indisponible. Réessayez.",
     );
   }
 }

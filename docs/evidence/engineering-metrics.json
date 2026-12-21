@@ -1,12 +1,12 @@
 {
-  "measuredAt": "2026-12-11T21:52:32.644298+00:00",
-  "javaSourceFiles": 43,
-  "javaDeclarations": 60,
-  "javaClassCount": 38,
-  "javaRecordCount": 21,
+  "measuredAt": "2026-12-12T20:34:42.363033+00:00",
+  "javaSourceFiles": 50,
+  "javaDeclarations": 76,
+  "javaClassCount": 46,
+  "javaRecordCount": 29,
   "javaInterfaceCount": 1,
-  "javaNonBlankNonCommentLines": 2669,
-  "frontendNonBlankNonCommentLines": 3657,
+  "javaNonBlankNonCommentLines": 3328,
+  "frontendNonBlankNonCommentLines": 5801,
   "testSuites": [
     {
       "name": "ma.forsati.admindesktop.AdminGuiTest",
@@ -14,7 +14,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "time": "2.605"
+      "time": "2.347"
     },
     {
       "name": "ma.forsati.backend.BusinessTest",
@@ -22,15 +22,23 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "time": "1.34"
+      "time": "1.378"
     },
     {
-      "name": "ma.forsati.backend.PostgresIntegrationTest",
-      "tests": "24",
+      "name": "ma.forsati.backend.PdfIsolationTest",
+      "tests": "3",
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "time": "28.734"
+      "time": "12.415"
+    },
+    {
+      "name": "ma.forsati.backend.PostgresIntegrationTest",
+      "tests": "29",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "25.972"
     },
     {
       "name": "ma.forsati.contracts.CanonicalJsonTest",
@@ -38,7 +46,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "time": "0.829"
+      "time": "0.887"
     },
     {
       "name": "ma.forsati.ml.NlpTest",
@@ -46,7 +54,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "time": "27.654"
+      "time": "30.333"
     },
     {
       "name": "ma.forsati.scraper.BoundedBodyTest",
@@ -54,7 +62,23 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "time": "0.168"
+      "time": "0.414"
+    },
+    {
+      "name": "ma.forsati.scraper.PublicRssScraperTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.734"
+    },
+    {
+      "name": "ma.forsati.scraper.RobotsRulesTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.051"
     },
     {
       "name": "ma.forsati.scraper.ScraperTest",
@@ -62,21 +86,21 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "time": "0.628"
+      "time": "0.087"
     }
   ],
   "coverage": [
     {
       "module": "admin-desktop",
-      "linesCovered": 60,
-      "linesMissed": 63,
-      "lineCoveragePercent": 48.78
+      "linesCovered": 70,
+      "linesMissed": 69,
+      "lineCoveragePercent": 50.36
     },
     {
       "module": "backend-service",
-      "linesCovered": 559,
-      "linesMissed": 116,
-      "lineCoveragePercent": 82.81
+      "linesCovered": 722,
+      "linesMissed": 148,
+      "lineCoveragePercent": 82.99
     },
     {
       "module": "contracts",
@@ -92,16 +116,17 @@
     },
     {
       "module": "scraper-service",
-      "linesCovered": 163,
-      "linesMissed": 278,
-      "lineCoveragePercent": 36.96
+      "linesCovered": 297,
+      "linesMissed": 270,
+      "lineCoveragePercent": 52.38
     }
   ],
-  "retainedBusinessRecords": 0,
-  "genuineCollectedRecords": 0,
-  "genuineUniqueValidRecords": 0,
-  "authorizedWorkingIntegrations": 0,
-  "candidateAdapters": 2,
+  "retainedBusinessRecords": 111,
+  "genuineCollectedRecords": 111,
+  "genuineUniqueValidRecords": 95,
+  "genuineCountryUnknownRecords": 16,
+  "authorizedWorkingIntegrations": 3,
+  "candidateAdapters": 4,
   "independentModelEvaluation": null,
-  "totalNonBlankApplicationSourceLines": 6326
+  "totalNonBlankApplicationSourceLines": 9129
 }

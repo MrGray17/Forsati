@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-12",
+  "authorization": "User explicitly chose public Internet access hosted on this PC; no paid server or Git push requested.",
+  "hosting": "Temporary Cloudflare Quick Tunnel through a restricted Docker gateway; not permanent production hosting.",
+  "tunnelVersion": "2026.12.0",
+  "tunnelImage": "cloudflare/cloudflared@sha256:cfe98613e211b393c5dd7dfd7adc4d302a16d87d7601b5f193edf343cc1e0254",
+  "publicContainers": {
+    "readOnlyRootFilesystems": true,
+    "droppedCapabilities": ["ALL"],
+    "memoryLimitBytesEach": 134217728,
+    "publishedHostPorts": [],
+    "gatewayConfigurationValidatedByNginx": true
+  },
+  "verification": {
+    "javaChecks": 74,
+    "javaFailures": 0,
+    "javaErrors": 0,
+    "javaSkipped": 0,
+    "composeBrowserChecks": 36,
+    "publicJourney": "public-site.json",
+    "publicScreenshotsInspected": [1440, 1024, 768, 390],
+    "backup": "Local PostgreSQL custom dump encrypted with Windows DPAPI; decrypt roundtrip SHA-256 equality verified; temporary plaintext files removed. Full production restore not performed.",
+    "localAccountsAfterCleanup": 1,
+    "retainedRealJobs": 111
+  },
+  "failuresAndCorrections": [
+    "Two initial PDF isolation test runs failed because StringWriter write overloads could bypass the proposed incremental text cap. Replaced it with a bounded Writer, expanded the oversized fixture to realistic multi-page text, then all three isolation checks and the full reactor passed. No failed test was disabled.",
+    "A forged-client-header probe received HTTP 403 instead of the expected limiter statuses; no application access was obtained and the response origin was not established. A separate ordinary anonymous burst verified HTTP 401/429 rate/auth boundaries. No claim that the first probe independently verifies nginx limiting."
+  ],
+  "limits": [
+    "PC sleep, Docker shutdown or network loss interrupts access; tunnel hostname can change on restart.",
+    "No permanent availability guarantee, domain purchase, hosting subscription or Git push.",
+    "Gateway per-IP limiting is not distributed; backend limiter remains shared behind its proxy.",
+    "PDF child JVM is resource/process isolation, not a complete OS sandbox.",
+    "Permanent public use still needs operator privacy/source-use review and operational controls recorded in final-audit.md."
+  ]
+}
