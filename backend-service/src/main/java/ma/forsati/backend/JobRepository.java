@@ -128,6 +128,13 @@ public class JobRepository {
         size);
   }
 
+  public List<JobView> recommendationCandidates() {
+    return db.query(
+        "SELECT * FROM jobs WHERE status='ACTIVE' AND ((facts->>'deadline') IS NULL OR"
+            + " (facts->>'deadline')::date >= current_date) ORDER BY first_collected_at DESC,id",
+        mapper);
+  }
+
   public Map<String, Object> analytics() {
     var out = new LinkedHashMap<String, Object>();
     out.put(

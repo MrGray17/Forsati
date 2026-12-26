@@ -52,7 +52,7 @@ public class CandidateService {
   public List<Map<String, Object>> recommendations(UUID user) {
     Profile profile = profile(user);
     List<Map<String, Object>> result = new ArrayList<>();
-    for (JobView job : jobs.search("", "", "", 0, 100).items()) {
+    for (JobView job : jobs.recommendationCandidates()) {
       var score = engine.score(profile.data(), job);
       score.put("profileVersion", profile.version());
       score.put("jobRevision", job.revision());
@@ -63,7 +63,7 @@ public class CandidateService {
                 (Map<String, Object> x) ->
                     x.get("score") == null ? -1 : ((Number) x.get("score")).doubleValue())
             .reversed());
-    return result;
+    return new ArrayList<>(result.subList(0, Math.min(100, result.size())));
   }
 
   public List<JobView> favorites(UUID user) {
