@@ -57,6 +57,12 @@ public final class RecommendationEngine {
         reasons.add("Type d'opportunité souhaité");
       }
     } else limitations.add("Type non évalué");
+    String experience = j.facts().experience();
+    if (experience != null && !experience.isBlank()) {
+      limitations.add("Expérience demandée par la source : " + experience);
+      if (p.yearsExperience() != null)
+        limitations.add("Expérience déclarée : " + p.yearsExperience() + " an(s). Vérifiez les exigences.");
+    }
     limitations.add("Expérience non scorée : exigences non structurées");
     Map<String, Object> result = new LinkedHashMap<>();
     result.put("job", j);
