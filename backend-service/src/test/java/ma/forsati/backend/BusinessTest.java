@@ -107,4 +107,12 @@ class BusinessTest {
     assertThrows(
         IllegalArgumentException.class, () -> new RecommendationEngine.Weights(-1, 1, 1, 1));
   }
+
+  @Test
+  void rejectsNonFiniteScoringWeights() {
+    for (double invalid : new double[] {Double.NaN, Double.POSITIVE_INFINITY, Double.NEGATIVE_INFINITY}) {
+      assertThrows(IllegalArgumentException.class, () -> new RecommendationEngine.Weights(invalid, 1, 1, 1));
+    }
+    assertThrows(IllegalArgumentException.class, () -> new RecommendationEngine.Weights(Double.MAX_VALUE, Double.MAX_VALUE, 0, 0));
+  }
 }
