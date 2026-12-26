@@ -35,12 +35,15 @@ public final class RecommendationEngine {
       denominator += weights.skills();
       reasons.add(matched.size() + " compétence(s) partagée(s) sur " + skills.size());
     } else limitations.add("Compétences insuffisamment renseignées");
-    String domain = j.prediction() == null ? null : j.prediction().category();
+    String predictedDomain = j.prediction() == null ? null : j.prediction().category();
+    String domain = predictedDomain == null || predictedDomain.isBlank()
+        ? j.facts().sourceDomain() : predictedDomain;
     if (domain != null && !p.domains().isEmpty()) {
       denominator += weights.domain();
       if (p.domains().stream().anyMatch(domain::equalsIgnoreCase)) {
         numerator += weights.domain();
-        reasons.add("Domaine souhaité");
+        reasons.add("Domaine souhaité" + (predictedDomain == null || predictedDomain.isBlank()
+            ? " (source)" : " (classification)"));
       }
     } else limitations.add("Domaine non évalué");
     if (j.facts().city() != null && !p.cities().isEmpty()) {
