@@ -6,7 +6,8 @@ import ma.forsati.contracts.Prediction.Skill;
 public final class RecommendationEngine {
   public record Weights(double skills, double domain, double city, double type) {
     public Weights {
-      if (skills < 0 || domain < 0 || city < 0 || type < 0 || skills + domain + city + type <= 0)
+      double total = skills + domain + city + type;
+      if (!Double.isFinite(total) || skills < 0 || domain < 0 || city < 0 || type < 0 || total <= 0)
         throw new IllegalArgumentException("Invalid weights");
     }
   }
