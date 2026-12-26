@@ -3,7 +3,7 @@ on: [push, pull_request]
 permissions: {contents: read}
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     services:
       postgres:
         image: postgres:17.7-alpine
@@ -30,12 +30,13 @@ jobs:
         if: always()
         with: {name: verification-evidence, path: "**/target/surefire-reports/\n**/target/site/jacoco/\nfrontend/playwright-report/"}
   dependencies:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
       - uses: actions/setup-node@v4
         with: {node-version: '24.18.0'}
-      - run: npm audit --omit=dev --audit-level=high
+      - run: npm ci && npm audit --omit=dev --audit-level=high
         working-directory: frontend
       - uses: gitleaks/gitleaks-action@v2
         env:
